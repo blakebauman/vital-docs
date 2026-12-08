@@ -10,7 +10,7 @@ falls back to files and the web when a connector or companion is absent.
 
 | Purpose | Tool | How Vital uses it |
 | --- | --- | --- |
-| Email and outreach | Gmail (Google Workspace) | Draft and send journalist pitches, partner outreach and launch emails |
+| Email and outreach | Gmail (Google Workspace) | Draft journalist pitches, partner outreach and launch emails for you to review and send |
 | Scheduling | Google Calendar | Book launch milestones, embargo dates and design-partner calls |
 | Docs and storage | Google Drive and Docs | Store and share positioning, plans and press materials |
 | Team chat | Slack or Microsoft Teams | Post launch updates, plans and reports to a channel |
@@ -19,7 +19,7 @@ falls back to files and the web when a connector or companion is absent.
 ### Google Workspace
 
 Gmail, Calendar and Drive connect through your Claude connector settings. Once they are enabled,
-Vital's agents use them.
+Vital's agents use them. Vital never sends email on your behalf: it drafts, and you send.
 
 ### Slack or Teams
 

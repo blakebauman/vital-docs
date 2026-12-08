@@ -1,0 +1,23 @@
+---
+/*
+ * The wordmark as a label chip: the pulse mark and "Vital" on an ink ground in light, inverted to a
+ * light chip in dark so it does not sink into the page. The mark is drawn inline so it takes
+ * `--vt-chip-mark`, a teal that holds its contrast on the chip in both themes.
+ */
+const { siteTitle, siteTitleHref } = Astro.locals.starlightRoute;
+---
+
+<a href={siteTitleHref} class="site-title vt-chip">
+  <svg
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="2.25"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    aria-hidden="true"
+  >
+    <path d="M2 12h4.5l2.5-7 5 14 2.5-7H22"></path>
+  </svg>
+  <span translate="no">{siteTitle}</span>
+</a>

@@ -3,7 +3,7 @@ title: Documentation
 description: "An AI go-to-market agency for Claude Code, Cowork, claude.ai and Codex: a lead and 12 specialist agents with 29 skills, from company formation through launch."
 template: splash
 hero:
-  title: You build the product. Vital takes it to market.
+  title: <span class="vt-line">You build the product.</span> <span class="vt-line">Vital takes it to market.</span>
   tagline: >-
     Vital is a plugin that adds a go-to-market agency to your AI coding agent: a lead who scopes
     the engagement, 12 specialists from strategy to press, and 29 skills that produce the
@@ -29,26 +29,50 @@ import { CardGrid, LinkCard } from '@astrojs/starlight/components';
 /vital:launch Tallyho — a $29/month Shopify app that auto-tags orders by fulfilment risk; solo founder, launching in 6 weeks
 ```
 
-## What you get
+<p class="vt-caption">Tallyho is a sample product, not a real app.</p>
 
-- **A team, not a prompt.** `vital-lead` scopes the work and brings in only the specialists the
-  launch needs: strategy, GTM, sales, partnerships, brand, design, marketing, community, PR,
-  analytics, an engineering advisor and capital. See [Agents](/reference/agents/).
-- **One narrative.** Positioning is set once and every other deliverable is derived from it. When
-  it changes, Vital tells you which files it made stale. See
-  [The .vital workspace](/guides/workspace/).
-- **Work sized to the buyer.** An enterprise launch gets buying-committee maps and security
-  questionnaires; a $29 app does not. See [Client segments](/guides/segments/).
-- **Nothing installed but Markdown and one read-only hook.** No MCP servers, no network calls, no
-  data collected. See [What Vital runs](/project/boundaries/).
+<section class="vt-split not-content" aria-labelledby="what-you-get">
+  <h2 id="what-you-get">What you get</h2>
+  <dl>
+    <div>
+      <dt>A team, not a prompt.</dt>
+      <dd>
+        <code>vital-lead</code> scopes the work and brings in only the specialists the launch needs:
+        strategy, GTM, sales, partnerships, brand, design, marketing, community, PR, analytics, an
+        engineering advisor and capital. See <a href="/reference/agents/">Agents</a>.
+      </dd>
+    </div>
+    <div>
+      <dt>One narrative.</dt>
+      <dd>
+        Positioning is set once and every other deliverable is derived from it. When it changes,
+        Vital tells you which files it made stale. See <a href="/guides/workspace/">The .vital workspace</a>.
+      </dd>
+    </div>
+    <div>
+      <dt>Work sized to the buyer.</dt>
+      <dd>
+        An enterprise launch gets buying-committee maps and security questionnaires; a $29 app does
+        not. See <a href="/guides/segments/">Client segments</a>.
+      </dd>
+    </div>
+    <div>
+      <dt>Nothing installed but Markdown and one read-only hook.</dt>
+      <dd>
+        No MCP servers, no network calls, no data collected. See <a href="/project/boundaries/">What Vital runs</a>.
+      </dd>
+    </div>
+  </dl>
+</section>
 
-## Where to go
-
-<CardGrid>
-  <LinkCard title="Introduction" href="/start/introduction/" description="What Vital is, who it serves and where it stops." />
-  <LinkCard title="Install" href="/start/install/" description="Claude Code, claude.ai and Cowork, Codex, Cursor, Gemini CLI and others." />
-  <LinkCard title="How an engagement runs" href="/guides/engagement/" description="The ten phases, and the enterprise, site-design and capital tracks." />
-  <LinkCard title="Worked examples" href="/guides/examples/" description="A $29 app, a $180k enterprise platform, and a positioning change partway through." />
-  <LinkCard title="When Vital pushes back" href="/guides/pushback/" description="The requests it declines, and what it does instead." />
-  <LinkCard title="Skills" href="/reference/skills/" description="All 29 skills, the agent that owns each and where it saves its work." />
-</CardGrid>
+<section class="vt-band not-content" aria-labelledby="where-to-go">
+  <h2 id="where-to-go">Where to go</h2>
+  <CardGrid>
+    <LinkCard title="Introduction" href="/start/introduction/" description="What Vital is, who it serves and where it stops." />
+    <LinkCard title="Install" href="/start/install/" description="Claude Code, claude.ai and Cowork, Codex, Cursor, Gemini CLI and others." />
+    <LinkCard title="How an engagement runs" href="/guides/engagement/" description="The ten phases, and the enterprise, site-design and capital tracks." />
+    <LinkCard title="Worked examples" href="/guides/examples/" description="A $29 app, a $180k enterprise platform, and a positioning change partway through." />
+    <LinkCard title="When Vital pushes back" href="/guides/pushback/" description="The requests it declines, and what it does instead." />
+    <LinkCard title="Skills" href="/reference/skills/" description="All 29 skills, the agent that owns each and where it saves its work." />
+  </CardGrid>
+</section>

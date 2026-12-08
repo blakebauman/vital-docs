@@ -13,6 +13,8 @@ facts; your wording and results will differ.
 /vital:launch Tallyho — a $29/month Shopify app that auto-tags orders by fulfilment risk. it's just me, launching in 6 weeks, no audience yet
 ```
 
+Tallyho is a sample product, not a real app.
+
 **Intake.** Vital does not ask for the price, the team size or the timeline again. From $29 a
 month and a solo founder it classifies the client as small business, product-led and self-serve.
 
@@ -47,6 +49,8 @@ After the run, the workspace might hold:
 ```text
 /vital:launch we're taking Corvane to market — it's a data-residency control plane for banks, $180k ACV, 3 design partners, SOC 2 Type II done. 9 month horizon.
 ```
+
+Corvane is a sample product, not a real platform.
 
 **Intake.** $180k contracts sold to banks mean enterprise and sales-led: a buying committee,
 procurement and a security review.

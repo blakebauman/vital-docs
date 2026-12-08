@@ -23,11 +23,12 @@ export default defineConfig({
       markdown: { processedDirs: ['./src/content'] },
       expressiveCode: {
         themes: ['github-dark-dimmed', 'github-light'],
-        // Example requests are long prose lines: wrap them instead of scrolling sideways.
-        defaultProps: { frame: 'code', wrap: true },
+        // Example requests are long prose lines: wrap them instead of scrolling sideways, and indent the
+        // wrapped part so one command never reads as two.
+        defaultProps: { frame: 'code', wrap: true, hangingIndent: 2 },
         styleOverrides: {
           borderColor: 'var(--vt-border)',
-          borderRadius: 'calc(var(--vt-radius) * 0.8)',
+          borderRadius: 'var(--vt-radius)',
           codeBackground: 'var(--vt-card)',
           codeFontFamily: 'var(--sl-font-mono)',
           codeFontSize: '0.8125rem',
@@ -35,10 +36,10 @@ export default defineConfig({
           frames: {
             editorBackground: 'var(--vt-card)',
             editorActiveTabBackground: 'var(--vt-card)',
-            editorTabBarBackground: 'var(--vt-muted)',
+            editorTabBarBackground: 'var(--vt-card)',
             editorTabBarBorderBottomColor: 'var(--vt-border)',
             terminalBackground: 'var(--vt-card)',
-            terminalTitlebarBackground: 'var(--vt-muted)',
+            terminalTitlebarBackground: 'var(--vt-card)',
             terminalTitlebarBorderBottomColor: 'var(--vt-border)',
             frameBoxShadowCssValue: 'none',
             inlineButtonBorder: 'var(--vt-border)',
@@ -49,18 +50,19 @@ export default defineConfig({
         // Match the system unless Light or Dark is chosen.
         ThemeProvider: './src/components/ThemeProvider.astro',
         ThemeSelect: './src/components/ThemeSelect.astro',
+        // The wordmark as a label chip: the pulse mark and "Vital", ink in light and inverted in dark.
+        SiteTitle: './src/components/SiteTitle.astro',
         // The title with the page's description muted under it.
         PageTitle: './src/components/PageTitle.astro',
-        // The table of contents on a rail, the current entry's stretch in ink.
+        // The table of contents on a rail, the current entry's stretch in teal.
         TableOfContents: './src/components/TableOfContents.astro',
         // The header's one action, before the GitHub icon.
         SocialIcons: './src/components/SocialIcons.astro',
       },
       // Fonts are self-hosted: the site fetches nothing from a third party.
       customCss: [
-        '@fontsource-variable/inter/wght.css',
-        '@fontsource/ibm-plex-mono/400.css',
-        '@fontsource/ibm-plex-mono/600.css',
+        '@fontsource-variable/host-grotesk/wght.css',
+        '@fontsource-variable/geist-mono/wght.css',
         './src/styles/theme.css',
         './src/styles/brand.css',
       ],

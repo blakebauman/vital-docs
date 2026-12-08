@@ -34,6 +34,28 @@ It runs through the `vital-lead` agent. Where that agent is not available, it ru
 If the request is really to build, fix or ship the product, it says so and offers
 `/vital:readiness` instead.
 
+### Examples
+
+A small self-serve product:
+
+```text
+/vital:launch Tallyho — a $29/month Shopify app that auto-tags orders by fulfilment risk. it's just me, launching in 6 weeks, no audience yet
+```
+
+An enterprise product:
+
+```text
+/vital:launch we're taking Corvane to market — it's a data-residency control plane for banks, $180k ACV, 3 design partners, SOC 2 Type II done. 9 month horizon.
+```
+
+Resuming. With a workspace present, the argument can be empty:
+
+```text
+/vital:launch
+```
+
+[Worked examples](/guides/examples/) follows the first two through intake and the sequence.
+
 ## `/vital:status`
 
 ```
@@ -55,6 +77,19 @@ Glob and Grep tools.
 5. **Names the next step.** One action, the skill or specialist that owns it, and why it is next.
 
 If there is no `.vital/` directory, it says so and points to `/vital:launch`.
+
+### Examples
+
+```text
+/vital:status
+```
+
+```text
+/vital:status — quick version please, I have 2 minutes
+```
+
+For what the report contains when positioning has changed, see
+[Worked examples](/guides/examples/#a-positioning-change-partway-through).
 
 ## `/vital:readiness`
 
@@ -81,3 +116,32 @@ for you to make. The only file it writes is the review.
 
 Compliance and certification claims, such as SOC 2, HIPAA and ISO 27001, are defensible only with
 the report or certificate in hand. "In progress" is never "compliant".
+
+### Examples
+
+Review specific copy, and give the facts it should be checked against:
+
+```text
+/vital:readiness review this launch copy for Pipewise, our Postgres CDC tool: "Zero data loss, guaranteed. Sub-millisecond replication at any scale. SOC 2 compliant. Drop-in replacement for Debezium — no code changes." Context: we're at-least-once delivery, p99 lag is ~40ms at 5k rows/s, SOC 2 Type I audit starts in January, and we support ~70% of Debezium's connector config.
+```
+
+For this request the review gives a verdict per claim:
+
+| Claim | Verdict | Why |
+| --- | --- | --- |
+| "Zero data loss, guaranteed" | Soften or cut | Delivery is at-least-once. The review separates loss from duplication |
+| "Sub-millisecond replication at any scale" | Cut, or rewritten with the measured figure | Measured p99 lag is about 40ms at 5k rows/s |
+| "SOC 2 compliant" | Cut | The audit has not started |
+| "Drop-in replacement, no code changes" | Soften | About 70% of the connector configuration is supported |
+
+Each softened claim comes with an honest rewrite.
+
+Review launch readiness:
+
+```text
+/vital:readiness we launch the Formbird mobile app on Product Hunt Thursday. onboarding requires email verification, the verification email is going to spam for gmail users about half the time, and we have no crash reporting yet. otherwise feels solid.
+```
+
+Here the verification email is a blocker, because a large share of launch-day signups would stall
+at the first step. Missing crash reporting is at least a should-fix. The review gives checks and
+decisions for your engineers, and a go or no-go condition for Thursday.

@@ -38,7 +38,10 @@ pre-approve reading and writing files, so those turns do not stop to ask. The
 [skills reference](/reference/skills/) lists which. In other hosts the skills work the same and
 the tool asks for permission the way it normally does.
 
-## Connectors
+## Connectors and host skills
 
-MCP connectors are set up per tool and are opt-in. See
-[Connectors and companions](/guides/connectors/).
+MCP connectors are set up per tool and are opt-in. File-producing skills such as `xlsx` and `pptx`
+depend on the host, and Vital falls back to Markdown without them. See
+[Connectors and companions](/guides/connectors/#host-skills).
+
+If something does not load, see [Troubleshooting](/guides/troubleshooting/).

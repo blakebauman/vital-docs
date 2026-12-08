@@ -14,7 +14,7 @@ Open a session in the project for the product you are launching. Vital saves its
 ## 2. Run launch
 
 Say what you are launching. The more of the product, the buyer, the price and the timeline you
-give, the less Vital has to ask.
+give, the less Vital has to ask. See [Asking for work](/start/asking/).
 
 ```
 /vital:launch Tallyho — a $29/month Shopify app that auto-tags orders by fulfilment risk; solo founder, launching in 6 weeks
@@ -45,6 +45,8 @@ You do not have to run a whole engagement. A narrow request goes straight to the
 | "Who is this for and how do I position it against Debezium?" | `positioning` and `competitive-teardown` | `.vital/positioning.md`, `.vital/competitive.md` |
 | "A bank sent us a 300-question security questionnaire" | The `sales` agent runs `rfp-response`, and the engineering advisor checks every security claim | `.vital/rfp-answer-bank.md` |
 | "We launch in three weeks. What should we track?" | The `analytics` agent runs `measurement` | `.vital/measurement.md` |
+
+Each [discipline page](/disciplines/strategy/) has more example requests.
 
 A skill that depends on positioning checks that it exists first. If it does not, the skill either
 produces it or states the assumption it is working from.

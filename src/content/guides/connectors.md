@@ -1,6 +1,6 @@
 ---
 title: Connectors and companions
-description: The optional connectors Vital can use, how to add Slack or Teams yourself, and how Vital works with the impeccable and superpowers plugins.
+description: The optional connectors, host skills and companion plugins Vital can use, and what each skill does when one is absent.
 ---
 
 Vital works with files and the web as installed. Nothing on this page is required. Each skill
@@ -36,6 +36,21 @@ For Microsoft Teams, point the same entry at your Teams MCP server.
 
 The `design` agent and the `design-brief` skill produce build-ready specifications that you
 execute in Adobe Express or the Adobe apps. No connection is needed.
+
+## Host skills
+
+Some hosts provide skills for producing files. Vital uses them when they are present and falls
+back when they are not. A deliverable is never dropped because a host skill is missing.
+
+| Host skill | Used for | Without it |
+| --- | --- | --- |
+| `xlsx` | The tracking plan, content calendar, ABM target list, RFP answer bank, pricing tiers, cap table, runway and financial models | The same columns as a Markdown table, with formulas stated where there are any |
+| `pptx` | The launch deck, sales deck, analyst briefing deck and pitch deck | Slide-by-slide Markdown: layout, copy and asset notes per slide |
+| `dataviz` | Choosing chart colours and forms inside a design asset | The design checklist is applied to the chart |
+| `my-writing-style` | Matching your own voice in copy you publish under your name | Drafted in the brand voice, and Vital says no profile was found |
+
+Where a host supports scheduled tasks, `launch-plan`, `content-engine` and `community-building`
+offer to set reminders for milestones and recurring work.
 
 ## Companions
 

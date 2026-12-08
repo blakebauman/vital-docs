@@ -6,6 +6,8 @@ description: The ten phases of a Vital engagement, which agent and skills own ea
 An engagement is the full run from intake to one launch plan. The lead adapts it to what you
 already have and to your [segment](/guides/segments/), and skips phases you have covered.
 
+For two engagements followed from the first request, see [Worked examples](/guides/examples/).
+
 ## The default flow
 
 | # | Phase | What happens | Agent | Skills |
@@ -66,7 +68,8 @@ four skills in stages. Each stage waits for your approval before the next starts
 | 4 | `prototypes` | Branded HTML page variants, reviewed and iterated until you approve | `.vital/design/prototypes/` |
 
 Your engineers build the production site from the approved prototype. `design-brief` still covers
-art direction and one-off launch assets.
+art direction and one-off launch assets. Each stage is described in
+[Site design](/disciplines/site-design/).
 
 ## The capital track
 
@@ -78,6 +81,8 @@ The `capital` agent runs alongside the launch. It covers how the company is form
 | `fundraising` | Whether to raise, stage and amount, SAFEs and priced rounds, valuation and dilution, investor list, data room |
 | `bootstrapping` | Default-alive, unit economics, customer-funded growth, non-dilutive funding |
 | `pitch-deck` | The fundraising narrative and slide sequence. It takes positioning, traction and the model from the rest of the engagement. |
+
+Each skill is described in [Capital](/disciplines/capital/).
 
 Raising or bootstrapping is a decision to make deliberately. A raise is often timed around the
 launch: raise on launch traction, or bootstrap to a launch that funds itself.

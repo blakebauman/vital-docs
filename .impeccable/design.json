@@ -1,0 +1,527 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-08T04:21:24Z",
+  "title": "Design System: Vital docs",
+  "extensions": {
+    "colorMeta": {
+      "background": {
+        "role": "neutral",
+        "displayName": "Paper White",
+        "canonical": "oklch(1 0 0)",
+        "dark": "oklch(0.175 0.004 230)",
+        "cssVar": "--vt-background",
+        "tonalRamp": [
+          "oklch(0.15 0.002 230)",
+          "oklch(0.26 0.003 230)",
+          "oklch(0.37 0.003 230)",
+          "oklch(0.48 0.004 230)",
+          "oklch(0.6 0.004 230)",
+          "oklch(0.72 0.003 230)",
+          "oklch(0.84 0.003 230)",
+          "oklch(0.95 0.002 230)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "oklch(0.215 0.008 230)",
+        "dark": "oklch(0.945 0.008 240)",
+        "cssVar": "--vt-foreground",
+        "tonalRamp": [
+          "oklch(0.15 0.004 230)",
+          "oklch(0.26 0.005 230)",
+          "oklch(0.37 0.006 230)",
+          "oklch(0.48 0.007 230)",
+          "oklch(0.6 0.008 230)",
+          "oklch(0.72 0.006 230)",
+          "oklch(0.84 0.005 230)",
+          "oklch(0.95 0.004 230)"
+        ]
+      },
+      "panel": {
+        "role": "neutral",
+        "displayName": "Panel Grey",
+        "canonical": "oklch(0.973 0.005 265)",
+        "dark": "oklch(0.215 0.008 230)",
+        "cssVar": "--vt-card",
+        "tonalRamp": [
+          "oklch(0.15 0.003 265)",
+          "oklch(0.26 0.003 265)",
+          "oklch(0.37 0.004 265)",
+          "oklch(0.48 0.005 265)",
+          "oklch(0.6 0.005 265)",
+          "oklch(0.72 0.004 265)",
+          "oklch(0.84 0.003 265)",
+          "oklch(0.95 0.003 265)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Field Grey",
+        "canonical": "oklch(0.966 0.005 265)",
+        "dark": "oklch(0.245 0.009 230)",
+        "cssVar": "--vt-muted",
+        "tonalRamp": [
+          "oklch(0.15 0.003 265)",
+          "oklch(0.26 0.003 265)",
+          "oklch(0.37 0.004 265)",
+          "oklch(0.48 0.005 265)",
+          "oklch(0.6 0.005 265)",
+          "oklch(0.72 0.004 265)",
+          "oklch(0.84 0.003 265)",
+          "oklch(0.95 0.003 265)"
+        ]
+      },
+      "muted-ink": {
+        "role": "neutral",
+        "displayName": "Muted Ink",
+        "canonical": "oklch(0.5 0.012 255)",
+        "dark": "oklch(0.72 0.012 240)",
+        "cssVar": "--vt-muted-foreground",
+        "tonalRamp": [
+          "oklch(0.15 0.006 255)",
+          "oklch(0.26 0.008 255)",
+          "oklch(0.37 0.009 255)",
+          "oklch(0.48 0.011 255)",
+          "oklch(0.6 0.011 255)",
+          "oklch(0.72 0.01 255)",
+          "oklch(0.84 0.008 255)",
+          "oklch(0.95 0.006 255)"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "oklch(0.915 0.006 255)",
+        "dark": "oklch(0.29 0.01 230)",
+        "cssVar": "--vt-border",
+        "tonalRamp": [
+          "oklch(0.15 0.003 255)",
+          "oklch(0.26 0.004 255)",
+          "oklch(0.37 0.005 255)",
+          "oklch(0.48 0.006 255)",
+          "oklch(0.6 0.006 255)",
+          "oklch(0.72 0.005 255)",
+          "oklch(0.84 0.004 255)",
+          "oklch(0.95 0.003 255)"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Rule",
+        "canonical": "oklch(0.83 0.006 255)",
+        "dark": "oklch(0.38 0.012 230)",
+        "cssVar": "--vt-rule",
+        "tonalRamp": [
+          "oklch(0.15 0.003 255)",
+          "oklch(0.26 0.004 255)",
+          "oklch(0.37 0.005 255)",
+          "oklch(0.48 0.006 255)",
+          "oklch(0.6 0.006 255)",
+          "oklch(0.72 0.005 255)",
+          "oklch(0.84 0.004 255)",
+          "oklch(0.95 0.003 255)"
+        ]
+      },
+      "teal": {
+        "role": "primary",
+        "displayName": "Vital Teal",
+        "canonical": "oklch(0.52 0.11 185)",
+        "dark": "oklch(0.8 0.13 182)",
+        "cssVar": "--vt-brand",
+        "tonalRamp": [
+          "oklch(0.15 0.058 185)",
+          "oklch(0.26 0.072 185)",
+          "oklch(0.37 0.087 185)",
+          "oklch(0.48 0.101 185)",
+          "oklch(0.6 0.103 185)",
+          "oklch(0.72 0.088 185)",
+          "oklch(0.84 0.072 185)",
+          "oklch(0.95 0.058 185)"
+        ]
+      },
+      "teal-ink": {
+        "role": "primary",
+        "displayName": "Deep Teal Ink",
+        "canonical": "oklch(0.45 0.095 186)",
+        "dark": "oklch(0.86 0.1 182)",
+        "cssVar": "--vt-brand-ink (light link colour; dark links use --vt-brand)",
+        "tonalRamp": [
+          "oklch(0.15 0.05 186)",
+          "oklch(0.26 0.062 186)",
+          "oklch(0.37 0.075 186)",
+          "oklch(0.48 0.087 186)",
+          "oklch(0.6 0.089 186)",
+          "oklch(0.72 0.076 186)",
+          "oklch(0.84 0.062 186)",
+          "oklch(0.95 0.05 186)"
+        ]
+      },
+      "teal-soft": {
+        "role": "primary",
+        "displayName": "Pale Teal Wash",
+        "canonical": "oklch(0.962 0.024 185)",
+        "dark": "oklch(0.28 0.045 186)",
+        "cssVar": "--vt-brand-soft",
+        "tonalRamp": [
+          "oklch(0.15 0.013 185)",
+          "oklch(0.26 0.016 185)",
+          "oklch(0.37 0.019 185)",
+          "oklch(0.48 0.022 185)",
+          "oklch(0.6 0.023 185)",
+          "oklch(0.72 0.019 185)",
+          "oklch(0.84 0.016 185)",
+          "oklch(0.95 0.013 185)"
+        ]
+      },
+      "teal-mark": {
+        "role": "primary",
+        "displayName": "Pulse Teal",
+        "canonical": "oklch(0.8 0.13 182)",
+        "dark": "oklch(0.52 0.11 185)",
+        "cssVar": "--vt-chip-mark",
+        "tonalRamp": [
+          "oklch(0.15 0.069 182)",
+          "oklch(0.26 0.085 182)",
+          "oklch(0.37 0.102 182)",
+          "oklch(0.48 0.119 182)",
+          "oklch(0.6 0.122 182)",
+          "oklch(0.72 0.104 182)",
+          "oklch(0.84 0.085 182)",
+          "oklch(0.95 0.069 182)"
+        ]
+      },
+      "band": {
+        "role": "primary",
+        "displayName": "Band Teal",
+        "canonical": "oklch(0.49 0.1 186)",
+        "dark": "oklch(0.38 0.075 186)",
+        "cssVar": "--vt-band",
+        "tonalRamp": [
+          "oklch(0.15 0.053 186)",
+          "oklch(0.26 0.066 186)",
+          "oklch(0.37 0.079 186)",
+          "oklch(0.48 0.092 186)",
+          "oklch(0.6 0.094 186)",
+          "oklch(0.72 0.08 186)",
+          "oklch(0.84 0.066 186)",
+          "oklch(0.95 0.053 186)"
+        ]
+      },
+      "band-muted": {
+        "role": "primary",
+        "displayName": "Band Mist",
+        "canonical": "oklch(0.95 0.02 185)",
+        "dark": "oklch(0.88 0.035 185)",
+        "cssVar": "--vt-band-muted",
+        "tonalRamp": [
+          "oklch(0.15 0.011 185)",
+          "oklch(0.26 0.013 185)",
+          "oklch(0.37 0.016 185)",
+          "oklch(0.48 0.018 185)",
+          "oklch(0.6 0.019 185)",
+          "oklch(0.72 0.016 185)",
+          "oklch(0.84 0.013 185)",
+          "oklch(0.95 0.011 185)"
+        ]
+      },
+      "band-line": {
+        "role": "primary",
+        "displayName": "Band Grid Line",
+        "canonical": "oklch(1 0 0 / 16%)",
+        "dark": "oklch(1 0 0 / 13%)",
+        "cssVar": "--vt-band-line"
+      },
+      "status-ok": {
+        "role": "status",
+        "displayName": "Ok",
+        "canonical": "oklch(0.455 0.105 152)",
+        "dark": "oklch(0.77 0.1 152)",
+        "cssVar": "--vt-ok",
+        "tonalRamp": [
+          "oklch(0.15 0.055 152)",
+          "oklch(0.26 0.069 152)",
+          "oklch(0.37 0.083 152)",
+          "oklch(0.48 0.096 152)",
+          "oklch(0.6 0.099 152)",
+          "oklch(0.72 0.084 152)",
+          "oklch(0.84 0.069 152)",
+          "oklch(0.95 0.055 152)"
+        ]
+      },
+      "status-wait": {
+        "role": "status",
+        "displayName": "Wait",
+        "canonical": "oklch(0.49 0.115 62)",
+        "dark": "oklch(0.8 0.12 75)",
+        "cssVar": "--vt-wait",
+        "tonalRamp": [
+          "oklch(0.15 0.061 62)",
+          "oklch(0.26 0.076 62)",
+          "oklch(0.37 0.091 62)",
+          "oklch(0.48 0.105 62)",
+          "oklch(0.6 0.108 62)",
+          "oklch(0.72 0.092 62)",
+          "oklch(0.84 0.076 62)",
+          "oklch(0.95 0.061 62)"
+        ]
+      },
+      "status-bad": {
+        "role": "status",
+        "displayName": "Bad",
+        "canonical": "oklch(0.5 0.185 28)",
+        "dark": "oklch(0.71 0.16 28)",
+        "cssVar": "--vt-bad",
+        "tonalRamp": [
+          "oklch(0.15 0.098 28)",
+          "oklch(0.26 0.122 28)",
+          "oklch(0.37 0.146 28)",
+          "oklch(0.48 0.17 28)",
+          "oklch(0.6 0.174 28)",
+          "oklch(0.72 0.148 28)",
+          "oklch(0.84 0.122 28)",
+          "oklch(0.95 0.098 28)"
+        ]
+      },
+      "status-note": {
+        "role": "status",
+        "displayName": "Note",
+        "canonical": "oklch(0.47 0.105 245)",
+        "dark": "oklch(0.76 0.1 240)",
+        "cssVar": "--vt-note",
+        "tonalRamp": [
+          "oklch(0.15 0.055 245)",
+          "oklch(0.26 0.069 245)",
+          "oklch(0.37 0.083 245)",
+          "oklch(0.48 0.096 245)",
+          "oklch(0.6 0.099 245)",
+          "oklch(0.72 0.084 245)",
+          "oklch(0.84 0.069 245)",
+          "oklch(0.95 0.055 245)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display-hero": {
+        "displayName": "Display Hero",
+        "purpose": "The home headline only; fills the frame between the header margins. Divisor 9.75 at 50rem and wider (line-height 0.96), 5.25 below (line-height 1)."
+      },
+      "display": {
+        "displayName": "Display",
+        "purpose": "Home section openers: \"What you get\" and \"Where to go\"."
+      },
+      "headline": {
+        "displayName": "Page Title",
+        "purpose": "The docs page title (40px on phones to 64px)."
+      },
+      "title": {
+        "displayName": "Section Heading",
+        "purpose": "Prose h2, opening a ruled section."
+      },
+      "title-sm": {
+        "displayName": "Subsection Heading",
+        "purpose": "Prose h3; h4 is 1.0625rem."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "Page description under the title and the home tagline, muted, max 52ch."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Reading text, capped at 37em, text-wrap pretty."
+      },
+      "label": {
+        "displayName": "Control Label",
+        "purpose": "Buttons; the header link at 0.8125rem."
+      },
+      "label-sm": {
+        "displayName": "Data Label",
+        "purpose": "Table column heads, pagination labels, page metadata."
+      },
+      "code": {
+        "displayName": "Code",
+        "purpose": "Code blocks (0.8125rem) and inline code (0.8125em)."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "state-fade",
+        "value": "150ms ease-out",
+        "purpose": "Colour, border and background changes on buttons, cards, pagination and contents entries."
+      },
+      {
+        "name": "rail-slide",
+        "value": "300ms cubic-bezier(0.32, 0.72, 0, 1)",
+        "purpose": "The contents rail's teal stretch sliding to the current entry; reduced motion keeps only the 150ms fade."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "md",
+        "value": "50rem",
+        "purpose": "Starlight sidebar and header group; home headline switches to one line per sentence; split and band grids go multi-column."
+      },
+      {
+        "name": "lg",
+        "value": "72rem",
+        "purpose": "Tables forced to full column width."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Solid teal, mono label; the one primary action in a group.",
+      "html": "<a class=\"ds-btn ds-btn-primary\" href=\"#\">Install<svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"/></svg></a>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 2.5rem; padding: 0.5rem 1rem; border: 1px solid transparent; border-radius: 4px; font-family: var(--sl-font-mono, 'Geist Mono Variable', ui-monospace, monospace); font-size: 0.875rem; font-weight: 500; line-height: 1.25; text-decoration: none; cursor: pointer; transition: background-color 150ms ease-out, border-color 150ms ease-out, color 150ms ease-out; } .ds-btn:focus-visible { outline: 2px solid var(--vt-ring); outline-offset: 2px; } .ds-btn-primary { background: var(--vt-primary); color: var(--vt-primary-foreground); } .ds-btn-primary:hover { background: color-mix(in oklch, var(--vt-primary) 86%, var(--vt-foreground)); }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Outlined in the rule colour, ink label; border goes ink on hover.",
+      "html": "<a class=\"ds-btn ds-btn-secondary\" href=\"#\">Your first engagement</a>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 2.5rem; padding: 0.5rem 1rem; border: 1px solid transparent; border-radius: 4px; font-family: var(--sl-font-mono, 'Geist Mono Variable', ui-monospace, monospace); font-size: 0.875rem; font-weight: 500; line-height: 1.25; text-decoration: none; cursor: pointer; transition: background-color 150ms ease-out, border-color 150ms ease-out, color 150ms ease-out; } .ds-btn:focus-visible { outline: 2px solid var(--vt-ring); outline-offset: 2px; } .ds-btn-secondary { background: transparent; border-color: var(--vt-rule); color: var(--vt-foreground); } .ds-btn-secondary:hover { border-color: var(--vt-foreground); }"
+    },
+    {
+      "name": "Minimal Button",
+      "kind": "button",
+      "refersTo": "button-minimal",
+      "description": "An underlined teal mono link for tertiary and external actions.",
+      "html": "<a class=\"ds-btn ds-btn-minimal\" href=\"#\">GitHub<svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5\"/></svg></a>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 2.5rem; padding: 0.5rem 1rem; border: 1px solid transparent; border-radius: 4px; font-family: var(--sl-font-mono, 'Geist Mono Variable', ui-monospace, monospace); font-size: 0.875rem; font-weight: 500; line-height: 1.25; text-decoration: none; cursor: pointer; transition: background-color 150ms ease-out, border-color 150ms ease-out, color 150ms ease-out; } .ds-btn:focus-visible { outline: 2px solid var(--vt-ring); outline-offset: 2px; } .ds-btn-minimal { padding-inline: 0 0.25rem; color: var(--vt-link); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; } .ds-btn-minimal:hover { color: var(--vt-foreground); }"
+    },
+    {
+      "name": "Wordmark Chip",
+      "kind": "chip",
+      "refersTo": "wordmark-chip",
+      "description": "The label-chip wordmark; ink in light, inverted to a light chip in dark.",
+      "html": "<a class=\"ds-chip\" href=\"#\"><svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2 12h4.5l2.5-7 5 14 2.5-7H22\"/></svg><span>Vital</span></a>",
+      "css": ".ds-chip { display: inline-flex; align-items: center; gap: 0.4375rem; height: 2.125rem; padding-inline: 0.625rem 0.75rem; border-radius: 4px; background: var(--vt-chip); color: var(--vt-chip-foreground); font-family: var(--sl-font, 'Host Grotesk Variable', ui-sans-serif, system-ui, sans-serif); font-size: 0.9375rem; font-weight: 600; letter-spacing: -0.01em; text-decoration: none; } .ds-chip svg { color: var(--vt-chip-mark); } .ds-chip:focus-visible { outline: 2px solid var(--vt-ring); outline-offset: 2px; }"
+    },
+    {
+      "name": "Search Field",
+      "kind": "input",
+      "refersTo": "search-field",
+      "description": "The header search trigger, a squared field on the field-grey step.",
+      "html": "<button class=\"ds-search\" type=\"button\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"m20 20-3.5-3.5\"/></svg><span>Search</span><kbd class=\"ds-kbd\">⌘K</kbd></button>",
+      "css": ".ds-search { display: inline-flex; align-items: center; gap: 0.5rem; height: 2.125rem; min-width: 14rem; padding-inline: 0.625rem 0.375rem; border: 1px solid var(--vt-border); border-radius: 4px; background: var(--vt-muted); color: var(--vt-muted-foreground); font-family: var(--sl-font, 'Host Grotesk Variable', ui-sans-serif, system-ui, sans-serif); font-size: 0.8125rem; cursor: pointer; } .ds-search span { flex: 1; text-align: start; } .ds-search:hover { border-color: var(--vt-rule); color: var(--vt-foreground); } .ds-search:focus-visible { outline: 2px solid var(--vt-ring); outline-offset: 2px; } .ds-kbd { padding: 0.125rem 0.375rem; border-radius: 3px; background: var(--vt-background); font-family: var(--sl-font-mono, 'Geist Mono Variable', ui-monospace, monospace); font-size: 0.75rem; }"
+    },
+    {
+      "name": "Sidebar",
+      "kind": "nav",
+      "refersTo": "sidebar-entry-current",
+      "description": "Ink group label, muted entries, the current page on the pale teal wash.",
+      "html": "<nav class=\"ds-side\"><p class=\"ds-side-group\">Start</p><a href=\"#\">Introduction</a><a href=\"#\" aria-current=\"page\">Install</a><a href=\"#\">Your first engagement</a></nav>",
+      "css": ".ds-side { display: grid; gap: 0.125rem; width: 15rem; font-family: var(--sl-font, 'Host Grotesk Variable', ui-sans-serif, system-ui, sans-serif); font-size: 0.9375rem; } .ds-side-group { margin: 0 0 0.25rem; padding-inline: 0.625rem; font-weight: 600; color: var(--vt-foreground); } .ds-side a { padding: 0.375rem 0.625rem; border-radius: 4px; color: var(--vt-muted-foreground); text-decoration: none; } .ds-side a:hover { color: var(--vt-foreground); } .ds-side a[aria-current='page'] { background: var(--vt-brand-soft); color: var(--vt-brand-ink); font-weight: 500; } .ds-side a:focus-visible { outline: 2px solid var(--vt-ring); outline-offset: 2px; }"
+    },
+    {
+      "name": "Link Card",
+      "kind": "card",
+      "refersTo": "link-card",
+      "description": "A hairline panel with no shadow; the border turns ink on hover.",
+      "html": "<a class=\"ds-card\" href=\"#\"><span class=\"ds-card-title\">Skills</span><span class=\"ds-card-desc\">All 29 skills, the agent that owns each and where it saves its work.</span><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"/></svg></a>",
+      "css": ".ds-card { display: grid; grid-template-columns: 1fr auto; gap: 0.25rem 1rem; align-items: center; max-width: 22rem; padding: 1rem 1.25rem; border: 1px solid var(--vt-border); border-radius: 8px; background: var(--vt-background); color: var(--vt-foreground); font-family: var(--sl-font, 'Host Grotesk Variable', ui-sans-serif, system-ui, sans-serif); text-decoration: none; transition: border-color 150ms ease-out; } .ds-card svg { grid-column: 2; grid-row: 1 / span 2; } .ds-card-title { font-size: 1rem; font-weight: 600; } .ds-card-desc { font-size: 0.875rem; color: var(--vt-muted-foreground); } .ds-card:hover { border-color: var(--vt-foreground); } .ds-card:focus-visible { outline: 2px solid var(--vt-ring); outline-offset: 2px; }"
+    },
+    {
+      "name": "Ruled Table",
+      "kind": "custom",
+      "refersTo": "table-head",
+      "description": "Hairline rows, mono column heads on the heavier rule, tabular figures.",
+      "html": "<table class=\"ds-table\"><thead><tr><th>Skill</th><th>Agent</th><th>Saves to</th></tr></thead><tbody><tr><td>positioning</td><td>strategy</td><td><code class=\"ds-code\">.vital/strategy/</code></td></tr><tr><td>pricing-strategy</td><td>gtm</td><td><code class=\"ds-code\">.vital/gtm/</code></td></tr></tbody></table>",
+      "css": ".ds-table { border-collapse: collapse; font-family: var(--sl-font, 'Host Grotesk Variable', ui-sans-serif, system-ui, sans-serif); font-size: 0.875rem; line-height: 1.5; font-variant-numeric: tabular-nums; color: var(--vt-foreground); } .ds-table th, .ds-table td { padding: 0.625rem 0.75rem; border-bottom: 1px solid var(--vt-border); text-align: start; vertical-align: top; } .ds-table :is(th, td):first-child { padding-inline-start: 0; } .ds-table th { border-bottom-color: var(--vt-rule); font-family: var(--sl-font-mono, 'Geist Mono Variable', ui-monospace, monospace); font-size: 0.75rem; font-weight: 500; color: var(--vt-muted-foreground); } .ds-table tbody tr:hover { background: color-mix(in oklch, var(--vt-muted) 60%, transparent); } .ds-code { padding: 0.125em 0.375em; border: 1px solid var(--vt-border); border-radius: 4px; background: var(--vt-card); font-family: var(--sl-font-mono, 'Geist Mono Variable', ui-monospace, monospace); font-size: 0.8125em; }"
+    },
+    {
+      "name": "Callout",
+      "kind": "custom",
+      "description": "A 1px tinted border and a 5% tinted fill in the status colour; never a side stripe.",
+      "html": "<aside class=\"ds-aside ds-aside-caution\"><p class=\"ds-aside-title\">Caution</p><p>Capital work is advisory only: not legal, tax, financial or investment advice.</p></aside>",
+      "css": ".ds-aside { --a: var(--vt-foreground); max-width: 32rem; padding: 1rem 1.25rem; border: 1px solid color-mix(in oklch, var(--a) 28%, transparent); border-radius: 8px; background: color-mix(in oklch, var(--a) 5%, var(--vt-background)); color: var(--vt-foreground); font-family: var(--sl-font, 'Host Grotesk Variable', ui-sans-serif, system-ui, sans-serif); font-size: 0.9375rem; line-height: 1.6; } .ds-aside p { margin: 0; } .ds-aside-title { margin-bottom: 0.375rem !important; font-size: 0.875rem; font-weight: 600; color: var(--a); } .ds-aside-caution { --a: var(--vt-wait); }"
+    },
+    {
+      "name": "Home Band",
+      "kind": "custom",
+      "refersTo": "band-card",
+      "description": "Full-bleed teal with a subdivided grid ruled over it, a display heading and control-cornered cards.",
+      "html": "<section class=\"ds-band\"><h2>Where to go</h2><div class=\"ds-band-grid\"><a class=\"ds-band-card\" href=\"#\"><b>Introduction</b><span>What Vital is, who it serves and where it stops.</span></a><a class=\"ds-band-card\" href=\"#\"><b>Install</b><span>Claude Code, claude.ai and Cowork, Codex and others.</span></a></div></section>",
+      "css": ".ds-band { position: relative; isolation: isolate; padding: 3rem 2rem; background: var(--vt-band); color: var(--vt-band-foreground); font-family: var(--sl-font, 'Host Grotesk Variable', ui-sans-serif, system-ui, sans-serif); overflow: hidden; } .ds-band::before { content: ''; position: absolute; inset: 0; z-index: -1; background-color: var(--vt-band-line); -webkit-mask-image: url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='384' height='384' fill='none' stroke='black' stroke-width='1'%3E%3Cpath d='M.5 0v384M96.5 0v384M192.5 0v384M288.5 0v384M0 .5h384M0 96.5h384M0 192.5h384M0 288.5h384'/%3E%3Cpath d='M144.5 0v96M96 48.5h96M120.5 0v48M96 24.5h48M336.5 192v96M288 240.5h96M48.5 288v96M0 336.5h96M24.5 336v48M0 360.5h48M240.5 96v96M192 144.5h96M216.5 144v48M192 168.5h48M264.5 96v48M240 120.5h48'/%3E%3C/svg%3E\"); mask-image: url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='384' height='384' fill='none' stroke='black' stroke-width='1'%3E%3Cpath d='M.5 0v384M96.5 0v384M192.5 0v384M288.5 0v384M0 .5h384M0 96.5h384M0 192.5h384M0 288.5h384'/%3E%3Cpath d='M144.5 0v96M96 48.5h96M120.5 0v48M96 24.5h48M336.5 192v96M288 240.5h96M48.5 288v96M0 336.5h96M24.5 336v48M0 360.5h48M240.5 96v96M192 144.5h96M216.5 144v48M192 168.5h48M264.5 96v48M240 120.5h48'/%3E%3C/svg%3E\"); mask-position: center top; } .ds-band h2 { margin: 0 0 2.5rem; font-size: clamp(2.75rem, 1.6rem + 3.6vw, 4.5rem); font-weight: 500; line-height: 0.95; letter-spacing: -0.04em; } .ds-band-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1rem; } .ds-band-card { display: grid; gap: 0.25rem; padding: 1rem 1.25rem; border: 1px solid color-mix(in oklch, var(--vt-band-foreground) 35%, transparent); border-radius: 4px; background: var(--vt-band); color: var(--vt-band-foreground); text-decoration: none; transition: border-color 150ms ease-out, background-color 150ms ease-out; } .ds-band-card span { font-size: 0.875rem; color: var(--vt-band-muted); } .ds-band-card:hover { background: color-mix(in oklch, var(--vt-band-foreground) 8%, var(--vt-band)); border-color: var(--vt-band-foreground); } .ds-band-card:focus-visible { outline: 2px solid var(--vt-band-foreground); outline-offset: 2px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Ruled Spec",
+    "overview": "The name is derived from the shipped system, not chosen by the user. The user chose \"Engineered\" as the feel, Vital's teal as the one brand colour, and free self-hosted faces: Host Grotesk and Geist Mono.\n\nVital's docs read like a published protocol specification: white ground, near-black ink, 1px rules, squared controls, and one teal that does a fixed set of jobs. Depth comes from rules and fills, not from shadow. Every section opens on a rule. Type is very large wherever it is not data: the home headline fills the frame edge to edge, page titles and home section openers are display size. Tables, code and the reading column stay at reading size. Controls, code, table column heads, pagination labels and page metadata are set in mono, so whatever you can press or copy reads as an instrument label.\n\nThe system rejects the rounded-pill SaaS-docs look the site had before: pills, soft shadowed cards, blue links on a tinted grey.",
+    "keyCharacteristics": [
+      "One teal with fixed jobs. Everything else is ink, neutral, or a status colour.",
+      "4px corners on controls, 8px on panels, 1px hairlines, no visible shadows.",
+      "Host Grotesk for text, Geist Mono for controls and data labels.",
+      "Display type wherever there is no data; reading size wherever there is.",
+      "Sections open on a full-width rule.",
+      "Light and dark are both first-class; dark is a full token set, not an inversion filter."
+    ],
+    "rules": [
+      {
+        "name": "The Fixed Jobs Rule",
+        "body": "Teal does four jobs: primary buttons, links, where you are (the current sidebar entry, the contents-rail stroke, the focus ring, the caret, the selection tint) and the home band. Any other coloured element must be a status. A new teal element needs to be one of those jobs.",
+        "section": "colors"
+      },
+      {
+        "name": "The Token Source Rule",
+        "body": "Colours come from `src/styles/theme.css` only. Components and `brand.css` reference `--vt-*` tokens or Starlight slots, and derive tints with `color-mix` in OKLCH; they never carry a literal colour.",
+        "section": "colors"
+      },
+      {
+        "name": "The Inverted Chip Rule",
+        "body": "The wordmark chip is ink with a bright teal mark in light, and a light chip with Vital Teal mark in dark, because an ink chip disappears on the dark ground.",
+        "section": "colors"
+      },
+      {
+        "name": "The Not-Data Rule",
+        "body": "Type gets large only where it carries no data: the home headline, home section openers, page titles. Tables, code, reference rows and the reading column stay at reading size.",
+        "section": "typography"
+      },
+      {
+        "name": "The Weight Split Rule",
+        "body": "Display sizes are weight 500 at -0.04em; prose headings (h2, h3) are weight 600. Don't put 600 on a display size or 500 on a prose heading.",
+        "section": "typography"
+      },
+      {
+        "name": "The Instrument Label Rule",
+        "body": "Mono sets buttons, the header link, code, `kbd`, table column heads, pagination labels and page metadata. The wordmark is the exception: Host Grotesk 600 at 0.9375rem.",
+        "section": "typography"
+      },
+      {
+        "name": "The Measured Headline Rule",
+        "body": "The hero's divisors (9.75 wide, 5.25 narrow) are the longest line's measured em width plus slack. Each sentence is its own `.vt-line` span. If the headline copy changes, measure it again and change the divisors.",
+        "section": "typography"
+      },
+      {
+        "name": "The Hairline Depth Rule",
+        "body": "Things are separated by a 1px line or a fill step, never by a shadow. Hover is a border going to ink, not a lift.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** take every colour from `src/styles/theme.css` tokens and mix tints with `color-mix(in oklch, ...)`.",
+      "**Do** keep teal to its four jobs: primary buttons, links, where you are, the home band.",
+      "**Do** open a section with a 1px `rule` line across the column and 1.5rem beneath it.",
+      "**Do** use 4px corners on controls and 8px on panels.",
+      "**Do** set buttons, the header link, code, table column heads, pagination labels and page metadata in Geist Mono.",
+      "**Do** set display sizes at weight 500 and -0.04em, and prose headings at 600.",
+      "**Do** cap prose at 37em and let tables and code span the column.",
+      "**Do** give every motion a reduced-motion alternative written next to it.",
+      "**Do** caption sample products (Tallyho, Corvane) as samples wherever they appear."
+    ],
+    "donts": [
+      "**Don't** use shadows for depth or hover; use a fill step or an ink border.",
+      "**Don't** use pill shapes, soft shadowed cards, or blue links on a tinted grey.",
+      "**Don't** colour an element that is not one of teal's jobs or a status.",
+      "**Don't** set tables, code, reference rows or reading text at display size.",
+      "**Don't** put a coloured side stripe on callouts or cards; tint the border and the fill instead.",
+      "**Don't** hard-code colours in components or `brand.css`.",
+      "**Don't** change the home headline's copy without measuring it again and updating its divisors."
+    ]
+  }
+}

@@ -20,6 +20,8 @@ give, the less Vital has to ask. See [Asking for work](/start/asking/).
 /vital:launch Tallyho — a $29/month Shopify app that auto-tags orders by fulfilment risk; solo founder, launching in 6 weeks
 ```
 
+Tallyho is a sample product, not a real app.
+
 Vital then does the following, in order:
 
 1. **Reads the workspace.** If `.vital/INDEX.md` exists, it reports what is already there and does

@@ -4,23 +4,33 @@
  */
 :root,
 :root[data-theme="light"] {
-  --vt-radius: 0.625rem;
+  --vt-radius: 0.5rem;
   --vt-background: oklch(1 0 0);
-  --vt-foreground: oklch(0.16 0.005 200);
-  --vt-card: oklch(0.99 0.002 200);
-  --vt-primary: oklch(0.21 0.005 200);
-  --vt-primary-foreground: oklch(0.985 0 0);
-  --vt-muted: oklch(0.965 0.004 200);
-  --vt-muted-foreground: oklch(0.5 0.01 200);
-  --vt-border: oklch(0.92 0.004 200);
-  --vt-link: oklch(0.47 0.105 245);
+  --vt-foreground: oklch(0.215 0.008 230);
+  --vt-card: oklch(0.973 0.005 265);
+  --vt-primary: var(--vt-brand);
+  --vt-primary-foreground: oklch(1 0 0);
+  --vt-muted: oklch(0.966 0.005 265);
+  --vt-muted-foreground: oklch(0.5 0.012 255);
+  --vt-border: oklch(0.915 0.006 255);
+  --vt-rule: oklch(0.83 0.006 255);
+  --vt-link: var(--vt-brand-ink);
   --vt-ring: var(--vt-brand);
   --vt-ok: oklch(0.455 0.105 152);
   --vt-wait: oklch(0.49 0.115 62);
   --vt-bad: oklch(0.5 0.185 28);
   --vt-note: oklch(0.47 0.105 245);
-  --vt-brand: oklch(0.511 0.096 186.4);
-  --vt-brand-foreground: oklch(0.985 0 0);
+  --vt-brand: oklch(0.52 0.11 185);
+  --vt-brand-foreground: oklch(1 0 0);
+  --vt-brand-ink: oklch(0.45 0.095 186);
+  --vt-brand-soft: oklch(0.962 0.024 185);
+  --vt-chip: var(--vt-foreground);
+  --vt-chip-foreground: oklch(1 0 0);
+  --vt-chip-mark: oklch(0.8 0.13 182);
+  --vt-band: oklch(0.49 0.1 186);
+  --vt-band-foreground: oklch(1 0 0);
+  --vt-band-muted: oklch(0.95 0.02 185);
+  --vt-band-line: oklch(1 0 0 / 16%);
   --sl-color-black: var(--vt-background);
   --sl-color-white: var(--vt-foreground);
   --sl-color-gray-1: var(--vt-foreground);
@@ -31,8 +41,8 @@
   --sl-color-gray-6: var(--vt-muted);
   --sl-color-gray-7: var(--vt-muted);
   --sl-color-accent: var(--vt-brand);
-  --sl-color-accent-high: color-mix(in oklch, var(--vt-brand) 72%, var(--vt-foreground));
-  --sl-color-accent-low: color-mix(in oklch, var(--vt-brand) 14%, var(--vt-background));
+  --sl-color-accent-high: var(--vt-brand-ink);
+  --sl-color-accent-low: var(--vt-brand-soft);
   --sl-color-green: var(--vt-ok);
   --sl-color-green-high: var(--vt-ok);
   --sl-color-green-low: color-mix(in oklch, var(--vt-ok) 11%, var(--vt-background));
@@ -63,21 +73,31 @@
   color-scheme: light;
 }
 :root[data-theme="dark"] {
-  --vt-background: oklch(0.155 0.004 200);
-  --vt-foreground: oklch(0.97 0.003 200);
-  --vt-card: oklch(0.2 0.005 200);
-  --vt-primary: oklch(0.93 0.004 200);
-  --vt-primary-foreground: oklch(0.2 0.005 200);
-  --vt-muted: oklch(0.26 0.006 200);
-  --vt-muted-foreground: oklch(0.72 0.01 200);
-  --vt-border: oklch(1 0 0 / 11%);
-  --vt-link: oklch(0.76 0.1 240);
+  --vt-background: oklch(0.175 0.004 230);
+  --vt-foreground: oklch(0.945 0.008 240);
+  --vt-card: oklch(0.215 0.008 230);
+  --vt-primary: var(--vt-brand);
+  --vt-primary-foreground: oklch(0.175 0.004 230);
+  --vt-muted: oklch(0.245 0.009 230);
+  --vt-muted-foreground: oklch(0.72 0.012 240);
+  --vt-border: oklch(0.29 0.01 230);
+  --vt-rule: oklch(0.38 0.012 230);
+  --vt-link: var(--vt-brand);
   --vt-ok: oklch(0.77 0.1 152);
   --vt-wait: oklch(0.8 0.12 75);
   --vt-bad: oklch(0.71 0.16 28);
   --vt-note: oklch(0.76 0.1 240);
-  --vt-brand: oklch(0.777 0.152 181.9);
-  --vt-brand-foreground: oklch(0.155 0.004 200);
+  --vt-brand: oklch(0.8 0.13 182);
+  --vt-brand-foreground: oklch(0.175 0.004 230);
+  --vt-brand-ink: oklch(0.86 0.1 182);
+  --vt-brand-soft: oklch(0.28 0.045 186);
+  --vt-chip: oklch(0.945 0.008 240);
+  --vt-chip-foreground: oklch(0.175 0.004 230);
+  --vt-chip-mark: oklch(0.52 0.11 185);
+  --vt-band: oklch(0.38 0.075 186);
+  --vt-band-foreground: oklch(0.985 0 0);
+  --vt-band-muted: oklch(0.88 0.035 185);
+  --vt-band-line: oklch(1 0 0 / 13%);
   --sl-color-black: var(--vt-background);
   --sl-color-white: var(--vt-foreground);
   --sl-color-gray-1: var(--vt-foreground);
@@ -88,8 +108,8 @@
   --sl-color-gray-6: var(--vt-muted);
   --sl-color-gray-7: var(--vt-muted);
   --sl-color-accent: var(--vt-brand);
-  --sl-color-accent-high: color-mix(in oklch, var(--vt-brand) 72%, var(--vt-foreground));
-  --sl-color-accent-low: color-mix(in oklch, var(--vt-brand) 14%, var(--vt-background));
+  --sl-color-accent-high: var(--vt-brand-ink);
+  --sl-color-accent-low: var(--vt-brand-soft);
   --sl-color-green: var(--vt-ok);
   --sl-color-green-high: var(--vt-ok);
   --sl-color-green-low: color-mix(in oklch, var(--vt-ok) 11%, var(--vt-background));
@@ -120,6 +140,7 @@
   color-scheme: dark;
 }
 :root {
-  --sl-font: "Inter Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-  --sl-font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --sl-font:
+    "Host Grotesk Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --sl-font-mono: "Geist Mono Variable", ui-monospace, "SF Mono", Menlo, monospace;
 }

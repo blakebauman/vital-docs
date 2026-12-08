@@ -42,11 +42,15 @@ A small self-serve product:
 /vital:launch Tallyho — a $29/month Shopify app that auto-tags orders by fulfilment risk. it's just me, launching in 6 weeks, no audience yet
 ```
 
+Tallyho is a sample product, not a real app.
+
 An enterprise product:
 
 ```text
 /vital:launch we're taking Corvane to market — it's a data-residency control plane for banks, $180k ACV, 3 design partners, SOC 2 Type II done. 9 month horizon.
 ```
+
+Corvane is a sample product, not a real platform.
 
 Resuming. With a workspace present, the argument can be empty:
 

@@ -1,44 +1,49 @@
 /*
  * The site's look on top of Starlight. Colours come only from theme.css: Starlight's slots, plus
  * `--vt-*` for the site's own token names. Hand-written and safe to edit.
+ *
+ * The system: squared controls (4px), panels at 8px, 1px hairlines and no shadows. Teal has four
+ * jobs (primary buttons, links, where you are, the home band); "where you are" includes the focus
+ * ring, caret and selection. Nothing else is coloured unless it is a status. Host Grotesk sets the text; Geist Mono sets code and the controls' labels.
  */
 
 :root {
-  /* A 48px header bar. */
-  --sl-nav-height: 3rem;
+  --sl-nav-height: 3.75rem;
   --sl-content-width: 48rem;
-  --sl-text-h1: clamp(1.75rem, 1.3rem + 1.4vw, 2.25rem);
-  --sl-text-h2: 1.375rem;
-  --sl-text-h3: 1.0625rem;
-  --sl-text-h4: 0.9375rem;
-  /* Controls are pills; panels have 24px corners. */
-  --vt-pill: 999px;
-  --vt-r-panel: 1.5rem;
-  --vt-r-md: calc(var(--vt-radius) * 0.8);
-  /* A hairline edge drawn as a shadow (cards). */
-  --vt-hairline: 0 0 0 1px color-mix(in oklch, var(--vt-foreground) 10%, transparent);
+  /* The type roles. Large type is reserved for what is not data: the home headline fills the
+     frame, section openers on the home page and docs page titles are display size. Tables,
+     code and the reading column stay at reading size. */
+  --vt-text-display: clamp(2.75rem, 1.6rem + 3.6vw, 4.5rem);
+  --sl-text-h1: clamp(2.5rem, 1.55rem + 3vw, 4rem);
+  --sl-text-h2: 1.75rem;
+  --sl-text-h3: 1.25rem;
+  --sl-text-h4: 1.0625rem;
+  --vt-text-lede: clamp(1.125rem, 1.05rem + 0.35vw, 1.375rem);
+  --vt-r-control: 4px;
+  --vt-r-panel: var(--vt-radius);
 }
 
 body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  font-feature-settings: "ss01";
 }
 
 /* ── Browser surfaces ───────────────────────────────────────────────────── */
 
 ::selection {
-  background-color: color-mix(in oklch, var(--vt-brand) 22%, transparent);
+  background-color: color-mix(in oklch, var(--vt-brand) 24%, transparent);
 }
 
-/* Focus: the brand ring as an outline. */
 :where(a, button, summary, select, input, [tabindex]):focus-visible {
   outline: 2px solid var(--vt-ring);
   outline-offset: 2px;
-  border-radius: 4px;
+  border-radius: var(--vt-r-control);
 }
 
 html {
-  scrollbar-color: var(--vt-border) transparent;
+  scrollbar-color: var(--vt-rule) transparent;
+  caret-color: var(--vt-brand);
 }
 
 * {
@@ -58,35 +63,44 @@ html {
 
 /* ── Top bar ────────────────────────────────────────────────────────────── */
 
-/* `header.header`, not `.header`: Starlight's inner header div shares the class. */
+/* `header.header`, not `.header`: Starlight's inner header div shares the class. The bar is the
+   page's ground with no rule under it; the sidebar and rail start below it. */
 header.header {
-  border-bottom: 1px solid var(--vt-border);
+  border-bottom: 0;
+  background: var(--vt-background);
 }
 
-/* The wordmark: the mark in brand, then "Vital", semibold, tight. */
-.site-title img {
-  width: 1.25rem;
-  height: 1.25rem;
-}
-
-.site-title {
-  gap: 0.5rem;
+/* The wordmark: a label chip, the pulse mark in teal and "Vital" on ink (a light chip in dark). */
+.site-title.vt-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4375rem;
+  height: 2.125rem;
+  padding-inline: 0.625rem 0.75rem;
   flex-shrink: 0;
-  white-space: nowrap;
+  border-radius: var(--vt-r-control);
+  background: var(--vt-chip);
+  color: var(--vt-chip-foreground);
   font-size: 0.9375rem;
   font-weight: 600;
-  letter-spacing: -0.015em;
-  color: var(--vt-foreground);
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  text-decoration: none;
 }
 
-/* Search reads as an input: a 32px pill on a filled ground, no border. The ground
-   is the muted step, not the input fill: muted text on the input fill is 4.4:1 in the light theme,
-   under AA for a 13px label. */
+.site-title.vt-chip svg {
+  width: 1.0625rem;
+  height: 1.0625rem;
+  color: var(--vt-chip-mark);
+}
+
+/* Search reads as a field: a 34px box on the panel fill, square corners. The ground is the muted
+   step so its 13px muted label keeps AA. */
 site-search > button[data-open-modal] {
   position: relative;
-  height: 2rem;
-  border: 1px solid transparent;
-  border-radius: var(--vt-pill);
+  height: 2.125rem;
+  border: 1px solid var(--vt-border);
+  border-radius: var(--vt-r-control);
   background: var(--vt-muted);
   color: var(--vt-muted-foreground);
   font-size: 0.8125rem;
@@ -94,15 +108,17 @@ site-search > button[data-open-modal] {
 }
 
 site-search > button[data-open-modal]:hover {
+  border-color: var(--vt-rule);
   color: var(--vt-foreground);
 }
 
 site-search kbd {
   background: var(--vt-background);
-  border-radius: 4px;
+  border-radius: 3px;
+  font-family: var(--sl-font-mono);
 }
 
-/* On a phone the search pill is an icon: widen what a finger can hit to 44px without growing it. */
+/* On a phone the search box is an icon: widen what a finger can hit to 44px without growing it. */
 @media (max-width: 50rem) {
   site-search > button[data-open-modal]::after {
     content: "";
@@ -111,36 +127,56 @@ site-search kbd {
   }
 }
 
-/* The header's one button: an ink fill, 32px pill. */
-.vt-header-button {
+/* The header's one link, set in mono and underlined like every control label. */
+.vt-header-link {
   display: inline-flex;
   align-items: center;
-  height: 2rem;
-  padding-inline: 0.75rem;
-  border-radius: var(--vt-pill);
-  background: var(--vt-primary);
-  color: var(--vt-primary-foreground);
+  gap: 0.25rem;
+  font-family: var(--sl-font-mono);
   font-size: 0.8125rem;
   font-weight: 500;
-  text-decoration: none;
+  color: var(--vt-link);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
   white-space: nowrap;
 }
 
-.vt-header-button:hover {
-  background: color-mix(in oklch, var(--vt-primary) 80%, transparent);
+.vt-header-link:hover {
+  color: var(--vt-foreground);
 }
 
 starlight-theme-select select {
   font-size: 0.8125rem;
 }
 
-/* Table of contents on a rail (TableOfContents.astro): a hairline down the entries' start, the
-   current entry's stretch of it in ink. Entries are muted until hovered or current, then ink 500. */
+/* The phone menu and contents toggles: squared, on the same fill as the search box. */
+.sl-menu-button {
+  border: 1px solid var(--vt-border);
+  border-radius: var(--vt-r-control);
+  background: var(--vt-muted);
+  color: var(--vt-foreground);
+  box-shadow: none;
+}
+
+mobile-starlight-toc .toggle {
+  border-radius: var(--vt-r-control);
+}
+
+/* ── Table of contents (TableOfContents.astro) ─────────────────────────── */
+
+starlight-toc h2,
+mobile-starlight-toc .toggle {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--vt-foreground);
+}
+
 starlight-toc a {
   padding-block: 0.375rem;
   padding-inline: calc(1rem * var(--depth) + 1.125rem) 0.5rem;
   border-radius: 0;
-  font-size: 0.8125rem;
+  font-size: 0.875rem;
   line-height: 1.375;
   color: var(--vt-muted-foreground);
   text-decoration: none;
@@ -174,49 +210,61 @@ mobile-starlight-toc a[aria-current="true"] {
   font-weight: 500;
 }
 
-/* Starlight's check mark beside the current entry takes the text accent (the link blue); where
-   you are is ink, never a colour. */
 mobile-starlight-toc a[aria-current="true"]::after {
-  background-color: var(--vt-foreground);
+  background-color: var(--vt-brand);
 }
 
-/* The right column sits on the page without a rule between it and the content. */
 .right-sidebar {
   border-inline-start: 0;
 }
 
-/* ── Sidebar (ghost items) ──────────────────────────────────────────────── */
+/* ── Sidebar ────────────────────────────────────────────────────────────── */
+
+/* No rule down the left: groups are set apart by their ink labels and the space between them. */
+.sidebar-pane {
+  border-inline-end: 0;
+}
 
 .sidebar-content {
   --sl-sidebar-item-padding-inline: 0.625rem;
 }
 
+.sidebar-content ul ul li {
+  margin-inline-start: 0;
+  border-inline-start: 0;
+  padding-inline-start: 0;
+}
+
+.sidebar-content .top-level > li + li {
+  margin-top: 1.25rem;
+}
+
 .sidebar-content .large {
-  font-size: 0.875rem;
+  font-size: 0.9375rem;
   font-weight: 600;
   color: var(--vt-foreground);
 }
 
 .sidebar-content a {
-  font-size: 0.875rem;
+  padding-block: 0.375rem;
+  font-size: 0.9375rem;
   color: var(--vt-muted-foreground);
-  border-radius: var(--vt-pill);
+  border-radius: var(--vt-r-control);
 }
 
 .sidebar-content a:hover {
   color: var(--vt-foreground);
 }
 
-/* Where you are: the raised fill, ink and 500. */
+/* Where you are: teal text on a pale teal fill. */
 .sidebar-content a[aria-current="page"],
 .sidebar-content a[aria-current="page"]:hover,
 .sidebar-content a[aria-current="page"]:focus {
-  background: var(--vt-muted);
-  color: var(--vt-foreground);
+  background: var(--vt-brand-soft);
+  color: var(--vt-brand-ink);
   font-weight: 500;
 }
 
-/* Under forced colours the fill is overridden: the item takes a hairline outline. */
 @media (forced-colors: active) {
   .sidebar-content a[aria-current="page"]:not(:focus-visible) {
     outline: 1px solid CanvasText;
@@ -226,38 +274,53 @@ mobile-starlight-toc a[aria-current="true"]::after {
 
 /* ── Page header ────────────────────────────────────────────────────────── */
 
+.content-panel {
+  border-top: 0;
+}
+
 .vt-page-header {
-  margin-top: 1rem;
+  margin-top: 1.5rem;
 }
 
 .vt-page-header h1 {
   font-size: var(--sl-text-h1);
-  font-weight: 600;
-  line-height: 1.15;
-  letter-spacing: -0.015em;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.04em;
   color: var(--vt-foreground);
 }
 
 .vt-page-header .vt-lede {
-  margin-top: 0.5rem;
-  max-width: 68ch;
-  font-size: 1.0625rem;
-  line-height: 1.55;
+  margin-top: 1rem;
+  max-width: 52ch;
+  font-size: var(--vt-text-lede);
+  line-height: 1.45;
+  text-wrap: pretty;
   color: var(--vt-muted-foreground);
 }
 
 /* ── Prose ──────────────────────────────────────────────────────────────── */
 
 .sl-markdown-content {
-  line-height: 1.7;
+  line-height: 1.75;
 }
 
-/* A section opens on a hairline. Starlight wraps a heading in `.sl-heading-wrapper` for its anchor
+/* Prose keeps a reading measure inside the column; tables and code still use its full width. */
+.sl-markdown-content > :is(p, ul, ol) {
+  max-width: 37em; /* About 75 characters of Host Grotesk body text. */
+}
+
+.sl-markdown-content :is(p, li, dd),
+.vt-split dd {
+  text-wrap: pretty;
+}
+
+/* A section opens on a rule. Starlight wraps a heading in `.sl-heading-wrapper` for its anchor
    link, so the rule goes on the wrapper and spans the column. */
 .sl-markdown-content .sl-heading-wrapper.level-h2 {
-  margin-top: 2.75rem;
-  padding-top: 1.25rem;
-  border-top: 1px solid var(--vt-border);
+  margin-top: 3.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--vt-rule);
 }
 
 .sl-markdown-content > .sl-heading-wrapper.level-h2:first-child {
@@ -268,20 +331,22 @@ mobile-starlight-toc a[aria-current="true"]::after {
 
 .sl-markdown-content h2:not(:where(.not-content *)) {
   font-weight: 600;
-  letter-spacing: -0.005em;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
   color: var(--vt-foreground);
 }
 
 .sl-markdown-content h3:not(:where(.not-content *)) {
-  margin-top: 2rem;
+  margin-top: 2.25rem;
   font-weight: 600;
+  letter-spacing: -0.01em;
   color: var(--vt-foreground);
 }
 
-/* Links are blue and underlined; every other colour is a status. */
+/* Links are teal and underlined; every other colour is a status. */
 .sl-markdown-content a:not(:where(.not-content *)) {
   color: var(--vt-link);
-  text-decoration-color: color-mix(in oklch, var(--vt-link) 35%, transparent);
+  text-decoration-color: color-mix(in oklch, var(--vt-link) 40%, transparent);
   text-decoration-thickness: 1px;
   text-underline-offset: 3px;
 }
@@ -291,12 +356,12 @@ mobile-starlight-toc a[aria-current="true"]::after {
 }
 
 .sl-markdown-content code:not(:where(.not-content *, pre *)) {
-  padding: 0.1em 0.35em;
-  border: 0;
-  border-radius: 4px;
-  background: var(--vt-muted);
+  padding: 0.125em 0.375em;
+  border: 1px solid var(--vt-border);
+  border-radius: var(--vt-r-control);
+  background: var(--vt-card);
   color: var(--vt-foreground);
-  font-size: 0.875em;
+  font-size: 0.8125em;
 }
 
 .sl-markdown-content strong {
@@ -305,7 +370,7 @@ mobile-starlight-toc a[aria-current="true"]::after {
 }
 
 .sl-markdown-content hr {
-  border-color: var(--vt-border);
+  border-color: var(--vt-rule);
 }
 
 /* ── Tables (label-size column heads, hairline rows) ───────────────────── */
@@ -317,7 +382,7 @@ mobile-starlight-toc a[aria-current="true"]::after {
 }
 
 .sl-markdown-content :is(th, td):not(:where(.not-content *)) {
-  padding: 0.5rem 0.75rem;
+  padding: 0.625rem 0.75rem;
   border: 0;
   border-bottom: 1px solid var(--vt-border);
   vertical-align: top;
@@ -327,25 +392,36 @@ mobile-starlight-toc a[aria-current="true"]::after {
   padding-inline-start: 0;
 }
 
-/* Column labels: 12px 500, muted, sentence case (no uppercase). */
+/* On a wide screen a table spans the column, so its rules line up with the section rules. Narrower,
+   Starlight's block table keeps its sideways scroll. */
+@media (min-width: 72rem) {
+  .sl-markdown-content table:not(:where(.not-content *)) {
+    display: table;
+    width: 100%;
+  }
+}
+
+/* Column labels: mono, 12px, muted, sentence case, on the table's heavier rule. */
 .sl-markdown-content th:not(:where(.not-content *)) {
   background: none;
+  border-bottom-color: var(--vt-rule);
+  font-family: var(--sl-font-mono);
   font-size: 0.75rem;
   font-weight: 500;
   color: var(--vt-muted-foreground);
 }
 
 .sl-markdown-content tbody tr:hover {
-  background: color-mix(in oklch, var(--vt-muted) 50%, transparent);
+  background: color-mix(in oklch, var(--vt-muted) 60%, transparent);
 }
 
 /* ── Callouts: a 1px tinted border and fill, never a coloured side stripe ── */
 
 .starlight-aside {
   --vt-aside: var(--vt-foreground);
-  border: 1px solid color-mix(in oklch, var(--vt-aside) 30%, transparent);
-  border-radius: var(--vt-radius);
-  background: color-mix(in oklch, var(--vt-aside) 6%, var(--vt-background));
+  border: 1px solid color-mix(in oklch, var(--vt-aside) 28%, transparent);
+  border-radius: var(--vt-r-panel);
+  background: color-mix(in oklch, var(--vt-aside) 5%, var(--vt-background));
   color: var(--sl-color-text);
   --sl-color-asides-text-accent: var(--vt-aside);
   --sl-color-asides-border: transparent;
@@ -370,60 +446,79 @@ mobile-starlight-toc a[aria-current="true"]::after {
   line-height: 1.35;
 }
 
-/* ── Buttons (32–36px pills) ───────────────────────────────────────────── */
+/* ── Buttons: square, mono labels ──────────────────────────────────────── */
 
 .sl-link-button {
-  min-height: 2.25rem;
-  padding: 0.5rem 0.875rem;
-  border-radius: var(--vt-pill);
+  min-height: 2.5rem;
+  padding: 0.5rem 1rem;
+  gap: 0.5rem;
+  border: 1px solid transparent;
+  border-radius: var(--vt-r-control);
+  font-family: var(--sl-font-mono);
   font-size: 0.875rem;
   font-weight: 500;
   line-height: 1.25;
   box-shadow: none;
+  transition:
+    background-color 150ms ease-out,
+    border-color 150ms ease-out,
+    color 150ms ease-out;
+}
+
+.sl-link-button svg {
+  width: 1rem;
+  height: 1rem;
 }
 
 .sl-link-button.primary {
   background: var(--vt-primary);
-  border-color: transparent;
   color: var(--vt-primary-foreground);
 }
 
 .sl-link-button.primary:hover {
-  background: color-mix(in oklch, var(--vt-primary) 80%, transparent);
+  background: color-mix(in oklch, var(--vt-primary) 86%, var(--vt-foreground));
 }
 
 .sl-link-button.secondary {
   background: transparent;
-  border-color: var(--vt-border);
+  border-color: var(--vt-rule);
   color: var(--vt-foreground);
 }
 
 .sl-link-button.secondary:hover {
-  background: var(--vt-muted);
+  border-color: var(--vt-foreground);
 }
 
 .sl-link-button.minimal {
-  color: var(--vt-foreground);
-  padding-inline: 0.25rem;
+  padding-inline: 0 0.25rem;
+  color: var(--vt-link);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
 }
 
-/* ── Cards: a panel with a hairline ring ───────────────────────────────── */
+.sl-link-button.minimal:hover {
+  color: var(--vt-foreground);
+}
+
+/* ── Cards: a hairline box, no shadow ──────────────────────────────────── */
 
 .sl-link-card,
 .card {
-  border: 0;
+  border: 1px solid var(--vt-border);
   border-radius: var(--vt-r-panel);
-  background: var(--vt-card);
-  box-shadow: var(--vt-hairline);
+  background: var(--vt-background);
+  box-shadow: none;
+  transition: border-color 150ms ease-out;
 }
 
 .sl-link-card:hover {
-  background: var(--vt-card);
-  box-shadow: 0 0 0 1px color-mix(in oklch, var(--vt-foreground) 25%, transparent);
+  background: var(--vt-background);
+  border-color: var(--vt-foreground);
 }
 
 .sl-link-card .title {
-  font-size: 0.9375rem;
+  font-size: 1rem;
   font-weight: 600;
   color: var(--vt-foreground);
 }
@@ -435,18 +530,22 @@ mobile-starlight-toc a[aria-current="true"]::after {
 
 .pagination-links a {
   border: 1px solid var(--vt-border);
-  border-radius: var(--vt-radius);
+  border-radius: var(--vt-r-panel);
   background: transparent;
   box-shadow: none;
   color: var(--vt-muted-foreground);
+  font-family: var(--sl-font-mono);
+  font-size: 0.75rem;
+  transition: border-color 150ms ease-out;
 }
 
 .pagination-links a:hover {
-  background: var(--vt-muted);
+  border-color: var(--vt-foreground);
 }
 
 .pagination-links .link-title {
   color: var(--vt-foreground);
+  font-family: var(--sl-font);
   font-size: 1rem;
   font-weight: 600;
 }
@@ -455,44 +554,226 @@ mobile-starlight-toc a[aria-current="true"]::after {
   box-shadow: none;
 }
 
+/* Last updated and Edit page sit under the page as small mono metadata. */
+.meta {
+  font-family: var(--sl-font-mono);
+  font-size: 0.75rem;
+}
+
 /* ── Home (splash) ──────────────────────────────────────────────────────── */
 
+/* The home band's grid reaches past the viewport. `clip`, not `hidden`, trims it without making the
+   frame a scroll container, so sticky elements inside still stick. On the body the value would
+   pass to the viewport, which does not clip. */
+.main-frame {
+  overflow-x: clip;
+  /* The home headline sizes itself from this frame's width (cqi). */
+  container-type: inline-size;
+}
+
 .hero {
-  padding-bottom: 0.5rem;
+  padding-bottom: 1rem;
 }
 
 .hero .stack {
+  gap: 2rem;
   text-align: start;
 }
 
 .hero .copy {
+  gap: 1.25rem;
   align-items: flex-start;
 }
 
 .hero .actions {
   justify-content: flex-start;
-  gap: 0.75rem 1rem;
+  gap: 0.75rem;
 }
 
+/* The headline fills the frame: it breaks out of the column to the header's side margins, and its
+   size is the frame's width over the longest line's measured width in em (Host Grotesk 500 at
+   -0.04em, plus a little slack). Wide: one line per sentence, "Vital takes it to market." being
+   the longer at 9.58em. Narrow: each sentence wraps into two lines, "the product." being the
+   longest at 5.07em. Change the copy and these divisors change with it. */
 .hero h1 {
-  max-width: 22ch;
-  font-size: clamp(2rem, 1.4rem + 2.6vw, 3.25rem);
-  font-weight: 600;
-  line-height: 1.08;
-  letter-spacing: -0.025em;
+  --vt-fill: calc(100cqi - 2 * var(--sl-nav-pad-x));
+  width: var(--vt-fill);
+  max-width: none;
+  margin-inline-start: calc(50% - 50cqi + var(--sl-nav-pad-x));
+  font-size: calc(var(--vt-fill) / 5.25);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.04em;
   color: var(--vt-foreground);
+  text-wrap: wrap;
+}
+
+.hero h1 .vt-line {
+  display: block;
+}
+
+@media (min-width: 50rem) {
+  .hero h1 {
+    font-size: calc(var(--vt-fill) / 9.75);
+    line-height: 0.96;
+  }
+
+  .hero h1 .vt-line {
+    white-space: nowrap;
+  }
 }
 
 .hero .tagline {
-  max-width: 62ch;
-  font-size: clamp(1rem, 0.95rem + 0.3vw, 1.125rem);
-  line-height: 1.6;
+  max-width: 52ch;
+  font-size: var(--vt-text-lede);
+  line-height: 1.45;
+  text-wrap: pretty;
   color: var(--vt-muted-foreground);
 }
 
 @media (min-width: 50rem) {
   .hero {
     grid-template-columns: 1fr;
-    padding-block: clamp(2.5rem, 1rem + 6vmin, 5rem) 1.5rem;
+    padding-block: clamp(3rem, 1rem + 9vmin, 6.5rem) 2rem;
   }
+}
+
+/* A caption under the install commands. */
+.sl-markdown-content .vt-caption {
+  margin-top: 0.75rem;
+  font-size: 0.875rem;
+  color: var(--vt-muted-foreground);
+}
+
+/* A section with its heading in a left column and ruled rows on the right. */
+.vt-split {
+  display: grid;
+  gap: 1.5rem;
+  margin-top: 4.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--vt-rule);
+}
+
+.vt-split h2 {
+  font-size: var(--vt-text-display);
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  line-height: 0.95;
+  color: var(--vt-foreground);
+}
+
+.vt-split dl > div {
+  display: grid;
+  gap: 0.375rem;
+  padding-block: 1.25rem;
+  border-top: 1px solid var(--vt-border);
+}
+
+.vt-split dl > div:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.vt-split dt {
+  font-weight: 600;
+  color: var(--vt-foreground);
+}
+
+.vt-split dd {
+  margin: 0;
+  line-height: 1.65;
+  color: var(--vt-muted-foreground);
+}
+
+.vt-split dd a {
+  color: var(--vt-link);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in oklch, var(--vt-link) 40%, transparent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.vt-split dd a:hover {
+  text-decoration-color: currentColor;
+}
+
+.vt-split code {
+  padding: 0.125em 0.375em;
+  border: 1px solid var(--vt-border);
+  border-radius: var(--vt-r-control);
+  background: var(--vt-card);
+  color: var(--vt-foreground);
+  font-size: 0.8125em;
+}
+
+@media (min-width: 50rem) {
+  .vt-split {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    gap: 2.5rem;
+  }
+
+  .vt-split dl > div {
+    grid-template-columns: minmax(0, 15rem) minmax(0, 1fr);
+    gap: 2rem;
+  }
+}
+
+/* The band: full-bleed teal with a subdivided grid ruled over it, holding the way into the docs.
+   The bleed is a spread shadow clipped to the band's rows, so it never adds horizontal scroll. */
+.vt-band {
+  --vt-grid: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='384' height='384' fill='none' stroke='black' stroke-width='1'%3E%3Cpath d='M.5 0v384M96.5 0v384M192.5 0v384M288.5 0v384M0 .5h384M0 96.5h384M0 192.5h384M0 288.5h384'/%3E%3Cpath d='M144.5 0v96M96 48.5h96M120.5 0v48M96 24.5h48M336.5 192v96M288 240.5h96M48.5 288v96M0 336.5h96M24.5 336v48M0 360.5h48M240.5 96v96M192 144.5h96M216.5 144v48M192 168.5h48M264.5 96v48M240 120.5h48'/%3E%3C/svg%3E");
+  position: relative;
+  isolation: isolate;
+  margin-top: 5rem;
+  padding-block: 4rem 4.5rem;
+  color: var(--vt-band-foreground);
+  background: var(--vt-band);
+  box-shadow: 0 0 0 100vmax var(--vt-band);
+  clip-path: inset(0 -100vmax);
+}
+
+.vt-band::before {
+  content: "";
+  position: absolute;
+  inset: 0 -100vmax;
+  z-index: -1;
+  background-color: var(--vt-band-line);
+  mask-image: var(--vt-grid);
+  mask-position: center top;
+}
+
+.vt-band h2 {
+  margin-bottom: 2.5rem;
+  font-size: var(--vt-text-display);
+  font-weight: 500;
+  line-height: 0.95;
+  letter-spacing: -0.04em;
+  color: var(--vt-band-foreground);
+}
+
+.vt-band .sl-link-card {
+  border-color: color-mix(in oklch, var(--vt-band-foreground) 35%, transparent);
+  border-radius: var(--vt-r-control);
+  background: var(--vt-band);
+}
+
+.vt-band .sl-link-card:hover {
+  background: color-mix(in oklch, var(--vt-band-foreground) 8%, var(--vt-band));
+  border-color: var(--vt-band-foreground);
+}
+
+.vt-band .sl-link-card .title {
+  color: var(--vt-band-foreground);
+}
+
+.vt-band .sl-link-card .description {
+  color: var(--vt-band-muted);
+}
+
+.vt-band .sl-link-card .icon {
+  color: var(--vt-band-foreground);
+}
+
+.vt-band :focus-visible {
+  outline-color: var(--vt-band-foreground);
 }

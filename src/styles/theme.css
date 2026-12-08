@@ -1,0 +1,125 @@
+/*
+ * The site's colour tokens (`--vt-*`) and Starlight's colour slots written in terms of them. Edit the
+ * tokens; the slots follow. Light is the default; dark applies when the theme resolves to dark.
+ */
+:root,
+:root[data-theme="light"] {
+  --vt-radius: 0.625rem;
+  --vt-background: oklch(1 0 0);
+  --vt-foreground: oklch(0.16 0.005 200);
+  --vt-card: oklch(0.99 0.002 200);
+  --vt-primary: oklch(0.21 0.005 200);
+  --vt-primary-foreground: oklch(0.985 0 0);
+  --vt-muted: oklch(0.965 0.004 200);
+  --vt-muted-foreground: oklch(0.5 0.01 200);
+  --vt-border: oklch(0.92 0.004 200);
+  --vt-link: oklch(0.47 0.105 245);
+  --vt-ring: var(--vt-brand);
+  --vt-ok: oklch(0.455 0.105 152);
+  --vt-wait: oklch(0.49 0.115 62);
+  --vt-bad: oklch(0.5 0.185 28);
+  --vt-note: oklch(0.47 0.105 245);
+  --vt-brand: oklch(0.511 0.096 186.4);
+  --vt-brand-foreground: oklch(0.985 0 0);
+  --sl-color-black: var(--vt-background);
+  --sl-color-white: var(--vt-foreground);
+  --sl-color-gray-1: var(--vt-foreground);
+  --sl-color-gray-2: color-mix(in oklch, var(--vt-foreground) 88%, var(--vt-background));
+  --sl-color-gray-3: var(--vt-muted-foreground);
+  --sl-color-gray-4: color-mix(in oklch, var(--vt-muted-foreground) 70%, var(--vt-background));
+  --sl-color-gray-5: var(--vt-border);
+  --sl-color-gray-6: var(--vt-muted);
+  --sl-color-gray-7: var(--vt-muted);
+  --sl-color-accent: var(--vt-brand);
+  --sl-color-accent-high: color-mix(in oklch, var(--vt-brand) 72%, var(--vt-foreground));
+  --sl-color-accent-low: color-mix(in oklch, var(--vt-brand) 14%, var(--vt-background));
+  --sl-color-green: var(--vt-ok);
+  --sl-color-green-high: var(--vt-ok);
+  --sl-color-green-low: color-mix(in oklch, var(--vt-ok) 11%, var(--vt-background));
+  --sl-color-orange: var(--vt-wait);
+  --sl-color-orange-high: var(--vt-wait);
+  --sl-color-orange-low: color-mix(in oklch, var(--vt-wait) 11%, var(--vt-background));
+  --sl-color-red: var(--vt-bad);
+  --sl-color-red-high: var(--vt-bad);
+  --sl-color-red-low: color-mix(in oklch, var(--vt-bad) 11%, var(--vt-background));
+  --sl-color-blue: var(--vt-note);
+  --sl-color-blue-high: var(--vt-note);
+  --sl-color-blue-low: color-mix(in oklch, var(--vt-note) 11%, var(--vt-background));
+  --sl-color-purple: var(--vt-note);
+  --sl-color-purple-high: var(--vt-note);
+  --sl-color-purple-low: color-mix(in oklch, var(--vt-note) 11%, var(--vt-background));
+  --sl-color-text: var(--sl-color-gray-2);
+  --sl-color-text-accent: var(--vt-link);
+  --sl-color-text-invert: var(--vt-background);
+  --sl-color-bg: var(--vt-background);
+  --sl-color-bg-nav: var(--vt-background);
+  --sl-color-bg-sidebar: var(--vt-background);
+  --sl-color-bg-inline-code: var(--vt-muted);
+  --sl-color-bg-accent: var(--vt-foreground);
+  --sl-color-hairline: var(--vt-border);
+  --sl-color-hairline-light: var(--vt-border);
+  --sl-color-hairline-shade: var(--vt-border);
+  --sl-color-backdrop-overlay: color-mix(in oklch, var(--vt-foreground) 40%, transparent);
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --vt-background: oklch(0.155 0.004 200);
+  --vt-foreground: oklch(0.97 0.003 200);
+  --vt-card: oklch(0.2 0.005 200);
+  --vt-primary: oklch(0.93 0.004 200);
+  --vt-primary-foreground: oklch(0.2 0.005 200);
+  --vt-muted: oklch(0.26 0.006 200);
+  --vt-muted-foreground: oklch(0.72 0.01 200);
+  --vt-border: oklch(1 0 0 / 11%);
+  --vt-link: oklch(0.76 0.1 240);
+  --vt-ok: oklch(0.77 0.1 152);
+  --vt-wait: oklch(0.8 0.12 75);
+  --vt-bad: oklch(0.71 0.16 28);
+  --vt-note: oklch(0.76 0.1 240);
+  --vt-brand: oklch(0.777 0.152 181.9);
+  --vt-brand-foreground: oklch(0.155 0.004 200);
+  --sl-color-black: var(--vt-background);
+  --sl-color-white: var(--vt-foreground);
+  --sl-color-gray-1: var(--vt-foreground);
+  --sl-color-gray-2: color-mix(in oklch, var(--vt-foreground) 88%, var(--vt-background));
+  --sl-color-gray-3: var(--vt-muted-foreground);
+  --sl-color-gray-4: color-mix(in oklch, var(--vt-muted-foreground) 70%, var(--vt-background));
+  --sl-color-gray-5: var(--vt-border);
+  --sl-color-gray-6: var(--vt-muted);
+  --sl-color-gray-7: var(--vt-muted);
+  --sl-color-accent: var(--vt-brand);
+  --sl-color-accent-high: color-mix(in oklch, var(--vt-brand) 72%, var(--vt-foreground));
+  --sl-color-accent-low: color-mix(in oklch, var(--vt-brand) 14%, var(--vt-background));
+  --sl-color-green: var(--vt-ok);
+  --sl-color-green-high: var(--vt-ok);
+  --sl-color-green-low: color-mix(in oklch, var(--vt-ok) 11%, var(--vt-background));
+  --sl-color-orange: var(--vt-wait);
+  --sl-color-orange-high: var(--vt-wait);
+  --sl-color-orange-low: color-mix(in oklch, var(--vt-wait) 11%, var(--vt-background));
+  --sl-color-red: var(--vt-bad);
+  --sl-color-red-high: var(--vt-bad);
+  --sl-color-red-low: color-mix(in oklch, var(--vt-bad) 11%, var(--vt-background));
+  --sl-color-blue: var(--vt-note);
+  --sl-color-blue-high: var(--vt-note);
+  --sl-color-blue-low: color-mix(in oklch, var(--vt-note) 11%, var(--vt-background));
+  --sl-color-purple: var(--vt-note);
+  --sl-color-purple-high: var(--vt-note);
+  --sl-color-purple-low: color-mix(in oklch, var(--vt-note) 11%, var(--vt-background));
+  --sl-color-text: var(--sl-color-gray-2);
+  --sl-color-text-accent: var(--vt-link);
+  --sl-color-text-invert: var(--vt-background);
+  --sl-color-bg: var(--vt-background);
+  --sl-color-bg-nav: var(--vt-background);
+  --sl-color-bg-sidebar: var(--vt-background);
+  --sl-color-bg-inline-code: var(--vt-muted);
+  --sl-color-bg-accent: var(--vt-foreground);
+  --sl-color-hairline: var(--vt-border);
+  --sl-color-hairline-light: var(--vt-border);
+  --sl-color-hairline-shade: var(--vt-border);
+  --sl-color-backdrop-overlay: color-mix(in oklch, var(--vt-foreground) 40%, transparent);
+  color-scheme: dark;
+}
+:root {
+  --sl-font: "Inter Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --sl-font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}

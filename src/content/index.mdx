@@ -1,0 +1,52 @@
+---
+title: Documentation
+description: "An AI go-to-market agency for Claude Code, Cowork, claude.ai and Codex: a lead and 12 specialist agents with 29 skills, from company formation through launch."
+template: splash
+hero:
+  title: You build the product. Vital takes it to market.
+  tagline: >-
+    Vital is a plugin that adds a go-to-market agency to your AI coding agent: a lead who scopes
+    the engagement, 12 specialists from strategy to press, and 29 skills that each produce one
+    deliverable. Everything it writes is saved in your project, so each session builds on the last.
+  actions:
+    - text: Install
+      link: /start/install/
+      icon: right-arrow
+    - text: Your first engagement
+      link: /start/first-engagement/
+      variant: secondary
+    - text: GitHub
+      link: https://github.com/blakebauman/vital
+      variant: minimal
+      icon: external
+---
+
+import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+```
+/plugin marketplace add blakebauman/vital
+/plugin install vital@vital
+/vital:launch Tallyho — a $29/month Shopify app that auto-tags orders by fulfilment risk; solo founder, launching in 6 weeks
+```
+
+## What you get
+
+- **A team, not a prompt.** `vital-lead` scopes the work and brings in only the specialists the
+  launch needs: strategy, GTM, sales, partnerships, brand, design, marketing, community, PR,
+  analytics, an engineering advisor and capital. See [Agents](/reference/agents/).
+- **One narrative.** Positioning is set once and every other deliverable is derived from it. When
+  it changes, Vital tells you which files it made stale. See
+  [The .vital workspace](/guides/workspace/).
+- **Work sized to the buyer.** An enterprise launch gets buying-committee maps and security
+  questionnaires; a $29 app does not. See [Client segments](/guides/segments/).
+- **Nothing installed but Markdown and one read-only hook.** No MCP servers, no network calls, no
+  data collected. See [What Vital runs](/project/boundaries/).
+
+## Where to go
+
+<CardGrid>
+  <LinkCard title="Introduction" href="/start/introduction/" description="What Vital is, who it serves and where it stops." />
+  <LinkCard title="Install" href="/start/install/" description="Claude Code, claude.ai and Cowork, Codex, Cursor, Gemini CLI and others." />
+  <LinkCard title="How an engagement runs" href="/guides/engagement/" description="The ten phases, and the enterprise, site-design and capital tracks." />
+  <LinkCard title="Skills" href="/reference/skills/" description="All 29 skills, the agent that owns each and what it produces." />
+</CardGrid>

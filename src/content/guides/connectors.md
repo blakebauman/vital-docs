@@ -1,0 +1,64 @@
+---
+title: Connectors and companions
+description: The optional connectors Vital can use, how to add Slack or Teams yourself, and how Vital works with the impeccable and superpowers plugins.
+---
+
+Vital works with files and the web as installed. Nothing on this page is required. Each skill
+falls back to files and the web when a connector or companion is absent.
+
+## Connectors
+
+| Purpose | Tool | How Vital uses it |
+| --- | --- | --- |
+| Email and outreach | Gmail (Google Workspace) | Draft and send journalist pitches, partner outreach and launch emails |
+| Scheduling | Google Calendar | Book launch milestones, embargo dates and design-partner calls |
+| Docs and storage | Google Drive and Docs | Store and share positioning, plans and press materials |
+| Team chat | Slack or Microsoft Teams | Post launch updates, plans and reports to a channel |
+| Design production | Adobe Express and the Adobe suite | Build launch assets from the design briefs |
+
+### Google Workspace
+
+Gmail, Calendar and Drive connect through your Claude connector settings. Once they are enabled,
+Vital's agents use them.
+
+### Slack or Teams
+
+Vital ships no MCP servers, so that installing it adds no network endpoints to your session. To
+use Slack, add the server to your own `.mcp.json` or project settings:
+
+```json
+{ "mcpServers": { "slack": { "type": "http", "url": "https://slack.mcp.claude.com/mcp" } } }
+```
+
+For Microsoft Teams, point the same entry at your Teams MCP server.
+
+### Adobe
+
+The `design` agent and the `design-brief` skill produce build-ready specifications that you
+execute in Adobe Express or the Adobe apps. No connection is needed.
+
+## Companions
+
+Two other plugins change how some skills work when they are installed.
+
+### impeccable
+
+Vital's design work uses [impeccable](https://github.com/pbakaus/impeccable) (Apache-2.0) as its
+quality layer.
+
+| | With impeccable installed | Without it |
+| --- | --- | --- |
+| `design` agent | Defers to impeccable's commands and detector | Applies the same principles by hand |
+| `wireframes` | Defers to `/impeccable shape` | Runs its own written check |
+| `prototypes` | Defers to `/impeccable critique` | Runs its own written check |
+
+For a full redesign of an existing site, use impeccable directly.
+
+### superpowers
+
+When the [superpowers](https://github.com/obra/superpowers) plugin is installed, `positioning`,
+`brand-identity` and `page-briefs` use its `brainstorming` skill when you ask to talk a decision
+through. Without it, they ask the same questions themselves.
+
+Either way they draft first. Given enough to work from, each delivers on stated assumptions for
+you to correct. None of them adopts that plugin's design document or implementation plan.

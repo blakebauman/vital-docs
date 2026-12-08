@@ -18,6 +18,8 @@ export default defineConfig({
       social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/blakebauman/vital' }],
       editLink: { baseUrl: 'https://github.com/blakebauman/vital-docs/edit/main/' },
       lastUpdated: true,
+      // Fills in the last-updated dates a build misses because pages live outside src/content/docs/.
+      routeMiddleware: './src/routeData.ts',
       // Prose lives at src/content/ (see content.config.ts). Without this Starlight skips its
       // Markdown transforms (asides, heading anchors) for files outside src/content/docs/.
       markdown: { processedDirs: ['./src/content'] },

@@ -3,12 +3,14 @@ title: Skills
 description: All 29 Vital skills by discipline, with the agent that owns each, what it produces and which tools it pre-approves.
 ---
 
-A skill is one workflow that produces one deliverable. Skills are plain `SKILL.md` files in the
+A skill is one workflow. Most produce one deliverable. Skills are plain `SKILL.md` files in the
 [Agent Skills](https://agentskills.io/specification) format, so they load in every
 [supported host](/guides/hosts/).
 
 You do not invoke most skills by name. Ask for the work and the matching skill runs. The three
 [entry points](/reference/entry-points/) are the exception.
+
+Each section links to a page with example requests and what the skills deliver.
 
 ## Orchestration
 
@@ -19,12 +21,16 @@ You do not invoke most skills by name. Ask for the work and the matching skill r
 
 ## Strategy
 
+Usage and examples: [Strategy](/disciplines/strategy/).
+
 | Skill | What it produces |
 | --- | --- |
 | `positioning` | Positioning statement, ICP, product-market-fit framing, the narrative |
 | `competitive-teardown` | How rivals position, price and message, and the wedge to own |
 
 ## Go-to-market
+
+Usage and examples: [Go-to-market](/disciplines/gtm/).
 
 | Skill | What it produces |
 | --- | --- |
@@ -34,6 +40,8 @@ You do not invoke most skills by name. Ask for the work and the matching skill r
 
 ## Sales
 
+Usage and examples: [Sales](/disciplines/sales/).
+
 | Skill | What it produces |
 | --- | --- |
 | `sales-enablement` | Qualification and discovery, demo narrative, sales deck, battlecards, objection handling, pipeline stages |
@@ -42,17 +50,23 @@ You do not invoke most skills by name. Ask for the work and the matching skill r
 
 ## Partnerships
 
+Usage and examples: [Partnerships](/disciplines/sales/#partnerships).
+
 | Skill | What it produces |
 | --- | --- |
 | `partnerships` | Partner selection, economics, activation and pruning across integrations, marketplaces, resellers, agencies and SIs, and co-marketing |
 
 ## Brand
 
+Usage and examples: [Brand](/disciplines/brand/).
+
 | Skill | What it produces |
 | --- | --- |
 | `brand-messaging` | Value proposition, messaging hierarchy, voice, naming |
 
 ## Design
+
+Usage and examples: [Design assets](/disciplines/design/) and [Site design](/disciplines/site-design/).
 
 | Skill | What it produces |
 | --- | --- |
@@ -66,11 +80,15 @@ The last four are the [site-design track](/guides/engagement/#the-site-design-tr
 
 ## Marketing
 
+Usage and examples: [Marketing](/disciplines/marketing/).
+
 | Skill | What it produces |
 | --- | --- |
 | `content-engine` | Content strategy, calendar, campaigns, SEO, email, growth loops |
 
 ## Community
+
+Usage and examples: [Community](/disciplines/marketing/#community-building).
 
 | Skill | What it produces |
 | --- | --- |
@@ -79,6 +97,8 @@ The last four are the [site-design track](/guides/engagement/#the-site-design-tr
 
 ## PR and comms
 
+Usage and examples: [PR and comms](/disciplines/press/).
+
 | Skill | What it produces |
 | --- | --- |
 | `press-kit` | The angle, media list, press release, pitches, launch-platform copy, Show HN |
@@ -86,11 +106,15 @@ The last four are the [site-design track](/guides/engagement/#the-site-design-tr
 
 ## Analytics
 
+Usage and examples: [Analytics](/disciplines/measurement/).
+
 | Skill | What it produces |
 | --- | --- |
 | `measurement` | North star and metric tree, metric definitions, event tracking plan, tooling, attribution, experiment power, dashboard |
 
 ## Capital
+
+Usage and examples: [Capital](/disciplines/capital/).
 
 | Skill | What it produces |
 | --- | --- |

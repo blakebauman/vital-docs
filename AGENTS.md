@@ -11,6 +11,10 @@ deploy it.
 - The counts (13 agents, 29 skills), the agent and skill tables under `src/content/reference/`,
   and the path table in `src/content/guides/workspace.md` follow the plugin's README and the
   `vital-playbook` skill. When those change, update the pages in the same way.
+- Pages under `src/content/disciplines/` follow each skill's `SKILL.md`: what it delivers, where
+  it saves, and what it refuses. Example requests come from the skills' `evals/evals.json`. Do not
+  write sample output a skill has not been shown to produce; describe what it delivers instead.
+- `src/content/guides/pushback.md` follows the adversarial eval (id 4) of each skill.
 - Keep the capital boundary wherever capital is described: advisory only, not legal, tax,
   financial or investment advice.
 - Every new page is listed in the `sidebar` in `astro.config.mjs`, or it is not reachable.

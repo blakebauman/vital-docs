@@ -23,7 +23,8 @@ export default defineConfig({
       markdown: { processedDirs: ['./src/content'] },
       expressiveCode: {
         themes: ['github-dark-dimmed', 'github-light'],
-        defaultProps: { frame: 'code' },
+        // Example requests are long prose lines: wrap them instead of scrolling sideways.
+        defaultProps: { frame: 'code', wrap: true },
         styleOverrides: {
           borderColor: 'var(--vt-border)',
           borderRadius: 'calc(var(--vt-radius) * 0.8)',
@@ -73,16 +74,35 @@ export default defineConfig({
             { label: 'Introduction', slug: 'start/introduction' },
             { label: 'Install', slug: 'start/install' },
             { label: 'Your first engagement', slug: 'start/first-engagement' },
+            { label: 'Asking for work', slug: 'start/asking' },
           ],
         },
         {
           label: 'Guides',
           items: [
             { label: 'How an engagement runs', slug: 'guides/engagement' },
+            { label: 'Worked examples', slug: 'guides/examples' },
             { label: 'The .vital workspace', slug: 'guides/workspace' },
             { label: 'Client segments', slug: 'guides/segments' },
+            { label: 'When Vital pushes back', slug: 'guides/pushback' },
             { label: 'Connectors and companions', slug: 'guides/connectors' },
             { label: 'Host support', slug: 'guides/hosts' },
+            { label: 'Troubleshooting', slug: 'guides/troubleshooting' },
+          ],
+        },
+        {
+          label: 'Disciplines',
+          items: [
+            { label: 'Strategy', slug: 'disciplines/strategy' },
+            { label: 'Brand and messaging', slug: 'disciplines/brand' },
+            { label: 'Design assets', slug: 'disciplines/design' },
+            { label: 'Site design', slug: 'disciplines/site-design' },
+            { label: 'Go-to-market and pricing', slug: 'disciplines/gtm' },
+            { label: 'Sales and partnerships', slug: 'disciplines/sales' },
+            { label: 'Marketing and community', slug: 'disciplines/marketing' },
+            { label: 'Press and analysts', slug: 'disciplines/press' },
+            { label: 'Measurement', slug: 'disciplines/measurement' },
+            { label: 'Capital', slug: 'disciplines/capital' },
           ],
         },
         {

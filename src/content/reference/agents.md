@@ -27,6 +27,9 @@ model.
 
 ## When to ask for which
 
+The pages under Disciplines, starting with [Strategy](/disciplines/strategy/), show example
+requests for each agent's skills.
+
 You rarely need to name an agent. Describe the work and the right one is chosen.
 
 - Start with `vital-lead` when a request spans more than one discipline or you are not sure where

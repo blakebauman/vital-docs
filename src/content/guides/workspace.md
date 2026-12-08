@@ -65,9 +65,11 @@ without changing anything.
 | Brand and messaging architecture | `.vital/brand.md` |
 | Art direction and design assets | `.vital/design/` |
 | Visual identity record and brand board | `.vital/design/brand-profile.json`, `.vital/design/brand-board.html` |
-| Page briefs and site map | `.vital/design/briefs/` |
-| Wireframes | `.vital/design/wireframes/` |
-| Page prototypes and review notes | `.vital/design/prototypes/` |
+| Page briefs | `.vital/design/briefs/<page>.md` |
+| Site map | `.vital/design/briefs/_site.md` |
+| Wireframes | `.vital/design/wireframes/<page>.html` |
+| Page prototypes | `.vital/design/prototypes/<page>-<variant>.html` |
+| Prototype review log and hand-off | `.vital/design/prototypes/NOTES.md` |
 | GTM plan | `.vital/gtm.md` |
 | Pricing and packaging | `.vital/pricing.md` |
 | Launch plan | `.vital/launch-plan.md` |
@@ -77,15 +79,64 @@ without changing anything.
 | Customer marketing and proof | `.vital/customer-marketing.md` |
 | Community strategy and assets | `.vital/community.md` |
 | Press kit and media | `.vital/press-kit/` |
+| Show HN plan | `.vital/press-kit/show-hn.md` |
 | Analyst relations | `.vital/analyst-relations.md` |
 | Sales playbook, battlecards and pipeline | `.vital/sales-enablement.md` |
 | Partnerships and channel program | `.vital/partnerships.md` |
 | Measurement plan, tracking plan and dashboard | `.vital/measurement.md` |
 | Launch-readiness and technical-claim review | `.vital/engineering-review.md` |
-| Capital track | `.vital/capital/` |
+| Incorporation plan | `.vital/capital/incorporation.md` |
+| Fundraising plan | `.vital/capital/fundraising.md` |
+| Bootstrapping plan | `.vital/capital/bootstrapping.md` |
+| Pitch deck | `.vital/capital/pitch-deck.md` |
 | Engagement index | `.vital/INDEX.md` |
 
 The paths are fixed so the next session can find earlier work.
+
+## What a workspace looks like
+
+A mid-market engagement partway through its site design:
+
+```text
+.vital/
+  INDEX.md
+  positioning.md
+  competitive.md
+  brand.md
+  gtm.md
+  pricing.md
+  measurement.md
+  design/
+    brand-profile.json
+    brand-board.html
+    briefs/
+      _site.md
+      home.md
+      pricing.md
+    wireframes/
+      home.html
+    prototypes/
+      home-a.html
+      home-b.html
+      NOTES.md
+```
+
+## Draft and approved
+
+The site-design files carry a status as well as a date. A brand record, a brief, a wireframe or a
+prototype starts as `draft` and becomes `approved` only when you say so. Later stages build on
+approved work, or on a draft you have explicitly told Vital to proceed from. Changing an approved
+brand record returns it to `draft`. See [Site design](/disciplines/site-design/).
+
+## Markers you will see in the files
+
+| Marker | Where | Meaning |
+| --- | --- | --- |
+| `[OPEN: what is needed — who has it]` | Briefs, wireframes, prototypes | A fact Vital does not have and will not invent |
+| `observed`, `stated`, `proposed` | The brand record | Where a visual value came from |
+| `unverified` | The brand record | Something a source could not confirm, such as rendered layout |
+| An assumption, stated in place | Positioning and other drafts | Something inferred for you to correct |
+| A Sources section | Research deliverables | The pages each researched claim came from |
 
 ## The session-start hook
 

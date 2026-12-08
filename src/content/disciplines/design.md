@@ -22,8 +22,11 @@ We need launch social creative and a landing page for Vaultline, an enterprise d
 **Art direction**, defined once and applied to every asset:
 
 - Type: a heading and body pairing, named from Adobe Fonts or Express.
-- Colour: a small palette with exact hex values.
+- Colour: a small palette with exact hex values, and the light and dark logic.
 - Layout, imagery style, and three adjectives the visuals should evoke.
+- A place on impeccable's direction dimensions (register, expressive axis, tone, density,
+  distinctiveness, audience and constraints) and a one-line scene sentence. "Make it look
+  expensive" is turned into these values before any visual choice.
 
 **A build-ready brief per asset:** purpose, channel, exact dimensions, copy blocks, colour and
 font choices, imagery direction and export format.
@@ -51,6 +54,9 @@ Illustrator, InDesign, Premiere or Firefly.
 Saved to `.vital/design/`.
 
 ### Good to know
+
+- Message and voice come from `.vital/brand.md`.
+- Charts follow the `dataviz` skill when the host has it.
 
 - Every asset must be reproducible in your Adobe tools. A specification you cannot rebuild is
   treated as a failed deliverable.

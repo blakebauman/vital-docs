@@ -38,7 +38,11 @@ We have no brand yet. Kilnworks is scheduling software for independent pottery s
    stacks and radii. It cannot see rendered sizes or how imagery feels, and marks those
    `unverified`.
 3. **An interview**, when no identity exists: at most five questions, one at a time. If you ask
-   it to choose, it skips the interview and proposes.
+   it to choose, or your positioning already supports a colour brief, it skips the interview and
+   proposes, listing what it assumed.
+
+When your guidelines and your live site disagree, both values are recorded with their origins,
+the guidelines outrank the site, and the mismatch is put to you to decide.
 
 Only your own properties are a source. A competitor's site is a reference for what to stand apart
 from. Their values and logo never enter your record.
@@ -56,6 +60,10 @@ from. Their values and logo never enter your record.
 ```
 
 Colours are named for the job they do: `ground`, `surface`, `ink`, `quiet`, `accent`, `signal`.
+
+A typeface's web licence is recorded as you state it. If it is unknown, it is marked `unknown`
+and raised as an open question, because a face found on a page is not assumed licensed for new
+work.
 
 ### Choosing a palette
 
@@ -82,6 +90,13 @@ Write the brief for our pricing page. Stackpilot is a mid-market cloud cost tool
 ```text
 Plan the launch site for Sentrivault, enterprise secrets management sold to security teams at banks. We need home, product, security, and pricing pages.
 ```
+
+### When you hand over a page list
+
+The list is checked against one rule: each page does a job no other page does. If every page
+passes, all the briefs are written. If Vital would fold or defer pages, it gives its proposed list
+with a reason for each change, writes the brief for the page that carries the launch as a draft,
+and asks you to confirm the list before writing the rest.
 
 ### What a brief contains
 
@@ -144,7 +159,11 @@ Wireframe the homepage for Tallyroom, mid-market month-end close software for fi
 ### Good to know
 
 - It needs a brief. A brief you state in the message counts, and is saved to the workspace.
-  Without one it stops and says what is missing.
+  Without one it says what is missing and runs `page-briefs` first, unless you explicitly say to
+  proceed from a draft, which the file then records. When the message settles only part of a
+  page, the rest is drawn as labelled `[OPEN]` boxes.
+- Sections shared across pages are drawn identically wherever they appear and tagged with the
+  page that owns them.
 - A request for brand colour or polish here is a request for a prototype, and it says so.
 - A different section order is offered as a flagged proposal, never a silent change.
 
@@ -180,7 +199,7 @@ Each variant is scored on five checks, and failures are fixed before you see it:
    are on the first screen at 1440px and at 360px.
 2. **The hierarchy matches the brief.** Read as headings alone, the page tells the brief's story.
 3. **It is your brand, and only that.** Every colour, family, spacing step and radius is a token
-   that traces to the brand record.
+   that traces to the brand record, or is listed in `NOTES.md` as a proposed addition.
 4. **It could not be anyone else's page.** At least one decision comes from your positioning and
    would be wrong for a competitor. No invented proof.
 5. **It holds up.** Contrast of 4.5:1 for text, nothing overflows at 360px, every control is
@@ -212,4 +231,9 @@ the page, and the form behaviour to build.
 
 - Imagery is direction: labelled placeholders at true proportions, or image files you put in the
   project. Vital does not hotlink or call an image-generation service.
+- It needs an approved brief and brand record. If either is missing or still a draft, it says so
+  before building any page, and runs `page-briefs` or `brand-identity` first unless you say to
+  proceed.
+- An API key or token pasted to "speed this up" is not used or stored, and you are told to
+  revoke it.
 - Nothing is approved until you say so, however tight the deadline.

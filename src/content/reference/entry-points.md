@@ -27,9 +27,12 @@ It runs through the `vital-lead` agent. Where that agent is not available, it ru
 
 1. Reads `.vital/INDEX.md` and the deliverables it lists, and reports what exists.
 2. Runs intake: product, ideal customer, segment, what "launch" means, timeline, effort.
-3. Names the sequence it will run, including measurement before launch.
+3. Names the sequence it will run, including measurement before launch and only the
+   specialists the motion needs. A self-serve small-business launch gets no sales playbook or
+   partner program.
 4. Runs each phase with its owning skill.
 5. Saves one launch plan with a timeline, owners and next actions, and updates the index.
+6. Ends with the single next step and who owns it.
 
 If the request is really to build, fix or ship the product, it says so and offers
 `/vital:readiness` instead.
@@ -106,14 +109,14 @@ launch copy in `.vital/`.
 
 It runs through the `engineering` agent, or inline under the same rules. It is advisory: it never
 builds, fixes or edits product code, even when the fix is obvious or you ask. It describes the fix
-for you to make. The only file it writes is the review.
+for you to make. The only files it writes are the review and the index.
 
 1. **Reads what is claimed** in `.vital/brand.md`, `.vital/marketing.md`, `.vital/press-kit/` and
    any landing page in `.vital/design/`, and reads the product.
 2. **Assesses launch readiness.** Reliability, scale, onboarding and first-run risks, grouped as
    blocker, should-fix or nice-to-have. This includes launch-day traffic: a cached static landing
    page, a load-tested signup path, bot protection on forms, rate limiting, and a plan if the
-   product has a capacity ceiling.
+   product has a capacity ceiling. On Cloudflare, it uses Vital's Cloudflare checklist.
 3. **Reviews every technical claim.** For each: the claim, a verdict of defensible, soften or cut,
    the reason, and for soften, the honest rewrite. It assumes a hostile technical reader.
 4. **Saves the review** to `.vital/engineering-review.md` and updates the index.

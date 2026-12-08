@@ -24,7 +24,7 @@ We're launching Ledgerloop, an accounts-payable automation platform for mid-mark
 | ICP | Who they are, the trigger that makes them look now, what they use today, where to reach them. One narrow beachhead, with what choosing it gives up. |
 | Competitive frame | Direct products, adjacent tools, manual workarounds and doing nothing, and the wedge: the situation where you are clearly the best choice. |
 | Positioning statement | In the template below, and again as one natural sentence. |
-| Product-market-fit framing | The value hypothesis and the two or three signals that would prove fit. |
+| Product-market-fit framing | The value hypothesis, the "very disappointed" test, and the two or three signals that would prove fit. |
 | Narrative | One paragraph: the shift, the tension, the resolution. |
 | Pressure test | The strongest argument against this positioning, answered honestly. |
 
@@ -43,6 +43,9 @@ Saved to `.vital/positioning.md`.
   beside, and on what terms.
 - **Parity is stated as parity.** If you say the product matches competitors feature for feature,
   the document says there is no wedge yet and what would create one.
+- **Proof is never invented.** A differentiator, capability or proof point you have not stated
+  is not presented as fact, and no number or quote goes into a proof slot, even as a labelled
+  guess.
 - **A draft that fails its own pressure test is labelled not ready.**
 - It adapts to the [segment](/guides/segments/). For enterprise it maps the buying committee.
 - The words "innovative", "seamless" and "next-generation" are struck.

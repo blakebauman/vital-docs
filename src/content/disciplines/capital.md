@@ -32,16 +32,19 @@ I'm a solo non-US founder (based in Portugal) building an AI SaaS I intend to ra
 ### What you get
 
 - **An entity recommendation,** reasoned from how likely you are to raise venture capital, who
-  the owners are, your tax situation, and whether the founders are US persons.
+  the owners are, your tax situation, and whether the founders are US persons. It weighs a
+  Delaware C-corp, an LLC and an S-corp election.
 - **A formation route,** comparing Stripe Atlas with the alternatives on current price,
   non-resident support and legal review. Prices are researched and cited, not quoted from memory.
 - **Founder equity and vesting:** how to reason about the split, and the standard four-year
   vesting with a one-year cliff.
 - **The 83(b) election,** flagged prominently. It must be filed within 30 days of the stock being
   issued, and the deadline is unforgiving. It is routed to a CPA.
-- **Cap table basics,** with a starting cap-table view.
+- **Cap table basics,** with a starting cap-table view, and a cap-table tool recommended once
+  there is more than founder stock.
 - **A post-incorporation checklist:** EIN, bank account, equity issued, IP assignment, registered
-  agent, franchise tax, accounting.
+  agent, franchise tax, accounting, and foreign qualification if you operate in another state.
+- **A Sources section** for the pricing and feature research.
 
 ## `fundraising`
 
@@ -93,6 +96,10 @@ Bootstrapped B2B SaaS, $40K MRR, 82% gross margin, burning $6K/month net, 14 mon
   cash runs out? With runway in months.
 - **Unit economics:** gross margin, acquisition cost, payback period, lifetime value.
 - **Customer-funded growth:** early revenue, annual prepay, pre-sales, a compounding loop.
+- **Pricing as the fastest lever,** worked with `pricing-strategy`.
+- **A launch surface close to free.** A landing page, waitlist, forms, analytics and launch-day
+  DDoS protection fit on Cloudflare's Free plan. Infrastructure spend waits for a named upgrade
+  trigger.
 - **Non-dilutive options** with their costs: grants, crowdfunding, revenue-based financing, debt,
   customer deposits. One or two recommended.
 - **The option to raise later** from a stronger position.
@@ -126,10 +133,14 @@ Here's my draft seed deck for our climate-analytics SaaS: 14 slides, $18K MRR, 6
   | 5 | Market | 11 | Team |
   | 6 | Product | 12 | The ask and use of funds |
 
+  Optionally, a financial projection slide, a vision or closing slide, and an appendix for
+  diligence detail.
+
 - **Send deck or present deck.** One is read alone; the other is talked over. Often you need
   both.
 - **A mistakes check** against your draft.
-- **A hand-off to design** for production. The file is built through the `pptx` skill when the
+- **A hand-off to design** for production, with the impeccable anti-slop check run on the
+  visuals. The file is built through the `pptx` skill when the
   host has it, and delivered as slide-by-slide Markdown otherwise.
 
 ### Good to know

@@ -15,15 +15,15 @@ model.
 | `strategy` | Positioning, ICP, market and competitive analysis, product-market-fit framing, the core narrative. | `positioning`, `competitive-teardown` |
 | `gtm` | Go-to-market motion, channels, pricing and packaging, funnel, launch sequencing. | `gtm-plan`, `launch-plan`, `pricing-strategy` |
 | `sales` | Qualification and discovery, demo narrative, sales deck and battlecards, objection handling, pipeline stages, named-account programs, RFPs and security questionnaires. | `sales-enablement`, `abm-playbook`, `rfp-response` |
-| `partnerships` | Integrations, marketplaces, resellers, agencies and SIs, co-marketing, OEM, referral programs. Starts with whether to partner at all. | `partnerships` |
+| `partnerships` | Integrations, marketplaces, resellers, agencies and SIs, co-marketing, OEM, referral and affiliate programs. Starts with whether to partner at all. | `partnerships` |
 | `brand` | Naming, messaging architecture, voice and tone. | `brand-messaging` |
 | `design` | Art direction and launch creative for Adobe Express and the Adobe suite, and site design from identity to approved prototype. | `design-brief`, `brand-identity`, `page-briefs`, `wireframes`, `prototypes` |
 | `marketing` | Content strategy and calendars, campaigns, SEO, email, social, growth loops. | `content-engine` |
-| `community` | Discord, Slack and open-source communities, DevRel, and customer proof: case studies, references, reviews, expansion. | `community-building`, `customer-marketing` |
-| `pr-comms` | Press strategy, releases, media lists, pitches, launch-platform comms, analyst relations. | `press-kit`, `analyst-relations` |
-| `analytics` | North star, metric definitions, tracking plan, attribution, experiments, dashboard. | `measurement` |
-| `engineering` | Advisory only. Launch-readiness feedback and a check on technical claims. | None; it runs [`/vital:readiness`](/reference/entry-points/#vitalreadiness) |
-| `capital` | Incorporation, the raise-or-bootstrap decision, running a fundraise, the pitch deck. Advisory only. | `incorporation`, `fundraising`, `bootstrapping`, `pitch-deck` |
+| `community` | Discord, Slack and open-source communities, DevRel, ambassador programs, and customer proof: case studies, references, reviews, expansion. | `community-building`, `customer-marketing` |
+| `pr-comms` | Press strategy, announcements, releases, media lists, pitches, founder positioning, launch-platform comms, analyst relations. | `press-kit`, `analyst-relations` |
+| `analytics` | North star, metric definitions, tracking plan, attribution, experiment design and significance, dashboard, review cadence. | `measurement` |
+| `engineering` | Advisory only. Launch-readiness feedback, a check on technical claims, and a check on the security claims in RFP and questionnaire answers. | None; it runs [`/vital:readiness`](/reference/entry-points/#vitalreadiness) |
+| `capital` | Incorporation, the raise-or-bootstrap decision, running a fundraise, non-dilutive paths, the pitch deck. Advisory only. | `incorporation`, `fundraising`, `bootstrapping`, `pitch-deck` |
 
 ## When to ask for which
 
@@ -40,8 +40,8 @@ You rarely need to name an agent. Describe the work and the right one is chosen.
 ## Restricted agents
 
 The `engineering` agent has a restricted tool list: Read, Write, Grep, Glob, WebSearch and
-WebFetch. It has no Edit and no Bash, so it can read your product and research, and the only file
-it writes is its review. It does not build or ship.
+WebFetch. It has no Edit and no Bash, so it can read your product and research, and the only files
+it writes are its review and the workspace index. It does not build or ship.
 
 The `capital` agent is advisory. See
 [What Vital runs and what it does not do](/project/boundaries/#capital-is-advisory).

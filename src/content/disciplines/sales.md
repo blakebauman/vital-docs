@@ -18,13 +18,13 @@ and reps run the conversations.
 For any motion where a person sells.
 
 ```text
-We're Tollgate — contract lifecycle management sold to legal and procurement teams at mid-market companies. ACV around $45k, cycles run 6-8 weeks, we have 5 AEs. Last quarter we won 11 of 38 and in 14 of the 27 losses the buyer either went to Ironclad or just stayed on DocuSign CLM. Right now every rep has their own deck and their own answer to 'how are you different from Ironclad'. I need real battlecards and an objection doc I can roll out at SKO.
+We're Tollgate — contract lifecycle management sold to legal and procurement teams at mid-market companies. ACV around $45k, cycles run 6-8 weeks, we have 5 AEs. Last quarter we won 11 of 38 and in 14 of the 27 losses the buyer either went to Ironclad or just stayed on DocuSign CLM. Right now every rep has their own deck and their own answer to 'how are you different from Ironclad' — two of them have started telling prospects that Ironclad 'can't do redlining in Word', which I'm fairly sure stopped being true a while ago. I need real battlecards and an objection doc I can roll out at SKO.
 ```
 
 A technical founder with their first enterprise inbound is an equally good fit:
 
 ```text
-i'm the technical cofounder of a dbt monitoring tool. 22 paying teams, all self-serve. three much bigger companies just came in inbound asking about SSO and SOC 2 and 'who's our AE'. i have never sold anything in my life. what do i do?
+i'm the technical cofounder of a dbt monitoring tool. 22 paying teams, all self-serve. three much bigger companies just came in inbound asking about SSO and SOC 2 and 'who's our AE'. i have never sold anything in my life. i do have a friend who was VP Sales at a Series C company, he'd come on for $180k base plus points. do i just hire him? and what am i supposed to say on these calls in the meantime
 ```
 
 ### What you get
@@ -92,9 +92,11 @@ We're responding to a formal RFP from a healthcare system for our clinical-sched
 ### What you get
 
 - **A reusable answer bank:** each common question, the approved answer, the evidence, and a
-  status of yes, roadmap or no. This is the asset that carries over to the next deal.
+  status of yes, roadmap or no. This is the asset that carries over to the next deal. It comes as
+  a spreadsheet when the `xlsx` skill is available, and as a markdown table when it is not.
 - **The drafted responses.** RFP answers lead with the direct response, then the proof. Security
-  answers are factual, with a compensating control or roadmap date for each gap.
+  answers are factual, with a compensating control or roadmap date for each gap. For
+  procurement, it prepares the standard artifacts and flags the terms likely to need negotiation.
 - **A buyer-enablement kit:** a security one-pager, a trust overview, a business-case one-pager,
   and an implementation overview.
 - **A gap list:** what is blocking enterprise deals, the effort to close each, and the honest
@@ -110,14 +112,14 @@ representations.
 
 - Tell it your real posture up front: certifications, SSO, encryption, data residency,
   subprocessors, backups.
-- Security claims that carry weight go to the `engineering` agent for a check.
+- It may route technical claims to the `engineering` agent for a credibility check.
 
 ## `partnerships`
 
 Starts with whether to partner at all.
 
 ```text
-Bramble — revenue-recognition automation for B2B SaaS finance teams. $6.4M ARR, 210 customers, ACV about $38k, gross margin 78%. We sell direct with 4 AEs. Three things landed on my desk this quarter and I have to pick: deeper NetSuite and Sage Intacct sync, listing on the NetSuite SuiteApp marketplace and the Salesforce AppExchange, and a NetSuite implementation consultancy that wants to resell us.
+Bramble — revenue-recognition automation for B2B SaaS finance teams. $6.4M ARR, 210 customers, ACV about $38k, gross margin 78%. We sell direct with 4 AEs. Three things landed on my desk this quarter and I have to pick: deeper NetSuite and Sage Intacct sync, listing on the NetSuite SuiteApp marketplace and the Salesforce AppExchange, and a NetSuite implementation firm that wants to refer us into their clients for a 20% referral fee, with first-year exclusivity in North America. I have budget for one BD hire and roughly two engineers' worth of integration capacity. Which of these, who exactly do we target, and what do I actually send the partner?
 ```
 
 ### The first question

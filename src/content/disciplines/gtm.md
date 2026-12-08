@@ -40,7 +40,8 @@ Build a GTM plan for Rampart, a vendor-risk-management platform we sell to enter
 
 ## `pricing-strategy`
 
-Needs positioning, ICP and the motion. Without them any price is provisional, and it says so.
+Needs positioning, ICP and the motion. It reads them from the workspace, or runs `positioning`
+and `gtm-plan` first.
 
 ```text
 hey can you help me figure out pricing for my app? it's called Trailmix, a habit-tracker for regular people on their phone. no idea what to charge or if i should have a free plan
@@ -103,10 +104,16 @@ Plan the launch for Cascade, our new real-time collaboration feature inside our 
 The readiness checks include traffic: the page served as cached static files, the signup path
 load-tested, bot protection on forms, a rate limit on the most expensive endpoint, and analytics
 verified before the traffic arrives. If the product can only take so many users at once, the plan
-decides in advance how overflow is handled.
+decides in advance how overflow is handled: a Waiting Room that admits people as capacity frees
+up (Cloudflare Business plan only), or a free waitlist page that invites people in batches. With
+no stack yet, the plan uses the Cloudflare free-plan checklist.
 
 ### Good to know
 
 - A broken product is a no-go, and the plan says so even when asked not to move the date.
-- It will not write launch copy with a user count or a compliance status that is not true.
+- It does not write the press release or launch-platform posts. Those go to `press-kit` and
+  `content-engine`, and the plan carries the real user count and compliance status.
+- A working stack a few weeks before launch is not moved to a new host. Cost questions wait
+  until after launch, and pre-launch changes are limited to the traffic checks.
+- It can deliver the plan as a shareable HTML tracker.
 - Where the host supports scheduling, it offers reminders for launch milestones.

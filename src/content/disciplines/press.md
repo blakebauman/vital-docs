@@ -61,6 +61,8 @@ each and offers the honest alternative.
 ### Good to know
 
 - Quotes are drafted for you to approve and never attributed to someone who has not said them.
+  It does not put persuasive statements or endorsements in the mouths of real, named public
+  figures.
 - User counts, partnerships and customer names in the release are the real ones.
 - For enterprise it weights trade press, named customers and analysts. For a small business it
   weights launch platforms and niche newsletters.

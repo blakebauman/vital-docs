@@ -23,8 +23,8 @@ folder in `plugins/vital/skills/`. The rules a change must follow, and the valid
 them, are in
 [CONTRIBUTING.md](https://github.com/blakebauman/vital/blob/main/CONTRIBUTING.md).
 
-Every skill carries four evaluation cases: three ordinary requests, and one where the right answer
-is to push back or refuse. How they are written and run is in
+Every skill has at least four evaluation cases. The first three cover ordinary requests. Case 4
+tests when the skill should push back or refuse. How they are written and run is in
 [Evaluating Vital's skills](https://github.com/blakebauman/vital/blob/main/docs/evaluating-skills.md).
 
 ## This site

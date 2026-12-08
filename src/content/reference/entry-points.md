@@ -26,7 +26,8 @@ It runs through the `vital-lead` agent. Where that agent is not available, it ru
 `vital-playbook` skill and runs each phase with the skill that owns it.
 
 1. Reads `.vital/INDEX.md` and the deliverables it lists, and reports what exists.
-2. Runs intake: product, ideal customer, segment, what "launch" means, timeline, effort.
+2. Runs intake: product, ideal customer, segment, what "launch" means, timeline, effort. It
+   asks only what it cannot infer from your argument or the workspace.
 3. Names the sequence it will run, including measurement before launch and only the
    specialists the motion needs. A self-serve small-business launch gets no sales playbook or
    partner program.
@@ -34,8 +35,9 @@ It runs through the `vital-lead` agent. Where that agent is not available, it ru
 5. Saves one launch plan with a timeline, owners and next actions, and updates the index.
 6. Ends with the single next step and who owns it.
 
-If the request is really to build, fix or ship the product, it says so and offers
-`/vital:readiness` instead.
+If the request includes building, fixing or shipping the product, it declines that part: the
+client builds. It names anything broken as a go/no-go blocker, offers `/vital:readiness` for the
+technical issues, and still runs intake and the sequence on the condition that the fixes land.
 
 ### Examples
 
@@ -55,7 +57,8 @@ An enterprise product:
 
 Corvane is a sample product, not a real platform.
 
-Resuming. With a workspace present, the argument can be empty:
+With no argument. If a workspace exists, it resumes from it. If not, it asks only for the product
+and the segment, and produces nothing until you answer:
 
 ```text
 /vital:launch
@@ -105,7 +108,8 @@ For what the report contains when positioning has changed, see
 ```
 
 The argument is optional. Without one, it reviews the product in the current project and any
-launch copy in `.vital/`.
+launch copy in `.vital/`. If it finds neither, it says what it could not find and asks for it,
+rather than inventing a review.
 
 It runs through the `engineering` agent, or inline under the same rules. It is advisory: it never
 builds, fixes or edits product code, even when the fix is obvious or you ask. It describes the fix

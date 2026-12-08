@@ -27,6 +27,7 @@
   --vt-chip: var(--vt-foreground);
   --vt-chip-foreground: oklch(1 0 0);
   --vt-chip-mark: oklch(0.8 0.13 182);
+  --vt-chip-border: var(--vt-chip);
   --vt-band: oklch(0.49 0.1 186);
   --vt-band-foreground: oklch(1 0 0);
   --vt-band-muted: oklch(0.95 0.02 185);
@@ -91,9 +92,10 @@
   --vt-brand-foreground: oklch(0.175 0.004 230);
   --vt-brand-ink: oklch(0.86 0.1 182);
   --vt-brand-soft: oklch(0.28 0.045 186);
-  --vt-chip: oklch(0.945 0.008 240);
-  --vt-chip-foreground: oklch(0.175 0.004 230);
-  --vt-chip-mark: oklch(0.52 0.11 185);
+  --vt-chip: transparent;
+  --vt-chip-foreground: var(--vt-foreground);
+  --vt-chip-mark: var(--vt-brand);
+  --vt-chip-border: var(--vt-rule);
   --vt-band: oklch(0.38 0.075 186);
   --vt-band-foreground: oklch(0.985 0 0);
   --vt-band-muted: oklch(0.88 0.035 185);

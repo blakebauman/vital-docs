@@ -167,7 +167,7 @@ Cool, near-colourless neutrals with a single saturated teal and four muted statu
 - **Vital Teal** (`teal`): solid fill of primary buttons, the focus ring, the text caret, the selection tint (24% teal), and the contents-rail stroke for the current entry. In dark it lightens to the bright teal (oklch 0.8 0.13 182) and button labels turn ink.
 - **Deep Teal Ink** (`teal-ink`): link text and the current sidebar entry's text in light. Darker than Vital Teal so body links pass AA on white. In dark it is oklch(0.86 0.1 182).
 - **Pale Teal Wash** (`teal-soft`): the fill behind the current sidebar entry. In dark, a deep teal (oklch 0.28 0.045 186).
-- **Pulse Teal** (`teal-mark`): the pulse mark inside the wordmark chip. Light ships the bright teal on the ink chip; dark ships Vital Teal on the light chip.
+- **Pulse Teal** (`teal-mark`): the pulse mark inside the wordmark chip. Light ships the bright teal on the ink chip; dark ships the bright teal on the outlined chip.
 - **Band Teal** (`band`): the full-bleed band on the home page. White text, `band-muted` descriptions, and the grid ruled in `band-line` (white at 16%, 13% in dark). Darker in dark mode (oklch 0.38 0.075 186).
 
 ### Neutral
@@ -187,7 +187,7 @@ Cool, near-colourless neutrals with a single saturated teal and four muted statu
 
 **The Token Source Rule.** Colours come from `src/styles/theme.css` only. Components and `brand.css` reference `--vt-*` tokens or Starlight slots, and derive tints with `color-mix` in OKLCH; they never carry a literal colour.
 
-**The Inverted Chip Rule.** The wordmark chip is ink with a bright teal mark in light, and a light chip with Vital Teal mark in dark, because an ink chip disappears on the dark ground.
+**The Outlined Chip Rule.** The wordmark chip is ink with a bright teal mark in light. In dark it has no fill: a 1px rule-coloured outline, "Vital" in ink and the bright teal mark, because an ink chip disappears on the dark ground and a light one reads as a white box.
 
 ## Typography
 
@@ -253,7 +253,7 @@ Squared and labelled in mono; they read as switches, not pills.
 - **Minimal:** a teal mono link, underlined 1px at a 4px offset, ink on hover. Used for "GitHub ↗".
 
 ### Wordmark Chip
-- **Style:** a 2.125rem label chip, 4px corners, the pulse mark (1.0625rem stroke SVG) and "Vital" in Host Grotesk 600 at 0.9375rem, -0.01em. Ink chip with bright teal mark in light; light chip with Vital Teal mark in dark.
+- **Style:** a 2.125rem label chip, 4px corners, the pulse mark (1.0625rem stroke SVG) and "Vital" in Host Grotesk 600 at 0.9375rem, -0.01em. Ink chip with bright teal mark in light; in dark, no fill, a 1px rule outline, ink text and the bright teal mark.
 
 ### Cards / Containers
 - **Corner Style:** 8px panels.

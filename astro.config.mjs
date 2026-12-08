@@ -52,7 +52,7 @@ export default defineConfig({
         // Match the system unless Light or Dark is chosen.
         ThemeProvider: './src/components/ThemeProvider.astro',
         ThemeSelect: './src/components/ThemeSelect.astro',
-        // The wordmark as a label chip: the pulse mark and "Vital", ink in light and inverted in dark.
+        // The wordmark as a label chip: the pulse mark and "Vital", ink in light and outlined in dark.
         SiteTitle: './src/components/SiteTitle.astro',
         // The title with the page's description muted under it.
         PageTitle: './src/components/PageTitle.astro',

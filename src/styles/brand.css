@@ -70,7 +70,8 @@ header.header {
   background: var(--vt-background);
 }
 
-/* The wordmark: a label chip, the pulse mark in teal and "Vital" on ink (a light chip in dark). */
+/* The wordmark: a label chip, the pulse mark in teal and "Vital" on ink in light; in dark, no fill,
+   only the chip's outline. */
 .site-title.vt-chip {
   display: inline-flex;
   align-items: center;
@@ -79,6 +80,7 @@ header.header {
   padding-inline: 0.625rem 0.75rem;
   flex-shrink: 0;
   border-radius: var(--vt-r-control);
+  border: 1px solid var(--vt-chip-border);
   background: var(--vt-chip);
   color: var(--vt-chip-foreground);
   font-size: 0.9375rem;

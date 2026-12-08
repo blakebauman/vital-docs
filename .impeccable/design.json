@@ -178,7 +178,7 @@
         "role": "primary",
         "displayName": "Pulse Teal",
         "canonical": "oklch(0.8 0.13 182)",
-        "dark": "oklch(0.52 0.11 185)",
+        "dark": "oklch(0.8 0.13 182)",
         "cssVar": "--vt-chip-mark",
         "tonalRamp": [
           "oklch(0.15 0.069 182)",
@@ -398,9 +398,9 @@
       "name": "Wordmark Chip",
       "kind": "chip",
       "refersTo": "wordmark-chip",
-      "description": "The label-chip wordmark; ink in light, inverted to a light chip in dark.",
+      "description": "The label-chip wordmark; ink in light, outlined with no fill in dark.",
       "html": "<a class=\"ds-chip\" href=\"#\"><svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2 12h4.5l2.5-7 5 14 2.5-7H22\"/></svg><span>Vital</span></a>",
-      "css": ".ds-chip { display: inline-flex; align-items: center; gap: 0.4375rem; height: 2.125rem; padding-inline: 0.625rem 0.75rem; border-radius: 4px; background: var(--vt-chip); color: var(--vt-chip-foreground); font-family: var(--sl-font, 'Host Grotesk Variable', ui-sans-serif, system-ui, sans-serif); font-size: 0.9375rem; font-weight: 600; letter-spacing: -0.01em; text-decoration: none; } .ds-chip svg { color: var(--vt-chip-mark); } .ds-chip:focus-visible { outline: 2px solid var(--vt-ring); outline-offset: 2px; }"
+      "css": ".ds-chip { display: inline-flex; align-items: center; gap: 0.4375rem; height: 2.125rem; padding-inline: 0.625rem 0.75rem; border-radius: 4px; border: 1px solid var(--vt-chip-border); background: var(--vt-chip); color: var(--vt-chip-foreground); font-family: var(--sl-font, 'Host Grotesk Variable', ui-sans-serif, system-ui, sans-serif); font-size: 0.9375rem; font-weight: 600; letter-spacing: -0.01em; text-decoration: none; } .ds-chip svg { color: var(--vt-chip-mark); } .ds-chip:focus-visible { outline: 2px solid var(--vt-ring); outline-offset: 2px; }"
     },
     {
       "name": "Search Field",
@@ -473,8 +473,8 @@
         "section": "colors"
       },
       {
-        "name": "The Inverted Chip Rule",
-        "body": "The wordmark chip is ink with a bright teal mark in light, and a light chip with Vital Teal mark in dark, because an ink chip disappears on the dark ground.",
+        "name": "The Outlined Chip Rule",
+        "body": "The wordmark chip is ink with a bright teal mark in light. In dark it has no fill: a 1px rule-coloured outline, \"Vital\" in ink and the bright teal mark, because an ink chip disappears on the dark ground and a light one reads as a white box.",
         "section": "colors"
       },
       {

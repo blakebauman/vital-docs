@@ -34,17 +34,20 @@ The first gets intake questions. The second gets a plan.
 
 ## Vital drafts first
 
-When something is missing, most skills infer it, write the assumption into the deliverable where
-you will see it, and deliver the whole thing for you to correct. A founder who says "not sure who
+When something is missing, Vital drafts rather than asks. `positioning` infers the gap, writes
+the assumption into the deliverable where you will see it, and delivers the whole thing for you to
+correct. `brand-identity` proposes values and labels them `proposed`. When you are not there to
+answer, the lead states its assumptions and proceeds. A founder who says "not sure who
 it's for" gets one committed answer to react to, not the question handed back.
 
 Two things are never inferred:
 
 - **Strengths.** A differentiator, capability or proof point you have not stated is not presented
   as fact.
-- **Evidence.** Numbers, quotes, customer names and certifications are never filled in, even as
-  labelled placeholders. In page briefs and prototypes the gap is written as
-  `[OPEN: what is needed — who has it]` and stays visible.
+- **Evidence.** Numbers, quotes, customer names and certifications are never filled in, even as a
+  labelled guess. The gap stays visible as a placeholder naming what is needed:
+  `[OPEN: what is needed — who has it]` in page briefs and prototypes,
+  `[founder to supply: MRR, month]` in a pitch deck.
 
 To talk a decision through before anything is written, say so: "let's talk through the
 positioning first". See

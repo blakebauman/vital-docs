@@ -148,4 +148,7 @@ Here's my draft seed deck for our climate-analytics SaaS: 14 slides, $18K MRR, 6
 - The market slide is built bottom-up. "1% of a huge market" is replaced.
 - The competition slide stays, and includes the status quo. An empty 2×2 with you alone in the
   corner is replaced.
-- Every figure must be your own and must match the model and the data room.
+- Every figure must be your own and must match the model and the data room. Each traces to your
+  data or a cited source. A figure you have not given is left as a visible placeholder, such as
+  `[founder to supply: MRR, month]`, never an illustrative number. The hand-off lists every figure
+  with its source and any open placeholders.

@@ -23,6 +23,12 @@ For two engagements followed from the first request, see [Worked examples](/guid
 | 9 | Launch | Sequence and coordinate the launch moment. | `gtm` | `launch-plan` |
 | 10 | Synthesize | One launch plan with timeline, owners and next actions. | `vital-lead` | `vital-playbook` |
 
+Before you see the positioning (end of phase 2) or the final plan (phase 10), the lead runs a
+builder check: a fresh reader given only the document lists what they would have to guess, and
+those gaps are closed or put to you. Where no separate reader can be started, the lead rereads
+the file in a separate pass and tells you it was a self-check. The lead also works from the files
+in `.vital/`, not from specialists' summaries of them.
+
 Measurement comes before anything ships. Instrumentation that is added after launch cannot
 measure the launch.
 

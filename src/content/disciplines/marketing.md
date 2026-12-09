@@ -46,6 +46,10 @@ table otherwise. It always ships in some form.
 - For copy you will publish under your own name, it checks for a saved writing-style profile and
   tells you whether it used one. See
   [Host skills](/guides/connectors/#host-skills).
+- Search volumes, keyword difficulty and benchmark rates come from a named tool or source, or are
+  labelled estimates. Without a tool, clusters are ranked by intent and volumes are marked
+  unmeasured. Program metrics are labelled as targets, and looked-up figures get a Sources
+  section.
 - Where the host supports scheduling, it offers recurring tasks for the content cadence.
 
 ## `community-building`

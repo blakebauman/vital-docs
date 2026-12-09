@@ -25,11 +25,12 @@ Agents are subagent definitions that Claude Code and Cowork read. Other hosts ig
 
 ## Entry-point names
 
-The `/vital:` prefix is the Claude Code plugin namespace. Codex uses `$vital:`. In a host where
-you copied the skills in by hand, invoke them by name: `/launch`, `/status`, `/readiness`.
+The `/vital:` prefix is the Claude Code plugin namespace. Codex uses `$vital:`. In a host that
+does not use the plugin namespace, such as one where you copied the skills in by hand, invoke them
+by name: `/launch`, `/status`, `/readiness`.
 
-The entry points are marked so the model never starts them itself. In a host that ignores that
-setting, they still do the same work when invoked.
+The entry points are marked so the model never starts them itself. A host that ignores that
+setting may start one on its own; invoked either way, they do the same work.
 
 ## Permission prompts
 

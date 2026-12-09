@@ -90,6 +90,7 @@ without changing anything.
 | Bootstrapping plan | `.vital/capital/bootstrapping.md` |
 | Pitch deck | `.vital/capital/pitch-deck.md` |
 | Engagement index | `.vital/INDEX.md` |
+| impeccable's product context, only when impeccable is in use | `PRODUCT.md`, at the project root |
 
 The paths are fixed so the next session can find earlier work.
 

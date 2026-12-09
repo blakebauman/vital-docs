@@ -36,6 +36,9 @@ Build a GTM plan for Rampart, a vendor-risk-management platform we sell to enter
 
 - The motion follows the buyer. A request for a self-serve plan on a $250k contract with a
   nine-month procurement cycle gets the reasons that does not work, and the motion that does.
+- Every number is a cited fact, your own data, or a labelled target or assumption. Channel
+  benchmarks such as conversion rates, CAC and cycle length are cited or labelled as starting
+  assumptions to replace with the first test's result. Cited figures get a Sources section.
 - For pricing in depth, use `pricing-strategy`. For the launch moment, use `launch-plan`.
 
 ## `pricing-strategy`
@@ -115,5 +118,7 @@ no stack yet, the plan uses the Cloudflare free-plan checklist.
   `content-engine`, and the plan carries the real user count and compliance status.
 - A working stack a few weeks before launch is not moved to a new host. Cost questions wait
   until after launch, and pre-launch changes are limited to the traffic checks.
+- The launch goal is labelled as a target, with what it rests on. Launch-platform rules, posting
+  times and embargo norms are checked and cited, or marked "verify before launch day".
 - It can deliver the plan as a shareable HTML tracker.
 - Where the host supports scheduling, it offers reminders for launch milestones.

@@ -21,13 +21,13 @@ month and a solo founder it classifies the client as small business, product-led
 **The sequence it names.**
 
 1. `positioning`: one persona, one job, and the alternatives including doing nothing.
-2. `brand-messaging`, kept light: a value proposition and a voice.
+2. `brand-messaging`, kept light.
 3. `gtm-plan`: the Shopify App Store as the primary channel, since the product is a Shopify app.
 4. `measurement`: the tracking plan, before the launch date.
 5. `content-engine` and `launch-plan`: the six weeks of content and the launch moment.
 
-**What it leaves out, and says so.** A sales playbook, a partner program, ABM and analyst
-relations. None fits a $29 self-serve app.
+**What it leaves out, and says so.** A sales playbook, a partner program, ABM, RFP
+readiness and analyst relations. None fits a $29 self-serve app.
 
 **How it ends.** One next step and its owner.
 
@@ -55,16 +55,15 @@ Corvane is a sample product, not a real platform.
 **Intake.** $180k contracts sold to banks mean enterprise and sales-led: a buying committee,
 procurement and a security review.
 
-**The sequence it names** adds what the first example left out:
+**The sequence it names** starts from positioning, as before. What changes:
 
 | Work | Skill | Why here |
 | --- | --- | --- |
-| Positioning that separates user, economic buyer and champion | `positioning` | A committee buys, not a person |
 | Sales playbook | `sales-enablement` | A person sells this |
 | Named-account program | `abm-playbook` | The buyers are a short, known list |
 | Security-questionnaire and RFP readiness | `rfp-response` | The completed SOC 2 Type II is an asset to use, not a to-do |
 | Customer proof from the three design partners | `customer-marketing` | Lighthouse references before a broad launch |
-| Analyst relations | `analyst-relations` | Bank buyers consult analysts |
+| Analyst relations | `analyst-relations` | It is relevant to a bank-facing enterprise launch |
 | Measurement | `measurement` | Pipeline and account metrics, not self-serve funnel conversion |
 
 Measurement is still placed before launch.

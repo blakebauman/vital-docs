@@ -24,8 +24,9 @@ We need launch social creative and a landing page for Vaultline, an enterprise d
 - Type: a heading and body pairing, named from Adobe Fonts or Express.
 - Colour: a small palette with exact hex values, and the light and dark logic.
 - Layout, imagery style, and three adjectives the visuals should evoke.
-- A place on impeccable's direction dimensions (register, expressive axis, tone, density,
-  distinctiveness, audience and constraints) and a one-line scene sentence. "Make it look
+- The surface's mode, usually Persuade for launch surfaces, and a place on impeccable's direction
+  dimensions (expressive axis, tone, density, distinctiveness, audience and constraints), with a
+  one-line scene sentence. "Make it look
   expensive" is turned into these values before any visual choice.
 
 **A build-ready brief per asset:** purpose, channel, exact dimensions, copy blocks, colour and

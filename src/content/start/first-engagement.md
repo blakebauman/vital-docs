@@ -71,7 +71,7 @@ changed, which phases your launch still needs, and the next step. See
 
 The engineering advisor grades launch-readiness risks by severity and gives a verdict on every
 technical claim in your launch copy: defensible, soften or cut. It writes
-`.vital/engineering-review.md` and changes nothing else. See
+`.vital/engineering-review.md`, updates the index, and changes nothing else. See
 [Entry points](/reference/entry-points/#vitalreadiness).
 
 ## Keep the workspace with the project

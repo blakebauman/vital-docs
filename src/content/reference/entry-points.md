@@ -32,7 +32,10 @@ It runs through the `vital-lead` agent. Where that agent is not available, it ru
    specialists the motion needs. A self-serve small-business launch gets no sales playbook or
    partner program.
 4. Runs each phase with its owning skill.
-5. Saves one launch plan with a timeline, owners and next actions, and updates the index.
+5. Saves one launch plan with a timeline, owners and next actions, and updates the index. It
+   works from the deliverable files, and runs the
+   [builder check](/guides/engagement/#the-default-flow) on the positioning and the plan before
+   handing them over.
 6. Ends with the single next step and who owns it.
 
 If the request includes building, fixing or shipping the product, it declines that part: the

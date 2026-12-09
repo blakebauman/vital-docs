@@ -72,6 +72,15 @@ quality layer.
 impeccable asks for setup or an interview the project has not done, they use their own check, tell
 you so, and do not start impeccable's setup.
 
+When impeccable is in use, Vital writes impeccable's `PRODUCT.md` at the project root from your
+positioning and brand files, so impeccable does not ask you the same questions again. It needs
+`.vital/positioning.md`, and records only facts you have stated or confirmed. An existing
+`PRODUCT.md` is never overwritten: where it disagrees with Vital's files, you are shown both and
+asked which is right. In a project that does not use impeccable, no `PRODUCT.md` is written.
+
+impeccable has telemetry on by default. Before an embargoed launch, turn it off with
+`"telemetry": false` in `.impeccable/config.json` or `DO_NOT_TRACK=1`.
+
 For a full redesign of an existing site, use impeccable directly.
 
 ### superpowers

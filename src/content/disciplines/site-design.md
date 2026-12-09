@@ -35,8 +35,8 @@ We have no brand yet. Kilnworks is scheduling software for independent pottery s
 
 1. **Guidelines you hand over:** a PDF, a deck, a `DESIGN.md`.
 2. **Your live site.** Vital fetches the page and stylesheets. It can read declared colours, font
-   stacks and radii. It cannot see rendered sizes or how imagery feels, and marks those
-   `unverified`.
+   stacks and radii. When the host provides a browser, Vital can also inspect rendered sizes
+   and imagery. Details it can’t confirm from the available sources are marked `unverified`.
 3. **An interview**, when no identity exists: at most five questions, one at a time. If you ask
    it to choose, or your positioning already supports a colour brief, it skips the interview and
    proposes, listing what it assumed.

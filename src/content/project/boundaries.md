@@ -38,7 +38,8 @@ directory, and nothing is sent anywhere by Vital.
 Building, shipping and delivering the product are yours. Vital takes it from finished to launched.
 
 The `engineering` agent is advisory. It reviews launch readiness and checks technical claims. It
-has no Edit or Bash tool, and the only file it writes is its review. See
+has no Edit or Bash tool. It saves the review to `.vital/engineering-review.md` and updates
+`.vital/INDEX.md`. See
 [`/vital:readiness`](/reference/entry-points/#vitalreadiness).
 
 ## Capital is advisory

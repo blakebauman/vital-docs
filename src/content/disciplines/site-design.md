@@ -123,7 +123,7 @@ Anything Vital does not know is written where it belongs in the copy:
 ### 2. proof
 Heading: …
 Body: …
-[OPEN: two customer names with permission to publish — client's head of sales]
+[OPEN: two customer names with permission to publish — head of sales]
 ```
 
 Customer names, quotes, numbers, certifications, prices and dates are never filled with something

@@ -4,7 +4,7 @@ description: Where Vital saves each deliverable, how INDEX.md records what exist
 ---
 
 Every major deliverable is saved to a `.vital/` directory at the root of your project. The next
-session and the next specialist read it and build on it, so an engagement continues where it
+session and the next specialist read it and build on it, so the work continues where it
 stopped.
 
 ## The three rules
@@ -28,7 +28,7 @@ The deliverable is saved to its [path](#paths), and its row in `.vital/INDEX.md`
 updated. The index is created if it does not exist:
 
 ```markdown
-# Vital engagement index
+# Vital workspace index
 
 | Deliverable | Path | Updated | Derived from |
 | --- | --- | --- | --- |
@@ -89,14 +89,14 @@ without changing anything.
 | Fundraising plan | `.vital/capital/fundraising.md` |
 | Bootstrapping plan | `.vital/capital/bootstrapping.md` |
 | Pitch deck | `.vital/capital/pitch-deck.md` |
-| Engagement index | `.vital/INDEX.md` |
+| Workspace index | `.vital/INDEX.md` |
 | impeccable's product context, only when impeccable is in use | `PRODUCT.md`, at the project root |
 
 The paths are fixed so the next session can find earlier work.
 
 ## What a workspace looks like
 
-A mid-market engagement partway through its site design:
+A mid-market launch partway through its site design:
 
 ```text
 .vital/

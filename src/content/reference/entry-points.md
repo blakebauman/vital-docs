@@ -1,6 +1,6 @@
 ---
 title: Entry points
-description: "The three skills you invoke by name: /vital:launch starts or resumes an engagement, /vital:status reports on it, /vital:readiness runs the engineering review."
+description: "The three skills you invoke by name: /vital:launch starts or resumes a launch, /vital:status reports on it, /vital:readiness runs the engineering review."
 ---
 
 Vital has three entry points. They run only when you type them; the model never starts one on its
@@ -9,7 +9,7 @@ own. In Codex, replace `/vital:` with `$vital:`. See
 
 | Invoke | What it does | Writes |
 | --- | --- | --- |
-| [`/vital:launch`](#vitallaunch) | Starts or resumes an engagement and runs it end to end | Deliverables and the index, in `.vital/` |
+| [`/vital:launch`](#vitallaunch) | Starts or resumes a launch and runs it end to end | Deliverables and the index, in `.vital/` |
 | [`/vital:status`](#vitalstatus) | Reports what exists, what is stale and what is next | Nothing |
 | [`/vital:readiness`](#vitalreadiness) | Runs the pre-launch engineering review | `.vital/engineering-review.md` and the index |
 
@@ -34,12 +34,12 @@ It runs through the `vital-lead` agent. Where that agent is not available, it ru
 4. Runs each phase with its owning skill.
 5. Saves one launch plan with a timeline, owners and next actions, and updates the index. It
    works from the deliverable files, and runs the
-   [builder check](/guides/engagement/#the-default-flow) on the positioning and the plan before
+   [builder check](/guides/how-it-works/#the-default-flow) on the positioning and the plan before
    handing them over.
 6. Ends with the single next step and who owns it.
 
-If the request includes building, fixing or shipping the product, it declines that part: the
-client builds. It names anything broken as a go/no-go blocker, offers `/vital:readiness` for the
+If the request includes building, fixing or shipping the product, it declines that part: you
+build it. It names anything broken as a go/no-go blocker, offers `/vital:readiness` for the
 technical issues, and still runs intake and the sequence on the condition that the fixes land.
 
 ### Examples

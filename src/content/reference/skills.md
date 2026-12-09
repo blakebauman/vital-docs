@@ -16,7 +16,7 @@ Each section links to a page with example requests and what the skills deliver.
 
 | Skill | What it does |
 | --- | --- |
-| `vital-playbook` | Runs a full engagement end to end, and explains how the agency works |
+| `vital-playbook` | Runs a full launch end to end, and explains how Vital works |
 | `launch`, `status`, `readiness` | The [entry points](/reference/entry-points/) |
 
 ## Strategy
@@ -76,7 +76,7 @@ Usage and examples: [Design assets](/disciplines/design/) and [Site design](/dis
 | `wireframes` | Grey, annotated page structure, to settle order before visual design |
 | `prototypes` | Branded HTML page variants, reviewed and iterated until you approve |
 
-The last four are the [site-design track](/guides/engagement/#the-site-design-track).
+The last four are the [site-design track](/guides/how-it-works/#the-site-design-track).
 
 ## Marketing
 

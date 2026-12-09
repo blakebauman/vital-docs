@@ -1,12 +1,12 @@
 ---
-title: How an engagement runs
-description: The ten phases of a Vital engagement, which agent and skills own each, and the enterprise, site-design and capital tracks that run alongside.
+title: How a launch runs
+description: The ten phases of a Vital launch, which agent and skills own each, and the enterprise, site-design and capital tracks that run alongside.
 ---
 
-An engagement is the full run from intake to one launch plan. The lead adapts it to what you
+A launch is the full run from intake to one launch plan. The lead adapts it to what you
 already have and to your [segment](/guides/segments/), and skips phases you have covered.
 
-For two engagements followed from the first request, see [Worked examples](/guides/examples/).
+For two launches followed from the first request, see [Worked examples](/guides/examples/).
 
 ## The default flow
 
@@ -50,7 +50,7 @@ do not.
 
 ## The enterprise track
 
-For enterprise and upper mid-market engagements, three skills address the places where enterprise
+For enterprise and upper mid-market launches, three skills address the places where enterprise
 launches stall:
 
 | Skill | When | What it covers |
@@ -86,7 +86,7 @@ The `capital` agent runs alongside the launch. It covers how the company is form
 | `incorporation` | Entity choice, Delaware C-corp through Stripe Atlas and the alternatives, founder equity and vesting, 83(b), cap table. Usually first, before or alongside strategy. |
 | `fundraising` | Whether to raise, stage and amount, SAFEs and priced rounds, valuation and dilution, investor list, data room |
 | `bootstrapping` | Default-alive, unit economics, customer-funded growth, non-dilutive funding |
-| `pitch-deck` | The fundraising narrative and slide sequence. It takes positioning, traction and the model from the rest of the engagement. |
+| `pitch-deck` | The fundraising narrative and slide sequence. It takes positioning, traction and the model from the rest of the launch. |
 
 Each skill is described in [Capital](/disciplines/capital/).
 
@@ -106,6 +106,6 @@ attorney and CPA, and fundraising is subject to securities law.
   and writes back to it.
 - **You build; Vital launches.** A request to build, fix or ship the product is redirected to you,
   with the engineering review offered instead.
-- **Always legible.** You should know what is done and what is next. Multi-phase engagements use a
+- **Always legible.** You should know what is done and what is next. Multi-phase launches use a
   task list.
 - **Every deliverable changes what you do next.** One that does not is not produced.

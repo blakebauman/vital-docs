@@ -8,15 +8,15 @@ web
 
 ## Users
 
-Technical founders and product builders who work in an AI coding agent (Claude Code, Cowork,
-claude.ai, Codex) and need to take a product to market without a go-to-market team. They come to
+Engineers and designers who build their own products in an AI coding agent (Claude Code,
+Cowork, claude.ai, Codex) and need to take a product to market without a go-to-market team. They come to
 vital.rocks to decide whether to install Vital, to install it, and then to look things up while
 they use it: which agent or skill does what, where a deliverable is saved, and what Vital will not
 do.
 
 ## Product Purpose
 
-vital.rocks is the documentation for Vital, a plugin that adds a go-to-market agency to an AI
+vital.rocks is the documentation for Vital, the go-to-market toolkit for an AI
 coding agent: a lead orchestrator (`vital-lead`), 12 specialist agents and 29 skills covering
 company formation through launch. The site explains what Vital does and how to use it.
 
@@ -32,8 +32,8 @@ Success means:
 
 ## Positioning
 
-"You build the product. Vital takes it to market." Vital works as an agency, not a prompt: a lead
-scopes the engagement and brings in only the specialists the launch needs; positioning is set once
+"You design and build it. Vital takes it to market." Vital is a toolkit, not a prompt: a lead
+scopes the work and brings in only the specialists the launch needs; positioning is set once
 and every other deliverable derives from it; deliverables are files saved under `.vital/` and
 indexed against the positioning version they assumed, so stale work is flagged rather than
 silently rewritten; and every skill is tested on a case where the right answer is to push back.
@@ -72,13 +72,13 @@ silently rewritten; and every skill is tested on a case where the right answer i
 
 - The plugin repository and its README, skills, and evals are the source of every claim.
 - Example requests from the skills' evals, and three worked examples (a $29 app, a $180k
-  enterprise platform, a mid-engagement positioning change) in `src/content/guides/examples.md`.
+  enterprise platform, a positioning change partway through) in `src/content/guides/examples.md`.
 - No testimonials, customer names, usage metrics or press exist. Future work must not invent any.
 
 ## Product Principles
 
 1. **The plugin is the source of truth.** If the plugin does not do it, the site does not say it.
-2. **Get people running.** The path from first visit to a working engagement stays short and
+2. **Get people running.** The path from first visit to a first launch stays short and
    copyable.
 3. **Boundaries are a feature.** What Vital refuses and does not run is stated as plainly as what
    it does.

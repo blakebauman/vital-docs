@@ -1,6 +1,6 @@
 ---
-title: Your first engagement
-description: Start an engagement with /vital:launch, see what Vital asks and writes, and check on it later with /vital:status.
+title: Your first launch
+description: Start a launch with /vital:launch, see what Vital asks and writes, and check on it later with /vital:status.
 ---
 
 This page uses the Claude Code names. In Codex, type `$vital:launch` where it says
@@ -33,14 +33,14 @@ Vital then does the following, in order:
    specialists the launch needs: for the example above, a self-serve sequence with no sales
    playbook and no partner program.
 4. **Runs each phase** with the skill that owns it. See
-   [How an engagement runs](/guides/engagement/).
+   [How a launch runs](/guides/how-it-works/).
 5. **Synthesizes** one launch plan with a timeline, owners and next actions, saved to `.vital/`.
 
 It ends with one concrete next step and who owns it.
 
 ## 3. Or ask for one thing
 
-You do not have to run a whole engagement. A narrow request goes straight to the skill:
+You do not have to run a whole launch. A narrow request goes straight to the skill:
 
 | You ask | What runs | Saved to |
 | --- | --- | --- |

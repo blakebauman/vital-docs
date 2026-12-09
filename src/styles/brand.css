@@ -749,23 +749,70 @@ mobile-starlight-toc a[aria-current="true"]::after {
   border-color: color-mix(in oklch, var(--vt-band-foreground) 35%, transparent);
   border-radius: var(--vt-r-control);
   background: var(--vt-band);
+  transition:
+    background-color 150ms ease-out,
+    border-color 150ms ease-out;
 }
 
-.vt-band .sl-link-card:hover {
-  background: color-mix(in oklch, var(--vt-band-foreground) 8%, var(--vt-band));
-  border-color: var(--vt-band-foreground);
+/* Mixed in oklab, not oklch: white's hue of 0 would drag the teal toward cyan. Hover only where a
+   pointer can hover, so a tapped card does not stay lit on a phone. */
+@media (hover: hover) {
+  .vt-band .sl-link-card:hover {
+    background: color-mix(in oklab, var(--vt-band-foreground) 10%, var(--vt-band));
+    border-color: var(--vt-band-foreground);
+  }
 }
 
 .vt-band .sl-link-card .title {
   color: var(--vt-band-foreground);
 }
 
+.vt-band .sl-link-card {
+  padding: 1.25rem 1.5rem 1.5rem;
+}
+
 .vt-band .sl-link-card .description {
   color: var(--vt-band-muted);
+  text-wrap: pretty;
 }
 
 .vt-band .sl-link-card .icon {
   color: var(--vt-band-foreground);
+  transition: translate 250ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.vt-band .sl-link-card:has(a:focus-visible) .icon {
+  translate: 0.25rem 0;
+}
+
+@media (hover: hover) {
+  .vt-band .sl-link-card:hover .icon {
+    translate: 0.25rem 0;
+  }
+}
+
+/* The link's hit area covers the whole card, so the focus ring goes on the card, not the title. */
+.vt-band .sl-link-card a:focus-visible {
+  outline: none;
+}
+
+.vt-band .sl-link-card:has(a:focus-visible) {
+  border-color: var(--vt-band-foreground);
+  outline: 2px solid var(--vt-band-foreground);
+  outline-offset: 3px;
+}
+
+/* Every row as tall as the tallest, so the two columns read as one ruled grid. */
+@media (min-width: 50rem) {
+  .vt-band .card-grid {
+    grid-auto-rows: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vt-band .sl-link-card .icon {
+    transition: none;
+  }
 }
 
 .vt-band :focus-visible {

@@ -1,14 +1,14 @@
 ---
 title: Introduction
-description: Vital is an AI agency that takes the tech products you build to market. You build and deliver the product; Vital owns the rest of the launch.
+description: Vital is the go-to-market toolkit for your AI coding agent. You build and deliver the product; Vital owns the rest of the launch.
 ---
 
-Vital is a plugin for Claude Code, Cowork, claude.ai and Codex. It adds a go-to-market agency to
-your session: a lead orchestrator, 12 specialist agents and 29 skills that cover the work from
+Vital is a plugin for Claude Code, Cowork, claude.ai and Codex. It gives your coding agent a
+go-to-market toolkit: a lead orchestrator, 12 specialist agents and 29 skills that cover the work from
 company formation through launch.
 
-You build and deliver the product. Vital owns everything else about the launch: strategy, brand,
-design, go-to-market, sales, partnerships, marketing, community, PR and measurement. An engineering
+You design, build and deliver the product. Vital owns everything else about the launch: strategy,
+brand, launch design, go-to-market, sales, partnerships, marketing, community, PR and measurement. An engineering
 advisor gives technical feedback, and a capital advisor covers formation and financing.
 
 ## How you use it
@@ -23,7 +23,7 @@ Describe what you need.
 Three entry points are there when you want to be explicit: `/vital:launch`, `/vital:status` and
 `/vital:readiness`. See [Entry points](/reference/entry-points/).
 
-## What makes it an agency
+## What makes it different
 
 - **Positioning is the source of truth.** The strategy agent sets it once. Brand, GTM, marketing
   and PR are derived from it, so they tell one story.
@@ -38,7 +38,7 @@ Three entry points are there when you want to be explicit: `/vital:launch`, `/vi
 
 ## Who it serves
 
-Vital focuses on **enterprise and mid-market** clients and supports **small businesses** with a
+Vital focuses on **enterprise and mid-market** products and supports **small businesses** with a
 leaner version of the same work. The segment is set at intake and changes every discipline:
 
 | Segment | Launch shape |
@@ -47,7 +47,7 @@ leaner version of the same work. The segment is set at intake and changes every 
 | Mid-market | Self-serve entry with sales assist, land and expand |
 | Small business | Product-led, self-serve, fast |
 
-See [Client segments](/guides/segments/) for how each discipline adapts.
+See [Segments](/guides/segments/) for how each discipline adapts.
 
 ## What it does not do
 
@@ -60,4 +60,4 @@ The capital work is advisory only. It is not legal, tax, financial or investment
 ## Next
 
 - [Install](/start/install/) Vital in your tool.
-- Run [your first engagement](/start/first-engagement/).
+- Run [your first launch](/start/first-launch/).

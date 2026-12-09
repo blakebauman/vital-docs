@@ -23,7 +23,7 @@ colors:
 typography:
   display-hero:
     fontFamily: "Host Grotesk Variable, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "calc((100cqi - 2 * var(--sl-nav-pad-x)) / 9.75)"
+    fontSize: "clamp(2.75rem, 1.5rem + 4.25vw, 6rem)"
     fontWeight: 500
     lineHeight: 0.96
     letterSpacing: "-0.04em"
@@ -198,7 +198,7 @@ Cool, near-colourless neutrals with a single saturated teal and four muted statu
 **Character:** A plain, slightly technical grotesk set very large and tight for headlines, paired with a geometric mono for anything you press, copy or scan as data. Both are self-hosted through Fontsource; the site fetches nothing from a third party.
 
 ### Hierarchy
-- **Display Hero** (500, frame width / 9.75, line-height 0.96, -0.04em): the home headline only. Wide screens use one line per sentence; under 50rem the divisor is 5.25, line-height 1, two lines per sentence.
+- **Display Hero** (500, `--vt-text-hero`: clamp from 2.75rem to 6rem, line-height 0.96, -0.04em): the home headline only. From 50rem up, one line per sentence; below, each sentence wraps, balanced, at line-height 1.
 - **Display** (500, clamp to 4.5rem, line-height 0.95, -0.04em): home section openers ("What you get", "Where to go").
 - **Headline** (500, clamp from 2.5rem to 4rem, line-height 1, -0.04em): the docs page title.
 - **Title** (600, 1.75rem, line-height 1.2, -0.02em): prose h2. h3 is 600 at 1.25rem, -0.01em; h4 is 1.0625rem.
@@ -215,7 +215,7 @@ Cool, near-colourless neutrals with a single saturated teal and four muted statu
 
 **The Instrument Label Rule.** Mono sets buttons, the header link, code, `kbd`, table column heads, pagination labels and page metadata. The wordmark is the exception: Host Grotesk 600 at 0.9375rem.
 
-**The Measured Headline Rule.** The hero's divisors (9.75 wide, 5.25 narrow) are the longest line's measured em width plus slack. Each sentence is its own `.vt-line` span. If the headline copy changes, measure it again and change the divisors.
+**The Column Headline Rule.** The home headline sits in the content column, aligned with the tagline and actions, at `--vt-text-hero` (capped at 6rem). Each sentence is its own `.vt-line` span, one line per sentence from 50rem up. If the headline copy changes, check the longer sentence still fits the column at the cap.
 
 ## Layout
 
@@ -225,7 +225,7 @@ Vertical rhythm is set by rules. A prose h2 opens a section with 3.5rem above, a
 
 Prose children (`p`, `ul`, `ol`) stop at 37em, while tables span the column (at 72rem and wider they are forced to full width so their rows line up with the section rules) and code blocks span it too. A table wider than the column scrolls sideways and becomes a tab stop only when it actually overflows.
 
-The home page breaks this frame on purpose. The headline escapes the column to the header's side margins (the frame is an inline-size container and the headline sizes in `cqi`). "What you get" is a ruled split: the display heading in a one-third column and definition rows in two-thirds, each row a 15rem term beside its description, separated by hairlines, 1.25rem apart; it collapses to one column under 50rem. "Where to go" is the full-bleed band: 5rem above, 4rem / 4.5rem padding, a 2.5rem gap below its heading, and a card grid inside.
+The home page breaks this frame on purpose. The headline is the largest type on the site but stays in the content column. "What you get" is a ruled split: the display heading in a one-third column and definition rows in two-thirds, each row a 15rem term beside its description, separated by hairlines, 1.25rem apart; it collapses to one column under 50rem. "Where to go" is the full-bleed band: 5rem above, 4rem / 4.5rem padding, a 2.5rem gap below its heading, and a card grid inside.
 
 Breakpoints come from Starlight: 50rem (sidebar and header group appear, home grids go to two columns) and 72rem (full-width tables).
 
@@ -307,4 +307,4 @@ Full-bleed Band Teal with the subdivided grid ruled over it, holding the display
 - **Don't** set tables, code, reference rows or reading text at display size.
 - **Don't** put a coloured side stripe on callouts or cards; tint the border and the fill instead.
 - **Don't** hard-code colours in components or `brand.css`.
-- **Don't** change the home headline's copy without measuring it again and updating its divisors.
+- **Don't** set the home headline past the 6rem cap or out of the content column.

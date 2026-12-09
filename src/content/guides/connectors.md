@@ -24,13 +24,16 @@ Vital's agents use them. Vital never sends email on your behalf: it drafts, and 
 ### Slack or Teams
 
 Vital ships no MCP servers, so that installing it adds no network endpoints to your session. To
-use Slack, add the server to your own `.mcp.json` or project settings:
+use Slack, connect Slack's own server:
 
-```json
-{ "mcpServers": { "slack": { "type": "http", "url": "https://slack.mcp.claude.com/mcp" } } }
-```
+- **Claude Code:** install Slack's plugin with `/plugin install slack`. It configures Slack's MCP
+  server (`https://mcp.slack.com/mcp`) and signs you in with OAuth.
+- **Claude Desktop:** add Slack from **Customize → Connectors**.
 
-For Microsoft Teams, point the same entry at your Teams MCP server.
+A Slack workspace admin must approve the integration first. See
+[Slack's setup guide](https://docs.slack.dev/ai/slack-mcp-server/connect-to-claude).
+
+For Microsoft Teams, add your Teams MCP server to your own `.mcp.json` or project settings.
 
 ### Adobe
 

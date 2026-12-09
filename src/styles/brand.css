@@ -13,7 +13,6 @@
   /* The type roles. Large type is reserved for what is not data: the home headline is the
      largest, section openers on the home page and docs page titles are display size. Tables,
      code and the reading column stay at reading size. */
-  --vt-text-hero: clamp(2.75rem, 1.5rem + 4.25vw, 6rem);
   --vt-text-display: clamp(2.75rem, 1.6rem + 3.6vw, 4.5rem);
   --sl-text-h1: clamp(2.5rem, 1.55rem + 3vw, 4rem);
   --sl-text-h2: 1.75rem;
@@ -591,11 +590,17 @@ mobile-starlight-toc a[aria-current="true"]::after {
   gap: 0.75rem;
 }
 
-/* The headline sits in the column, aligned with the tagline and actions, at the largest type role.
-   Wide: one line per sentence ("Vital takes it to market." is the longer, at 9.58em, which fits
-   the column at the 6rem cap). Narrow: each sentence wraps, balanced. */
+/* The headline is as large as the column allows and never wider. `.hero` is the size container, so
+   `cqi` is the column's width, not the frame's. Wide: one line per sentence, sized so the longer
+   ("Vital takes it to market.", 9.58em) fills the column, with a little room. Narrow: each sentence
+   wraps to two lines, sized so "You design and" fills it. */
+.hero {
+  container-type: inline-size;
+}
+
 .hero h1 {
-  font-size: var(--vt-text-hero);
+  max-width: 100%;
+  font-size: calc(100cqi / 5.5);
   font-weight: 500;
   line-height: 1;
   letter-spacing: -0.04em;
@@ -609,6 +614,7 @@ mobile-starlight-toc a[aria-current="true"]::after {
 
 @media (min-width: 50rem) {
   .hero h1 {
+    font-size: calc(100cqi / 9.85);
     line-height: 0.96;
   }
 

@@ -23,7 +23,7 @@ colors:
 typography:
   display-hero:
     fontFamily: "Host Grotesk Variable, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "clamp(2.75rem, 1.5rem + 4.25vw, 6rem)"
+    fontSize: "calc(100cqi / 9.85)"
     fontWeight: 500
     lineHeight: 0.96
     letterSpacing: "-0.04em"
@@ -198,7 +198,7 @@ Cool, near-colourless neutrals with a single saturated teal and four muted statu
 **Character:** A plain, slightly technical grotesk set very large and tight for headlines, paired with a geometric mono for anything you press, copy or scan as data. Both are self-hosted through Fontsource; the site fetches nothing from a third party.
 
 ### Hierarchy
-- **Display Hero** (500, `--vt-text-hero`: clamp from 2.75rem to 6rem, line-height 0.96, -0.04em): the home headline only. From 50rem up, one line per sentence; below, each sentence wraps, balanced, at line-height 1.
+- **Display Hero** (500, sized to the content column: `100cqi / 9.85` from 50rem up, `100cqi / 5.5` below; line-height 0.96, -0.04em): the home headline only. From 50rem up, one line per sentence; below, each sentence wraps to two lines, balanced, at line-height 1.
 - **Display** (500, clamp to 4.5rem, line-height 0.95, -0.04em): home section openers ("What you get", "Where to go").
 - **Headline** (500, clamp from 2.5rem to 4rem, line-height 1, -0.04em): the docs page title.
 - **Title** (600, 1.75rem, line-height 1.2, -0.02em): prose h2. h3 is 600 at 1.25rem, -0.01em; h4 is 1.0625rem.
@@ -215,7 +215,7 @@ Cool, near-colourless neutrals with a single saturated teal and four muted statu
 
 **The Instrument Label Rule.** Mono sets buttons, the header link, code, `kbd`, table column heads, pagination labels and page metadata. The wordmark is the exception: Host Grotesk 600 at 0.9375rem.
 
-**The Column Headline Rule.** The home headline sits in the content column, aligned with the tagline and actions, at `--vt-text-hero` (capped at 6rem). Each sentence is its own `.vt-line` span, one line per sentence from 50rem up. If the headline copy changes, check the longer sentence still fits the column at the cap.
+**The Column Headline Rule.** The home headline fills the content column and never leaves it. `.hero` is an inline-size container, and the headline is sized in `cqi` so the longer sentence spans the column: `100cqi / 9.85` from 50rem up, one line per sentence; `100cqi / 5.5` below, each sentence wrapping to two lines. It stays aligned with the tagline and actions. If the headline copy changes, re-measure the longer line in em and change the divisors.
 
 ## Layout
 
@@ -307,4 +307,4 @@ Full-bleed Band Teal with the subdivided grid ruled over it, holding the display
 - **Don't** set tables, code, reference rows or reading text at display size.
 - **Don't** put a coloured side stripe on callouts or cards; tint the border and the fill instead.
 - **Don't** hard-code colours in components or `brand.css`.
-- **Don't** set the home headline past the 6rem cap or out of the content column.
+- **Don't** size the home headline to the frame or viewport, or let it out of the content column.

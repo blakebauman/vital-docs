@@ -1,5 +1,5 @@
 ---
-title: Client segments
+title: Segments
 description: How Vital sizes a launch to the buyer. Enterprise, mid-market and small business each change the motion, the stakeholders and the deliverables.
 ---
 

@@ -1,0 +1,3 @@
+# Pages that moved. Workers static assets apply these before serving a file.
+/start/first-engagement/ /start/first-launch/ 301
+/guides/engagement/ /guides/how-it-works/ 301

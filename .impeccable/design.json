@@ -383,7 +383,7 @@
       "kind": "button",
       "refersTo": "button-secondary",
       "description": "Outlined in the rule colour, ink label; border goes ink on hover.",
-      "html": "<a class=\"ds-btn ds-btn-secondary\" href=\"#\">Your first engagement</a>",
+      "html": "<a class=\"ds-btn ds-btn-secondary\" href=\"#\">Your first launch</a>",
       "css": ".ds-btn { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 2.5rem; padding: 0.5rem 1rem; border: 1px solid transparent; border-radius: 4px; font-family: var(--sl-font-mono, 'Geist Mono Variable', ui-monospace, monospace); font-size: 0.875rem; font-weight: 500; line-height: 1.25; text-decoration: none; cursor: pointer; transition: background-color 150ms ease-out, border-color 150ms ease-out, color 150ms ease-out; } .ds-btn:focus-visible { outline: 2px solid var(--vt-ring); outline-offset: 2px; } .ds-btn-secondary { background: transparent; border-color: var(--vt-rule); color: var(--vt-foreground); } .ds-btn-secondary:hover { border-color: var(--vt-foreground); }"
     },
     {
@@ -415,7 +415,7 @@
       "kind": "nav",
       "refersTo": "sidebar-entry-current",
       "description": "Ink group label, muted entries, the current page on the pale teal wash.",
-      "html": "<nav class=\"ds-side\"><p class=\"ds-side-group\">Start</p><a href=\"#\">Introduction</a><a href=\"#\" aria-current=\"page\">Install</a><a href=\"#\">Your first engagement</a></nav>",
+      "html": "<nav class=\"ds-side\"><p class=\"ds-side-group\">Start</p><a href=\"#\">Introduction</a><a href=\"#\" aria-current=\"page\">Install</a><a href=\"#\">Your first launch</a></nav>",
       "css": ".ds-side { display: grid; gap: 0.125rem; width: 15rem; font-family: var(--sl-font, 'Host Grotesk Variable', ui-sans-serif, system-ui, sans-serif); font-size: 0.9375rem; } .ds-side-group { margin: 0 0 0.25rem; padding-inline: 0.625rem; font-weight: 600; color: var(--vt-foreground); } .ds-side a { padding: 0.375rem 0.625rem; border-radius: 4px; color: var(--vt-muted-foreground); text-decoration: none; } .ds-side a:hover { color: var(--vt-foreground); } .ds-side a[aria-current='page'] { background: var(--vt-brand-soft); color: var(--vt-brand-ink); font-weight: 500; } .ds-side a:focus-visible { outline: 2px solid var(--vt-ring); outline-offset: 2px; }"
     },
     {

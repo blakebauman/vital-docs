@@ -1,9 +1,9 @@
 ---
 title: Worked examples
-description: "Three engagements from start to finish: a solo founder's $29 app, a $180k enterprise platform, and a positioning change partway through."
+description: "Three launches from start to finish: a solo founder's $29 app, a $180k enterprise platform, and a positioning change partway through."
 ---
 
-These walk through what Vital does for three different clients. The requests are real examples
+These walk through what Vital does for three different products. The requests are real examples
 from the plugin's test suite. The sequences shown are what the plugin's rules produce for those
 facts; your wording and results will differ.
 
@@ -16,7 +16,7 @@ facts; your wording and results will differ.
 Tallyho is a sample product, not a real app.
 
 **Intake.** Vital does not ask for the price, the team size or the timeline again. From $29 a
-month and a solo founder it classifies the client as small business, product-led and self-serve.
+month and a solo founder it classifies the launch as small business, product-led and self-serve.
 
 **The sequence it names.**
 
@@ -70,11 +70,11 @@ Measurement is still placed before launch.
 
 ## A positioning change partway through
 
-A mid-market client has three deliverables. Positioning was revised on 20 October: the ICP moved
+A mid-market launch has three deliverables. Positioning was revised on 20 October: the ICP moved
 from solo bookkeepers to finance teams. The index now reads:
 
 ```markdown
-# Vital engagement index — Ledgerline
+# Vital workspace index — Ledgerline
 
 Segment: mid-market (sales-assist on top of self-serve)
 
@@ -106,7 +106,7 @@ Refresh brand.md against the current positioning.
 
 ## One request, one deliverable
 
-Most use is narrower than an engagement. Each discipline page has example requests:
+Most use is narrower than a full launch. Each discipline page has example requests:
 
 - [Strategy](/disciplines/strategy/): "help me figure out how to position my app"
 - [Go-to-market and pricing](/disciplines/gtm/): "what should I charge"

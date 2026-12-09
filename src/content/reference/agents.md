@@ -11,7 +11,7 @@ model.
 
 | Agent | Role | Skills it owns |
 | --- | --- | --- |
-| `vital-lead` | Managing partner. Scopes the engagement, sequences the specialists and synthesizes their work into one launch plan. | `vital-playbook` |
+| `vital-lead` | The lead orchestrator. Scopes the launch, sequences the specialists and synthesizes their work into one launch plan. | `vital-playbook` |
 | `strategy` | Positioning, ICP, market and competitive analysis, product-market-fit framing, the core narrative. | `positioning`, `competitive-teardown` |
 | `gtm` | Go-to-market motion, channels, pricing and packaging, funnel, launch sequencing. | `gtm-plan`, `launch-plan`, `pricing-strategy` |
 | `sales` | Qualification and discovery, demo narrative, sales deck and battlecards, objection handling, pipeline stages, named-account programs, RFPs and security questionnaires. | `sales-enablement`, `abm-playbook`, `rfp-response` |

@@ -59,6 +59,6 @@ Saved to `.vital/brand.md`.
 - A pillar is not written as a present-tense fact you cannot yet support. "SOC 2 Type II
   certified" before the audit window opens becomes the accurate statement.
 - Enterprise messaging is proof-heavy and low on hype; small-business messaging is plain and
-  outcome-first. See [Client segments](/guides/segments/).
+  outcome-first. See [Segments](/guides/segments/).
 - `page-briefs`, `press-kit`, `content-engine` and `sales-enablement` all write in the voice
   recorded here.

@@ -84,7 +84,7 @@ Vital installs as a whole plugin, saved to your account. It then also appears in
 to Claude Code as `vital@synced`.
 
 1. Open **Customize → Plugins**.
-2. Choose **Add → Add marketplace**, enter `blakebauman/vital`, then add **Vital GTM Agency**.
+2. Choose **Add → Add marketplace**, enter `blakebauman/vital`, then add **Vital**.
 3. To pick up new releases, select **Check for updates** or turn on **Sync automatically**.
 
 You can also choose **Add → Upload plugin** with the `vital.plugin` file attached to each
@@ -148,4 +148,4 @@ ln -s ~/src/vital/plugins/vital/skills ~/.gemini/skills   # adapt the target per
 
 Connectors are optional and configured separately. See
 [Connectors and companions](/guides/connectors/). Then run
-[your first engagement](/start/first-engagement/).
+[your first launch](/start/first-launch/).

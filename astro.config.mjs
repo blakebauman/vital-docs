@@ -14,7 +14,7 @@ export default defineConfig({
       title: 'Vital',
       logo: { light: './src/assets/mark-light.svg', dark: './src/assets/mark-dark.svg' },
       description:
-        'An AI go-to-market agency for Claude Code, Cowork, claude.ai and Codex: a lead and 12 specialist agents with 29 skills, from company formation through launch.',
+        'The go-to-market toolkit for your AI coding agent, in Claude Code, Cowork, claude.ai and Codex: a lead and 12 specialist agents with 29 skills, from company formation through launch.',
       social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/blakebauman/vital' }],
       editLink: { baseUrl: 'https://github.com/blakebauman/vital-docs/edit/main/' },
       lastUpdated: true,
@@ -77,17 +77,17 @@ export default defineConfig({
           items: [
             { label: 'Introduction', slug: 'start/introduction' },
             { label: 'Install', slug: 'start/install' },
-            { label: 'Your first engagement', slug: 'start/first-engagement' },
+            { label: 'Your first launch', slug: 'start/first-launch' },
             { label: 'Asking for work', slug: 'start/asking' },
           ],
         },
         {
           label: 'Guides',
           items: [
-            { label: 'How an engagement runs', slug: 'guides/engagement' },
+            { label: 'How a launch runs', slug: 'guides/how-it-works' },
             { label: 'Worked examples', slug: 'guides/examples' },
             { label: 'The .vital workspace', slug: 'guides/workspace' },
-            { label: 'Client segments', slug: 'guides/segments' },
+            { label: 'Segments', slug: 'guides/segments' },
             { label: 'When Vital pushes back', slug: 'guides/pushback' },
             { label: 'Connectors and companions', slug: 'guides/connectors' },
             { label: 'Host support', slug: 'guides/hosts' },

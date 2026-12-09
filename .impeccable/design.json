@@ -304,7 +304,7 @@
     "typographyMeta": {
       "display-hero": {
         "displayName": "Display Hero",
-        "purpose": "The home headline only; fills the frame between the header margins. Divisor 9.75 at 50rem and wider (line-height 0.96), 5.25 below (line-height 1)."
+        "purpose": "The home headline only; sits in the content column at --vt-text-hero, clamp(2.75rem, 1.5rem + 4.25vw, 6rem). Line-height 0.96 at 50rem and wider, 1 below."
       },
       "display": {
         "displayName": "Display",
@@ -493,8 +493,8 @@
         "section": "typography"
       },
       {
-        "name": "The Measured Headline Rule",
-        "body": "The hero's divisors (9.75 wide, 5.25 narrow) are the longest line's measured em width plus slack. Each sentence is its own `.vt-line` span. If the headline copy changes, measure it again and change the divisors.",
+        "name": "The Column Headline Rule",
+        "body": "The home headline sits in the content column, aligned with the tagline and actions, at `--vt-text-hero` (capped at 6rem). Each sentence is its own `.vt-line` span, one line per sentence from 50rem up. If the headline copy changes, check the longer sentence still fits the column at the cap.",
         "section": "typography"
       },
       {
@@ -521,7 +521,7 @@
       "**Don't** set tables, code, reference rows or reading text at display size.",
       "**Don't** put a coloured side stripe on callouts or cards; tint the border and the fill instead.",
       "**Don't** hard-code colours in components or `brand.css`.",
-      "**Don't** change the home headline's copy without measuring it again and updating its divisors."
+      "**Don't** set the home headline past the 6rem cap or out of the content column."
     ]
   }
 }

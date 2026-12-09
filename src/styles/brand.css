@@ -10,9 +10,10 @@
 :root {
   --sl-nav-height: 3.75rem;
   --sl-content-width: 48rem;
-  /* The type roles. Large type is reserved for what is not data: the home headline fills the
-     frame, section openers on the home page and docs page titles are display size. Tables,
+  /* The type roles. Large type is reserved for what is not data: the home headline is the
+     largest, section openers on the home page and docs page titles are display size. Tables,
      code and the reading column stay at reading size. */
+  --vt-text-hero: clamp(2.75rem, 1.5rem + 4.25vw, 6rem);
   --vt-text-display: clamp(2.75rem, 1.6rem + 3.6vw, 4.5rem);
   --sl-text-h1: clamp(2.5rem, 1.55rem + 3vw, 4rem);
   --sl-text-h2: 1.75rem;
@@ -569,8 +570,6 @@ mobile-starlight-toc a[aria-current="true"]::after {
    pass to the viewport, which does not clip. */
 .main-frame {
   overflow-x: clip;
-  /* The home headline sizes itself from this frame's width (cqi). */
-  container-type: inline-size;
 }
 
 .hero {
@@ -592,22 +591,16 @@ mobile-starlight-toc a[aria-current="true"]::after {
   gap: 0.75rem;
 }
 
-/* The headline fills the frame: it breaks out of the column to the header's side margins, and its
-   size is the frame's width over the longest line's measured width in em (Host Grotesk 500 at
-   -0.04em, plus a little slack). Wide: one line per sentence, "Vital takes it to market." being
-   the longer at 9.58em. Narrow: each sentence wraps into two lines, "the product." being the
-   longest at 5.07em. Change the copy and these divisors change with it. */
+/* The headline sits in the column, aligned with the tagline and actions, at the largest type role.
+   Wide: one line per sentence ("Vital takes it to market." is the longer, at 9.58em, which fits
+   the column at the 6rem cap). Narrow: each sentence wraps, balanced. */
 .hero h1 {
-  --vt-fill: calc(100cqi - 2 * var(--sl-nav-pad-x));
-  width: var(--vt-fill);
-  max-width: none;
-  margin-inline-start: calc(50% - 50cqi + var(--sl-nav-pad-x));
-  font-size: calc(var(--vt-fill) / 5.25);
+  font-size: var(--vt-text-hero);
   font-weight: 500;
   line-height: 1;
   letter-spacing: -0.04em;
   color: var(--vt-foreground);
-  text-wrap: wrap;
+  text-wrap: balance;
 }
 
 .hero h1 .vt-line {
@@ -616,7 +609,6 @@ mobile-starlight-toc a[aria-current="true"]::after {
 
 @media (min-width: 50rem) {
   .hero h1 {
-    font-size: calc(var(--vt-fill) / 9.75);
     line-height: 0.96;
   }
 

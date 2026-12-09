@@ -38,9 +38,9 @@ pulse mark plus "Vital".
 STORY: The reader sees what Vital is, copies three commands, and finds any agent, skill or path
 within two clicks.
 
-FIRST VIEWPORT: Home: chip at top left; header links on the right; the headline set to fill the
-frame edge to edge between the header's margins, one line per sentence on wide screens and two per
-sentence on phones, Host Grotesk 500; a muted tagline in the column below; a solid teal "Install
+FIRST VIEWPORT: Home: chip at top left; header links on the right; the headline in the content
+column at the largest type role, capped at 6rem (user, 2026-12-08: the frame-filling headline was
+too big), one line per sentence on wide screens and wrapped on phones, Host Grotesk 500; a muted tagline in the column below; a solid teal "Install
 →", an outlined "Your first engagement" and an underlined "GitHub ↗"; the install commands in a
 panel. Docs: sidebar groups in ink with muted entries, the current one on a pale teal fill; a 64px
 display title (40px on phones); contents rail at the right. Large type wherever it is not data

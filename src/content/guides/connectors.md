@@ -46,8 +46,8 @@ back when they are not. A deliverable is never dropped because a host skill is m
 | --- | --- | --- |
 | `xlsx` | The tracking plan, content calendar, ABM target list, RFP answer bank, pricing tiers, cap table, runway and financial models | The same columns as a Markdown table, with formulas stated where there are any |
 | `pptx` | The launch deck, sales deck, analyst briefing deck and pitch deck | Slide-by-slide Markdown: layout, copy and asset notes per slide |
-| `dataviz` | Choosing chart colours and forms inside a design asset | The design checklist is applied to the chart |
-| `my-writing-style` | Matching your own voice in copy you publish under your name | Drafted in the brand voice, and Vital says no profile was found |
+| `dataviz` | Choosing chart colours and forms inside a design asset, and the `analytics` agent's dashboard and charts | In a design asset, the design checklist is applied to the chart. For the dashboard, each chart is specified in a table: metric, form, axis and comparison |
+| `my-writing-style` | Matching your own voice in copy you publish under your name | Drafted in the brand voice. Vital says no profile was found and offers to capture one |
 
 Where a host supports scheduled tasks, `launch-plan`, `content-engine` and `community-building`
 offer to set reminders for milestones and recurring work.
@@ -64,16 +64,26 @@ quality layer.
 | | With impeccable installed | Without it |
 | --- | --- | --- |
 | `design` agent | Defers to impeccable's commands and detector | Applies the same principles by hand |
-| `wireframes` | Defers to `/impeccable shape` | Runs its own written check |
-| `prototypes` | Defers to `/impeccable critique` | Runs its own written check |
+| `wireframes` | Runs `/impeccable shape` on the structure first | Runs its own written check |
+| `prototypes` | Runs `/impeccable critique` and acts on it | Scores each variant against its own rubric |
+| `brand-identity` | Treats your `DESIGN.md` as a stated source and keeps the two in agreement, flagging any conflict | Nothing changes |
+
+`wireframes` and `prototypes` use impeccable only when your project is already set up for it. If
+impeccable asks for setup or an interview the project has not done, they use their own check, tell
+you so, and do not start impeccable's setup.
 
 For a full redesign of an existing site, use impeccable directly.
 
 ### superpowers
 
-When the [superpowers](https://github.com/obra/superpowers) plugin is installed, `positioning`,
-`brand-identity` and `page-briefs` use its `brainstorming` skill when you ask to talk a decision
-through. Without it, they ask the same questions themselves.
+When the [superpowers](https://github.com/obra/superpowers) plugin is installed, three skills use
+its `brainstorming` skill for their questions:
+
+- `positioning`, when you ask to talk it through.
+- `brand-identity`, for the interview it runs when no identity exists yet.
+- `page-briefs`, when you want to work out the page list together.
+
+Without it, they ask the same questions themselves.
 
 Either way they draft first. Given enough to work from, each delivers on stated assumptions for
 you to correct. None of them adopts that plugin's design document or implementation plan.

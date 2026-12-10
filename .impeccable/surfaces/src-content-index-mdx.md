@@ -41,8 +41,9 @@ within two clicks.
 FIRST VIEWPORT: Home: chip at top left; header links on the right; the headline in the content
 column, sized to fill it and never wider (user, 2026-12-08: the frame-filling headline was too
 big; 2026-12-09: larger again, but inside the container), one line per sentence on wide screens and wrapped on phones, Host Grotesk 500; a muted tagline in the column below; a solid teal "Install
-→", an outlined "Your first launch" and an underlined "GitHub ↗"; the install commands in a
-panel. Docs: sidebar groups in ink with muted entries, the current one on a pale teal fill; a 64px
+→", an outlined "Your first launch" and an underlined "GitHub ↗"; the install procedure as
+numbered, ruled steps under "In Claude Code", one copy button per command, the launch line a
+template with Tallyho as the example (user, 2026-12-09, after the code-block critique). Docs: sidebar groups in ink with muted entries, the current one on a pale teal fill; a 64px
 display title (40px on phones); contents rail at the right. Large type wherever it is not data
 (user, 2026-12-07: "extra large type, type fills view", "where data does not need to be"); tables,
 code and the reading column stay at reading size.

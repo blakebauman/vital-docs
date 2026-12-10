@@ -24,14 +24,18 @@ export default defineConfig({
       // Markdown transforms (asides, heading anchors) for files outside src/content/docs/.
       markdown: { processedDirs: ['./src/content'] },
       expressiveCode: {
-        themes: ['github-dark-dimmed', 'github-light'],
+        // github-dark, not dimmed: plain text is near-white, so commands read at ink level.
+        themes: ['github-dark', 'github-light'],
         // Example requests are long prose lines: wrap them instead of scrolling sideways, and indent the
         // wrapped part so one command never reads as two.
         defaultProps: { frame: 'code', wrap: true, hangingIndent: 2 },
         styleOverrides: {
           borderColor: 'var(--vt-border)',
-          borderRadius: 'var(--vt-radius)',
+          // Expressive Code adds the border width to the radius; take it back so panels render at 8px.
+          borderRadius: 'calc(var(--vt-radius) - 1px)',
           codeBackground: 'var(--vt-card)',
+          codeSelectionBackground: 'color-mix(in oklch, var(--vt-brand) 24%, transparent)',
+          focusBorder: 'var(--vt-ring)',
           codeFontFamily: 'var(--sl-font-mono)',
           codeFontSize: '0.8125rem',
           uiFontFamily: 'var(--sl-font)',
@@ -45,6 +49,8 @@ export default defineConfig({
             terminalTitlebarBorderBottomColor: 'var(--vt-border)',
             frameBoxShadowCssValue: 'none',
             inlineButtonBorder: 'var(--vt-border)',
+            tooltipSuccessBackground: 'var(--vt-ok)',
+            tooltipSuccessForeground: 'var(--vt-background)',
           },
         },
       },

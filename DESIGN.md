@@ -147,7 +147,7 @@ components:
 
 The name is derived from the shipped system, not chosen by the user. The user chose "Engineered" as the feel, Vital's teal as the one brand colour, and free self-hosted faces: Host Grotesk and Geist Mono.
 
-Vital's docs read like a published protocol specification: white ground, near-black ink, 1px rules, squared controls, and one teal that does a fixed set of jobs. Depth comes from rules and fills, not from shadow. Every section opens on a rule. Type is very large wherever it is not data: the home headline fills the frame edge to edge, page titles and home section openers are display size. Tables, code and the reading column stay at reading size. Controls, code, table column heads, pagination labels and page metadata are set in mono, so whatever you can press or copy reads as an instrument label.
+Vital's docs read like a published protocol specification: white ground, near-black ink, 1px rules, squared controls, and one teal that does a fixed set of jobs. Depth comes from rules and fills, not from shadow. Every section opens on a rule. Type is very large wherever it is not data: the home headline fills the content column, page titles and home section openers are display size. Tables, code and the reading column stay at reading size. Controls, code, table column heads, pagination labels and page metadata are set in mono, so whatever you can press or copy reads as an instrument label.
 
 The system rejects the rounded-pill SaaS-docs look the site had before: pills, soft shadowed cards, blue links on a tinted grey.
 
@@ -281,7 +281,9 @@ The table of contents sits on a 2px hairline rail that runs down the entries' st
 - **Style:** 0.875rem, tabular figures, line-height 1.5; rows ruled with a 1px hairline, 0.625rem × 0.75rem cells, the first column flush left. Column heads are mono 0.75rem muted on the heavier `rule`. Rows tint to field grey at 60% on hover.
 
 ### Code
-- **Blocks:** Expressive Code with github-light / github-dark-dimmed, panel-grey background, hairline border, 8px corners, no frame shadow, lines wrapped with a 2-character hanging indent.
+- **Blocks:** Expressive Code with github-light / github-dark (not dimmed, so plain text reads at ink), panel-grey background, hairline border, 8px corners, no frame shadow, lines wrapped with a 2-character hanging indent. Selection is teal at 24% and the focus border is `ring`, as everywhere else.
+- **Copy button:** always visible at 75% (100% on hover and focus), 4px corners, 32px with a pointer and 44px on touch; the code keeps clear of it. "Copied!" is a mono 0.75rem chip on `ok` with no arrow.
+- **Install steps (home):** "In Claude Code" and a link to Install for other hosts, mono 0.75rem over a `rule` line; then a numbered list, each step a mono number in a 2rem gutter, a 500-weight label and its own one-line block with its own copy button, ruled between steps, capped at 48rem. A command the reader must complete is shown as a template (`<what it is, who buys it, ...>`), with the worked example under it as mono text in a muted caption, never as a line to copy.
 - **Inline:** panel grey, 1px hairline, 4px corners, 0.8125em.
 
 ### Home Band (signature)

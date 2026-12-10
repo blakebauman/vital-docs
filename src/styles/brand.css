@@ -556,6 +556,44 @@ mobile-starlight-toc a[aria-current="true"]::after {
   box-shadow: none;
 }
 
+/* The copy button is always there, not only on hover, at a 4px control corner. The code keeps
+   clear of it so a long first line never runs underneath. */
+.expressive-code .frame .copy button {
+  border-radius: var(--vt-r-control);
+  opacity: 0.75;
+}
+
+.expressive-code .frame .copy button:hover,
+.expressive-code .frame .copy button:focus-visible {
+  opacity: 1;
+}
+
+.expressive-code .frame pre {
+  padding-inline-end: 2.75rem;
+}
+
+@media (hover: none) {
+  .expressive-code .frame .copy button {
+    width: 2.75rem;
+    height: 2.75rem;
+  }
+
+  .expressive-code .frame pre {
+    padding-inline-end: 3.25rem;
+  }
+}
+
+/* "Copied!" as a mono label chip on the status green, without the speech-bubble arrow. */
+.expressive-code .copy .feedback {
+  border-radius: var(--vt-r-control);
+  font-family: var(--sl-font-mono);
+  font-size: 0.75rem;
+}
+
+.expressive-code .copy .feedback::after {
+  display: none;
+}
+
 /* Last updated and Edit page sit under the page as small mono metadata. */
 .meta {
   font-family: var(--sl-font-mono);
@@ -643,6 +681,77 @@ mobile-starlight-toc a[aria-current="true"]::after {
   margin-top: 0.75rem;
   font-size: 0.875rem;
   color: var(--vt-muted-foreground);
+}
+
+/* The home install procedure: where it runs, then numbered, ruled steps, each with its own code
+   block and copy button. The number gutter carries the order the steps must run in. */
+.sl-markdown-content .vt-steps {
+  max-width: 48rem;
+}
+
+.sl-markdown-content .vt-steps-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+  margin: 0;
+  padding-bottom: 0.625rem;
+  border-bottom: 1px solid var(--vt-rule);
+  font-family: var(--sl-font-mono);
+  font-size: 0.75rem;
+  color: var(--vt-foreground);
+}
+
+.sl-markdown-content .vt-steps ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: vt-step;
+}
+
+.sl-markdown-content .vt-steps li {
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr);
+  row-gap: 0.625rem;
+  margin: 0;
+  padding-block: 1.125rem;
+  border-bottom: 1px solid var(--vt-rule);
+  counter-increment: vt-step;
+}
+
+.sl-markdown-content .vt-steps li::before {
+  content: counter(vt-step);
+  grid-row: 1 / span 3;
+  font-family: var(--sl-font-mono);
+  font-size: 0.8125rem;
+  line-height: 1.5rem;
+  color: var(--vt-muted-foreground);
+}
+
+.sl-markdown-content .vt-steps li > * {
+  grid-column: 2;
+  margin: 0;
+}
+
+.sl-markdown-content .vt-step-label {
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1.5rem;
+  color: var(--vt-foreground);
+}
+
+.sl-markdown-content .vt-steps li:last-child {
+  border-bottom: 0;
+}
+
+/* The example reads as quoted text in mono, not as a chip that breaks across lines. */
+.sl-markdown-content .vt-steps .vt-caption code {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--vt-foreground);
+  font-size: 0.8125rem;
+  overflow-wrap: anywhere;
 }
 
 /* A section with its heading in a left column and ruled rows on the right. */

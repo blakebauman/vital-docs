@@ -33,7 +33,8 @@ for (const [route, { html }] of pages) {
     // Static files (assets, sitemap, favicons) are not pages, but they must exist. A stale content
     // cache can leave a page linking to a stylesheet the build no longer emits.
     if (/\.[a-z0-9]+$/i.test(target)) {
-      if (!existsSync(join(dist, decode(target)))) problems.push(`${route}: ${href} → no file ${target}`);
+      if (!existsSync(join(dist, decode(target))))
+        problems.push(`${route}: ${href} → no file ${target}`);
       continue;
     }
     if (!target.endsWith('/')) target += '/';
